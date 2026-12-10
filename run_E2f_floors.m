@@ -15,11 +15,6 @@
 %   breaths above the pooled null 95th percentile.
 %
 %   ~1 h (5 HK runs). Results in E2f_results.mat.
-%
-%   Author:  Hoang Nhut Huynh, National Chung Hsing University, Taichung, Taiwan
-%   Project: HK-dEIT, Hellinger-Kantorovich regularized dynamic EIT for pendelluft
-%            quantification (see README.md for the experiment map)
-%   Core MATLAB (R2017b or later) and EIDORS v3.12 where noted; no toolboxes.
 
 clearvars; clc;
 here = fileparts(mfilename('fullpath'));  if isempty(here); here = pwd; end
@@ -141,6 +136,7 @@ o = struct('alpha', P1.alpha, 'beta', P1.beta, 'delta', P1.dm*L_ap/pi, 'gamma', 
            'normalize', true, 'tau0', tau0, 'rho0', rho0, 'vent_w', w_tidal);
 on = o;  on.use_eta = true;  on.eta_op = eta_op;  on.gamma = g_nuis * c0n^2;
 nC = numel(C);  Braw = cell(nC,1);  Bq = cell(nC,1);  aa = nan(nC,1);
+Breg = cell(nC,1);  Bsrc = cell(nC,1);  SRC = cell(nC,1);   % R2-01: HK regional and source quadrature
 for k = 1:nC
     t0 = tic;
     if C(k).nuis; oo = on; else; oo = o; end
@@ -151,13 +147,18 @@ for k = 1:nC
     r  = QG - aa(k) * F;
     Braw{k} = 100 * insp_pv(QG, kmin, kei, dt) ./ TVg;
     Bq{k}   = 100 * insp_pv(r,  kmin, kei, dt) ./ TVg;
+    S = hk_source_check(Gc, rho, m, ant_c, dt, kmin, kei, TVg);  SRC{k} = S;   % R2-01
+    Breg{k} = 100 * insp_pv(S.dVS - S.a_reg * S.F, kmin, kei, dt) ./ TVg;
+    Bsrc{k} = 100 * insp_pv(S.ZS - S.F * ((S.F' * S.ZS) / S.F_energy), kmin, kei, dt) ./ TVg;
+    fprintf('   R2-01: HK regional P>A %.2f A>P %.2f | source %.2f %.2f | rms %.2f | id %.1e | D_b max %.3f\n', ...
+            median(Breg{k}, 1, 'omitnan'), median(Bsrc{k}, 1, 'omitnan'), S.rms_ratio, S.identity_err, max(S.breath(:,4)));
     cc = corrcoef(QG, F);
     fprintf(['%-12s | a %+.4f corr(QG,F) %+.2f | raw P>A %.2f A>P %.2f | quadrature P>A %.2f A>P %.2f %%TV | ' ...
              'res %.0e %d it %.0f s\n'], C(k).name, aa(k), cc(1,2), median(Braw{k}, 1, 'omitnan'), ...
              median(Bq{k}, 1, 'omitnan'), max(info.res), info.iters, toc(t0));
 end
 C = rmfield(C, 'Y');
-save(fullfile(here, ['E2f_results' sfx '.mat']), 'C', 'Braw', 'Bq', 'aa', 'TVg', 'kmin', 'kei', 'g_nuis');
+save(fullfile(here, ['E2f_results' sfx '.mat']), 'C', 'Braw', 'Bq', 'Breg', 'Bsrc', 'SRC', 'aa', 'TVg', 'kmin', 'kei', 'g_nuis');
 
 % ---------------- floors and per-breath test ----------------
 nm = {C.name};
@@ -177,6 +178,31 @@ for j = 1:2
     fprintf('%s: real median %.2f | null median %.2f, 95th pct %.2f, max %.2f | empirical p (null >= real median) %.3f | real breaths > null p95: %d of %d\n', ...
             dn{j}, median(x), median(pj), p95, max(pj), mean(pj >= median(x)), nnz(x > p95), numel(x));
 end
+
+% R2-01: the same floors and per-breath test for HK regional quadrature (and qGN = Bb column 2), each against
+% the pooled nulls of the SAME estimator; thresholds are not carried over from the flux estimator
+Mg = med(Breg);
+fprintf('\n============ R2-01: HK regional quadrature floors (median %%TV per condition) ============\n');
+for k = 1:nC; fprintf('%-12s %8.2f %8.2f   (total %5.2f)\n', nm{k}, Mg(k,:), sum(Mg(k,:))); end
+EST2 = {'HK flux', Bq; 'HK regional', Breg};
+for e = 1:2
+    B = EST2{e,2};  pool = cell2mat(B(isnull));
+    fprintf('%s vs pooled nulls (%d null breaths from %d null conditions):\n', EST2{e,1}, size(pool,1), nnz(isnull));
+    for j = 1:2
+        x = B{1}(:, j);  x = x(isfinite(x));  pj = pool(:, j);  pj = pj(isfinite(pj));  p95 = prc(pj, 95);
+        fprintf('   %s: real median %.2f | null median %.2f, p95 %.2f, max %.2f | real breaths > p95: %d of %d\n', ...
+                dn{j}, median(x), median(pj), p95, max(pj), nnz(x > p95), numel(x));
+    end
+    xt = sum(B{1}, 2);  pt = sum(pool, 2);  p95 = prc(pt, 95);
+    fprintf('   total: real median %.2f | null p95 %.2f | real breaths > p95: %d of %d\n', median(xt, 'omitnan'), p95, nnz(xt > p95), nnz(isfinite(xt)));
+end
+L0 = load(fullfile(here, ['E2f_baselines' sfx '.mat']), 'Bb');   % qGN (column 2, total) on the same breaths and nulls
+xt = L0.Bb{1}(:, 2);  pt = cell2mat(cellfun(@(b) b(:, 2), L0.Bb(isnull), 'UniformOutput', false));  p95 = prc(pt, 95);
+fprintf('qGN total: real median %.2f | null median %.2f, p95 %.2f | real breaths > p95: %d of %d\n', ...
+        median(xt, 'omitnan'), median(pt, 'omitnan'), p95, nnz(xt > p95), nnz(isfinite(xt)));
+B = cellfun(@(x) x.breath, SRC(~cellfun(@isempty, SRC)), 'UniformOutput', false);  B = vertcat(B{:});
+fprintf('R2-01 checks: continuity max %.1e | D_b %.3f..%.3f, max |D_b - formula| %.1e | rms(r_src)/rms(r_reg) real %.2f\n', ...
+        max(cellfun(@(x) x.identity_err, SRC)), min(B(:,4)), max(B(:,4)), max(abs(B(:,4) - B(:,5))), SRC{1}.rms_ratio);
 
 % ======================================================================
 function [L, Labs, TV] = antiphase_loss(x, kmin, kei, slab, vol, cons_min)

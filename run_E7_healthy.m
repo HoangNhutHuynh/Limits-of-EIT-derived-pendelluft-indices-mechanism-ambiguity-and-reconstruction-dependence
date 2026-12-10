@@ -34,11 +34,6 @@
 %   tidal TV, for HK and for GN regional quadrature.
 %   Self-check: GN global gas must follow the voltage sum (corr > 0.8).
 %   swisstom / midas: real + null at ~10 fps only (~1 h each).
-%
-%   Author:  Hoang Nhut Huynh, National Chung Hsing University, Taichung, Taiwan
-%   Project: HK-dEIT, Hellinger-Kantorovich regularized dynamic EIT for pendelluft
-%            quantification (see README.md for the experiment map)
-%   Core MATLAB (R2017b or later) and EIDORS v3.12 where noted; no toolboxes.
 
 clearvars; clc;
 if ~exist('mk_library_model', 'file'); error('EIDORS not on path.'); end
@@ -50,7 +45,8 @@ ORIENT = 'native';   % 'native': library electrode order, as in each dataset's E
                      % reliable cue with library models: the heart estimate does not rotate with the electrodes
                      % (Draeger magnitudes 0.09-0.35 across rotations) and the pick depends on the criterion.
 HOLD_S = 4;  HOLD_TOL = 0.15;
-MAPS_ONLY = {};  % e.g. {'draeger', 2; 'midas', 2}:   % non-empty: these datasets, 'real' at this decimation only, maps for
+PILOT = true;     % R2-01 pilot (reviewer G3): Draeger, real + in-phase null at 20 fps -> E7_r2_draeger.mat; false = full E7
+MAPS_ONLY = {};   % was {'draeger', 2; 'midas', 2} for the Fig16 maps   % non-empty: these datasets, 'real' at this decimation only, maps for
                                           % Fig16 -> maps\E7_<name>.mat ({} = full E7; swisstom excluded, see README)     % hold = >= 4 s with 2-s gas range < 15 % of the median tidal TV
 % datasets (EIDORS contrib, healthy, seated, tidal breathing + expiratory and inspiratory holds).
 % swisstom and midas: "the same subject as the GREIT chest model" (both pages) -> 2 subjects, 3 devices.
@@ -68,6 +64,9 @@ DS = struct('name',   {'draeger', 'swisstom', 'midas'}, ...
 % frames per breath matter, not fps: neonate E2 has ~21 frames/breath; the Draeger adult (7.7 /min) has ~156 at
 % 20 fps, ~39 at 5 fps and ~19 at 2.5 fps
 
+if PILOT
+    DS = DS(strcmp({DS.name}, 'draeger'));  DS.runs = {'real', 1, false; 'null', 1, true};
+end
 if ~isempty(MAPS_ONLY)
     [~, im] = ismember(MAPS_ONLY(:,1), {DS.name});  DS = DS(im);
     for k = 1:numel(DS); DS(k).runs = {'real', MAPS_ONLY{k,2}, false}; end
@@ -77,6 +76,7 @@ for id = 1:numel(DS)
 ds = DS(id);
 ofile = fullfile(here, ['E7_results_' ds.name '.mat']);
 if ~isempty(MAPS_ONLY); ofile = fullfile(here, 'maps', ['E7_' ds.name '.mat']); end
+if PILOT; ofile = fullfile(here, ['E7_r2_' ds.name '.mat']); end
 done = exist(ofile, 'file') == 2;     % cardiac mode: re-check the orientation, then skip
 if done && strcmp(ORIENT, 'native'); fprintf('%s: done (skipped)\n', ds.name); continue; end
 fprintf('\n################ %s ################\n', ds.name);
@@ -209,7 +209,7 @@ od = ODS{ko};
 save(ofile, 'E7', 'RR', 'HR', 'fc', 'ko', 'hcs', 'cands', 'labs', 'RUNS', 'fps', 'dsname', 'od', 'ORIENT', 'stim', 'msel');
 end
 
-if ~isempty(MAPS_ONLY); return; end
+if ~isempty(MAPS_ONLY) || PILOT; return; end
 % ---------------- summary over all datasets ----------------
 fprintf('\n============ E7 healthy adults (seated): quadrature volume, %% of tidal volume ============\n');
 fprintf('%-8s %-7s | %3s %3s | %-24s | %-24s | %-27s | %s\n', 'data', 'run', 'nb', 'nh', 'tidal HK quad (P>A A>P)', 'tidal GN opp qGN FRIC Sang', ...
@@ -276,27 +276,38 @@ Fl = (diff(Gc.vol' * rho) / dt)';
 a  = (Fl' * QG) / (Fl' * Fl);  r = QG - a * Fl;
 gk = Gc.vol' * rgk;  TVk = arrayfun(@(b) gk(kei(b)) - gk(kmin(b)), (1:nb)');
 Bq = 100 * insp_pv(r, kmin, kei, dt) ./ TVk;
+S = hk_source_check(Gc, rho, m, ant_c, dt, kmin(1:nb+1), kei, TVk);   % R2-01; same F and a policy as r (whole record)
+r_reg = S.dVS - S.a_reg * S.F;  r_src = S.ZS - S.F * ((S.F' * S.ZS) / S.F_energy);
+Breg = 100 * insp_pv(r_reg, kmin, kei, dt) ./ TVk;
+Bsrc = 100 * insp_pv(r_src, kmin, kei, dt) ./ TVk;
 [Bb, lag] = pend_estimators(rgk, Gc.vol, ant_c, kmin, kei, dt);
 % holds: inspiration-length windows
 Wn = max(2, round(median(kei(valid) - kmin(valid))));
 TVm = median(TVk(valid));
 dS = diff(Gc.vol(ant_c)' * rgk(ant_c,:));  dG = diff(gk);  rG = dS - (dG*dS')/(dG*dG') * dG;
-holdHK = [];  holdGN = [];
+holdHK = [];  holdGN = [];  holdReg = [];  holdSrc = [];
 for h = 1:size(holds, 1)
     s0 = holds(h,1) + round(0.5*fps);  s1 = holds(h,2) - round(0.5*fps);
     for st = s0 : Wn : s1 - Wn + 1
         ix = st : st + Wn - 2;
         holdHK(end+1) = 100 * dt * sum(abs(r(ix))) / TVm; %#ok<AGROW>
         holdGN(end+1) = 100 * sum(abs(rG(ix))) / TVm;      %#ok<AGROW>
+        holdReg(end+1) = 100 * dt * sum(abs(r_reg(ix))) / TVm; %#ok<AGROW>
+        holdSrc(end+1) = 100 * dt * sum(abs(r_src(ix))) / TVm; %#ok<AGROW>
     end
 end
 R = struct('kmin', kmin, 'kei', kei, 'valid', valid, 'holds', holds, 'TV', TVk, 'Bq', Bq, 'Bb', Bb, 'lag', lag, ...
            'holdHK', holdHK, 'holdGN', holdGN, 'a', a, 'Wn', Wn, 'hp', hp, ...
+           'Breg', Breg, 'Bsrc', Bsrc, 'holdReg', holdReg, 'holdSrc', holdSrc, 'SRC', S, ...
            'mis', norm(-Ac*rho - Yk, 'fro')/norm(Yk, 'fro'), 'iters', info.iters, 'res', max(info.res), 'gV', gV);
 MP = [];
 if nargout > 1; MP = pend_maps(Gc, rgk, rho, m, kmin(valid), kei(valid), ant_c, dt); end   % tidal breaths only
 fprintf('  HK: misfit %.3f, %d it | tidal quad P>A %.2f A>P %.2f %%TV | holds HK md %.2f max %.2f, GN md %.2f (%d windows of %d frames)\n', ...
         R.mis, info.iters, median(Bq(valid,:), 1, 'omitnan'), median(holdHK), max(holdHK), median(holdGN), numel(holdHK), Wn);
+fprintf(['  R2-01: tidal HK regional P>A %.2f A>P %.2f (tot %.2f), source %.2f %.2f | qGN tot %.2f | holds HK regional md %.2f max %.2f, ' ...
+         'source md %.2f | rms %.2f id %.1e D_b max %.3f\n'], median(Breg(valid,:), 1, 'omitnan'), sum(median(Breg(valid,:), 1, 'omitnan')), ...
+        median(Bsrc(valid,:), 1, 'omitnan'), median(Bb(valid,2), 'omitnan'), median(holdReg), max(holdReg), median(holdSrc), ...
+        S.rms_ratio, S.identity_err, max(S.breath(valid,4)));
 end
 
 function kmin = breath_minima(gV, minsep)

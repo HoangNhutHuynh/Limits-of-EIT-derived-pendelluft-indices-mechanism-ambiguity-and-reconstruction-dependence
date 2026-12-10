@@ -35,11 +35,6 @@
 %   MODE 'full': 2 seeds x 11 conditions = 22 HK runs of 93 frames, ~45 min -> E6_results.mat.
 %   MODE 'noise' (2026-11-13): 4 conditions x 3 noise levels x 3 seeds = 36 runs, ~1 h ->
 %   E6_noise_results.mat (does HK's lower floor on noisy nulls, E7, become better accuracy?).
-%
-%   Author:  Hoang Nhut Huynh, National Chung Hsing University, Taichung, Taiwan
-%   Project: HK-dEIT, Hellinger-Kantorovich regularized dynamic EIT for pendelluft
-%            quantification (see README.md for the experiment map)
-%   Core MATLAB (R2017b or later) and EIDORS v3.12 where noted; no toolboxes.
 
 clearvars; clc;
 if ~exist('mk_library_model', 'file'); error('EIDORS not on path.'); end
@@ -57,11 +52,13 @@ COND = struct('name', {'M0 in-phase', 'M1 transfer 0.5', 'M1 transfer 1', 'M1 tr
               'mech', {'none', 'none', 'none', 'none', 'delay', 'delay', 'delay', 'rc', 'rc', 'rc', 'delay'}, ...
               'tau',  {0, 0, 0, 0, 0.05, 0.10, 0.20, 0.05, 0.10, 0.20, 0.10}, ...
               'dose', {0, 0.5, 1, 2, 0, 0, 0, 0, 0, 0, 1});
-MODE = 'full';    % 'full': all 11 conditions at 1 % noise -> E6_results.mat (done 2026-11-12, Fig14)
+MODE = 'noise';   % 'smoke' first (G0, ~4 min, then smoke_E6_r2), then 'full', then 'noise'.
+                  % 'full': all 11 conditions at 1 % noise -> E6_results.mat (done 2026-11-12, Fig14)
                   % 'noise': M0, transfer 0.5, delay 100, RC 100 x noise 0.3 / 3 / 10 % x 3 seeds -> E6_noise_results.mat
 switch MODE
     case 'full';  NLS = 0.01;  CSEL = 1:numel(COND);  ofile = 'E6_results.mat';
     case 'noise'; NLS = [0.003 0.03 0.1];  CSEL = [1 2 6 9];  seeds = [61 62 63];  ofile = 'E6_noise_results.mat';
+    case 'smoke'; NLS = 0.01;  CSEL = [1 2];  seeds = 61;  ofile = 'E6_smoke.mat';   % G0: 2 runs, identical draws to 'full' (ic = CSEL(ic), seed 61)
 end
 COND = COND(CSEL);
 
@@ -106,7 +103,8 @@ fprintf('E6: Q0max %.5f, delta_ref %.3f | lung nodes %d, clusters %d, fine lung 
 
 nC = numel(COND);
 GT  = nan(nC, 3);                 % [opp, quadrature, lag ms] on true images
-EST = nan(nC, numel(seeds), 8, numel(NLS));   % [HK raw, HK quad, GN opp, quadGN, FRIC, regout, Sang, GN lag] x noise
+EST = nan(nC, numel(seeds), 10, numel(NLS));  % [HK raw, HK quad(flux), GN opp, quadGN, FRIC, regout, Sang, GN lag, HK reg quad, HK src quad] x noise
+SRC = cell(nC, numel(seeds), numel(NLS));      % hk_source_check output per run (R2-01: identity, per-breath additivity)
 ORC = nan(nC, 3);                 % oracle FRIC, regout, Sang on true images
 for ic = 1:nC
     cd_ = COND(ic);
@@ -156,18 +154,25 @@ for ic = 1:nC
         a  = (F' * QG) / (F' * F);
         Braw = 100 * insp_pv(QG, kmin, kei, dt) ./ TVg;
         Bq   = 100 * insp_pv(QG - a*F, kmin, kei, dt) ./ TVg;
+        S = hk_source_check(Gc, rho, m, selA_c, dt, kmin, kei, TVg);   % R2-01: flux vs regional residual
+        SRC{ic, is, in} = S;
+        fprintf('   src check: pv_flux %5.2f/%5.2f  pv_reg %5.2f/%5.2f  pv_src %5.2f/%5.2f  rms %.2f  id %.1e | deficit %.2f opp %.2f\n', ...
+                S.pv_flux, S.pv_reg, S.pv_src, S.rms_ratio, S.identity_err, mean(S.breath(:,4), 'omitnan'), mean(S.breath(:,5), 'omitnan'));
         [Bg, lag_g] = pend_estimators(rgn, Gc.vol, selA_c, kmin, kei, dt);
-        EST(ic, is, :, in) = [sum(mean(Braw, 1, 'omitnan')), sum(mean(Bq, 1, 'omitnan')), mean(Bg, 1, 'omitnan'), lag_g];
+        EST(ic, is, :, in) = [sum(mean(Braw, 1, 'omitnan')), sum(mean(Bq, 1, 'omitnan')), mean(Bg, 1, 'omitnan'), lag_g, sum(S.pv_reg), sum(S.pv_src)];
         fprintf(['%-26s n%.3f s%d | GT opp %5.2f q %5.2f lag %+6.1f | HK raw %5.2f q %5.2f | GN opp %5.2f qGN %5.2f ' ...
                  'FRIC %5.2f regout %5.2f Sang %5.2f lag %+6.1f | res %.0e %d it %.0f s\n'], cd_.name, nl, is, GT(ic,:), ...
-                squeeze(EST(ic, is, :, in)), max(info.res), info.iters, toc(t0));
+                squeeze(EST(ic, is, 1:8, in)), max(info.res), info.iters, toc(t0));
+        save(fullfile(here, strrep(ofile, '.mat', '_partial.mat')), 'COND', 'GT', 'EST', 'SRC', 'ORC', 'seeds', 'NLS', 'P1', 'sc', 'MODE');   % checkpoint
     end
     end
 end
-save(fullfile(here, ofile), 'COND', 'GT', 'EST', 'ORC', 'seeds', 'NLS', 'P1', 'sc', 'MODE');
+save(fullfile(here, ofile), 'COND', 'GT', 'EST', 'SRC', 'ORC', 'seeds', 'NLS', 'P1', 'sc', 'MODE');
+rep_r2(fullfile(here, ofile));     % R2-01 report from the saved MAT (rep_r2.m; re-runnable without HK)
+if strcmp(MODE, 'smoke'); return; end
 
 if strcmp(MODE, 'noise')
-    en = {'HK raw', 'HK quad', 'GN opp', 'GN quadGN', 'GN FRIC', 'GN regout', 'GN Sang'};  jj = [2 4 5 7];
+    en = {'HK raw', 'HK quad', 'GN opp', 'GN quadGN', 'GN FRIC', 'GN regout', 'GN Sang', 'GN lag', 'HK reg', 'HK src'};  jj = [2 9 4 5 7];
     fprintf('\n============ E6 noise: mean (min..max over %d seeds), %%TV ============\n', numel(seeds));
     for in = 1:numel(NLS)
         fprintf('noise %.3f\n', NLS(in));
@@ -179,7 +184,7 @@ if strcmp(MODE, 'noise')
     end
     fprintf('\nHK vs GN quadrature: gain = mean / GT_q; margin = (mean - max M0 seed) / GT_q (> 0: separable from the in-phase floor)\n');
     for in = 1:numel(NLS)
-        for j = [2 4]
+        for j = [2 9 4]
             fprintf('  noise %.3f %-9s |', NLS(in), en{j});
             for ic = 2:nC
                 x = EST(ic,:,j,in);
@@ -194,17 +199,17 @@ end
 
 % ---------------- summary ----------------
 M = squeeze(mean(EST, 2));
-en = {'HK raw', 'HK quad', 'GN opp', 'GN quadGN', 'GN FRIC', 'GN regout', 'GN Sang'};
+en = {'HK raw', 'HK quad', 'GN opp', 'GN quadGN', 'GN FRIC', 'GN regout', 'GN Sang', 'GN lag', 'HK reg', 'HK src'};
 fprintf('\n============ E6: mean over seeds, %%TV (lag ms) ============\n');
-fprintf('%-26s | %6s %6s %6s |', 'condition', 'GTopp', 'GTq', 'GTlag');  fprintf(' %9s', en{:});  fprintf(' %7s | oracle FRIC regout Sang\n', 'GN lag');
+fprintf('%-26s | %6s %6s %6s |', 'condition', 'GTopp', 'GTq', 'GTlag');  fprintf(' %9s', en{[1:7 9 10]});  fprintf(' %7s | oracle FRIC regout Sang\n', 'GN lag');
 for ic = 1:nC
-    fprintf('%-26s | %6.2f %6.2f %+6.1f |', COND(ic).name, GT(ic,:));  fprintf(' %9.2f', M(ic,1:7));
+    fprintf('%-26s | %6.2f %6.2f %+6.1f |', COND(ic).name, GT(ic,:));  fprintf(' %9.2f', M(ic,[1:7 9 10]));
     fprintf(' %+7.1f | %6.2f %6.2f %6.2f\n', M(ic,8), ORC(ic,:));
 end
-pos = 2:nC;                                    % conditions with GT > 0
+pos = 2:nC;                                    % conditions with GT_q > 0 (transfer, delay, RC)
 fprintf('\nTracking across mechanisms (M1-M4): ratio estimate / GT and Pearson r over the %d conditions\n', numel(pos));
 fprintf('%-10s | %-22s | %-22s | %s\n', 'estimator', 'ratio to GT_q min..max', 'ratio to GT_opp min..max', 'r(GT_q)  r(GT_opp)  M0 false positive');
-for j = 1:7
+for j = [1:7 9]
     rq = M(pos,j) ./ GT(pos,2);  ro = M(pos,j) ./ max(GT(pos,1), eps);
     c1 = corrcoef(M(pos,j), GT(pos,2));  c2 = corrcoef(M(pos,j), GT(pos,1));
     fprintf('%-10s | %8.2f .. %-8.2f    | %8.2f .. %-8.2f    | %+.2f    %+.2f     %.2f\n', en{j}, min(rq), max(rq), ...
