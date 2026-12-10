@@ -1,0 +1,91 @@
+run_R2_0203 2026-12-09 19:30:01 | SMOKE 0
+E6 reference: C:\Hoang\HK-dEIT\E6_results.mat
+ EIDORS:[MK_LIBRARY_MODEL: Using stored model]
+ EIDORS:[Removed 543 objects with 346582596 bytes from cache]
+ EIDORS:[MK_LIBRARY_MODEL: Using stored model]
+Model: 208 meas, recon elements 26358 (lung 6345), clusters 788, fine lung elements 25911
+Cache: key matches, reused.
+
+===== Part C (R2-03): FRIC as published vs FRIC-vol, cross-target =====
+M0 in-phase                s61 | nominal  0.00 hardnet  0.00 GTq  0.00 GTopp  0.00 oFRICg  0.00 oFRICvol  0.00 oFRICgAll  0.00 oRegout  0.00 | qGN  0.96 FRICvol  0.25 FRICg  0.05/ 0.06/ 0.07 opp  0.00 HKflux  1.00 HKreg  1.09
+M0 in-phase                s62 | nominal  0.00 hardnet  0.00 GTq  0.00 GTopp  0.00 oFRICg  0.00 oFRICvol  0.00 oFRICgAll  0.00 oRegout  0.00 | qGN  0.96 FRICvol  0.26 FRICg  0.07/ 0.09/ 0.12 opp  0.00 HKflux  1.06 HKreg  1.10
+M1 transfer 0.5            s61 | nominal  7.08 hardnet  6.13 GTq 12.43 GTopp  0.00 oFRICg  0.00 oFRICvol  0.00 oFRICgAll  0.00 oRegout  0.00 | qGN 10.64 FRICvol  0.21 FRICg  0.06/ 0.08/ 0.09 opp  0.00 HKflux  8.36 HKreg 10.82
+M1 transfer 0.5            s62 | nominal  7.08 hardnet  6.13 GTq 12.43 GTopp  0.00 oFRICg  0.00 oFRICvol  0.00 oFRICgAll  0.00 oRegout  0.00 | qGN 10.58 FRICvol  0.26 FRICg  0.06/ 0.09/ 0.07 opp  0.00 HKflux  8.34 HKreg 10.82
+M1 transfer 1              s61 | nominal 14.16 hardnet 12.26 GTq 24.86 GTopp  0.22 oFRICg  1.62 oFRICvol  1.68 oFRICgAll  1.62 oRegout  0.22 | qGN 21.40 FRICvol  1.99 FRICg  1.73/ 1.85/ 1.74 opp  0.00 HKflux 16.60 HKreg 21.62
+M1 transfer 1              s62 | nominal 14.16 hardnet 12.26 GTq 24.86 GTopp  0.22 oFRICg  1.62 oFRICvol  1.68 oFRICgAll  1.62 oRegout  0.22 | qGN 21.41 FRICvol  2.11 FRICg  1.74/ 1.94/ 1.75 opp  0.00 HKflux 16.70 HKreg 21.66
+M1 transfer 2              s61 | nominal 28.32 hardnet 24.52 GTq 49.73 GTopp 17.21 oFRICg  9.01 oFRICvol 18.30 oFRICgAll  9.01 oRegout 17.21 | qGN 42.91 FRICvol 16.86 FRICg  9.06/ 9.28/ 9.05 opp 12.75 HKflux 33.18 HKreg 43.45
+M1 transfer 2              s62 | nominal 28.32 hardnet 24.52 GTq 49.73 GTopp 17.21 oFRICg  9.01 oFRICvol 18.30 oFRICgAll  9.01 oRegout 17.21 | qGN 42.79 FRICvol 17.01 FRICg  9.01/ 9.20/ 9.02 opp 12.80 HKflux 33.05 HKreg 43.32
+M2 delay 50 ms             s61 | nominal  0.00 hardnet  0.00 GTq  2.41 GTopp  0.00 oFRICg  0.00 oFRICvol  0.00 oFRICgAll  0.00 oRegout  0.00 | qGN  1.93 FRICvol  0.22 FRICg  0.07/ 0.09/ 0.11 opp  0.00 HKflux  1.48 HKreg  1.99
+M2 delay 50 ms             s62 | nominal  0.00 hardnet  0.00 GTq  2.41 GTopp  0.00 oFRICg  0.00 oFRICvol  0.00 oFRICgAll  0.00 oRegout  0.00 | qGN  2.10 FRICvol  0.23 FRICg  0.04/ 0.06/ 0.10 opp  0.00 HKflux  1.72 HKreg  2.21
+M2 delay 100 ms            s61 | nominal  0.00 hardnet  0.00 GTq  4.50 GTopp  0.11 oFRICg  0.35 oFRICvol  0.36 oFRICgAll  0.35 oRegout  0.11 | qGN  3.64 FRICvol  0.46 FRICg  0.39/ 0.44/ 0.43 opp  0.00 HKflux  2.84 HKreg  3.81
+M2 delay 100 ms            s62 | nominal  0.00 hardnet  0.00 GTq  4.50 GTopp  0.11 oFRICg  0.35 oFRICvol  0.36 oFRICgAll  0.35 oRegout  0.11 | qGN  3.78 FRICvol  0.52 FRICg  0.44/ 0.47/ 0.46 opp  0.00 HKflux  2.94 HKreg  3.89
+M2 delay 200 ms            s61 | nominal  0.00 hardnet  0.00 GTq  9.83 GTopp  1.60 oFRICg  1.55 oFRICvol  1.97 oFRICgAll  1.55 oRegout  1.60 | qGN  7.81 FRICvol  1.82 FRICg  1.26/ 1.29/ 1.33 opp  0.98 HKflux  6.07 HKreg  8.14
+M2 delay 200 ms            s62 | nominal  0.00 hardnet  0.00 GTq  9.83 GTopp  1.60 oFRICg  1.55 oFRICvol  1.97 oFRICgAll  1.55 oRegout  1.60 | qGN  7.70 FRICvol  1.86 FRICg  1.30/ 1.33/ 1.34 opp  0.96 HKflux  5.83 HKreg  7.95
+M3 RC 50 ms                s61 | nominal  0.00 hardnet  0.00 GTq  2.34 GTopp  0.00 oFRICg  0.00 oFRICvol  0.00 oFRICgAll  0.00 oRegout  0.00 | qGN  2.05 FRICvol  0.20 FRICg  0.05/ 0.07/ 0.12 opp  0.00 HKflux  1.69 HKreg  2.17
+M3 RC 50 ms                s62 | nominal  0.00 hardnet  0.00 GTq  2.34 GTopp  0.00 oFRICg  0.00 oFRICvol  0.00 oFRICgAll  0.00 oRegout  0.00 | qGN  2.10 FRICvol  0.22 FRICg  0.06/ 0.08/ 0.08 opp  0.00 HKflux  1.75 HKreg  2.25
+M3 RC 100 ms               s61 | nominal  0.00 hardnet  0.00 GTq  4.64 GTopp  0.00 oFRICg  0.00 oFRICvol  0.00 oFRICgAll  0.00 oRegout  0.00 | qGN  3.77 FRICvol  0.20 FRICg  0.10/ 0.13/ 0.14 opp  0.00 HKflux  2.93 HKreg  3.97
+M3 RC 100 ms               s62 | nominal  0.00 hardnet  0.00 GTq  4.64 GTopp  0.00 oFRICg  0.00 oFRICvol  0.00 oFRICgAll  0.00 oRegout  0.00 | qGN  3.93 FRICvol  0.20 FRICg  0.06/ 0.09/ 0.14 opp  0.00 HKflux  3.01 HKreg  4.09
+M3 RC 200 ms               s61 | nominal  0.00 hardnet  0.00 GTq  9.37 GTopp  0.37 oFRICg  0.21 oFRICvol  0.58 oFRICgAll  0.21 oRegout  0.37 | qGN  7.82 FRICvol  0.85 FRICg  0.27/ 0.29/ 0.35 opp  0.36 HKflux  5.97 HKreg  8.12
+M3 RC 200 ms               s62 | nominal  0.00 hardnet  0.00 GTq  9.37 GTopp  0.37 oFRICg  0.21 oFRICvol  0.58 oFRICgAll  0.21 oRegout  0.37 | qGN  7.75 FRICvol  0.79 FRICg  0.31/ 0.33/ 0.33 opp  0.35 HKflux  5.89 HKreg  8.04
+M4 delay 100 + transfer 1  s61 | nominal 14.28 hardnet 12.36 GTq 27.70 GTopp  0.11 oFRICg  1.47 oFRICvol  1.51 oFRICgAll  1.47 oRegout  0.11 | qGN 23.09 FRICvol  1.83 FRICg  1.69/ 1.86/ 1.70 opp  0.00 HKflux 17.91 HKreg 22.96
+M4 delay 100 + transfer 1  s62 | nominal 14.28 hardnet 12.36 GTq 27.70 GTopp  0.11 oFRICg  1.47 oFRICvol  1.51 oFRICgAll  1.47 oRegout  0.11 | qGN 23.07 FRICvol  2.02 FRICg  1.78/ 1.99/ 1.81 opp  0.00 HKflux 17.93 HKreg 22.98
+          <strong>index</strong>          <strong>M0_value</strong>    <strong>mean_transfer_free_M2M3</strong>    <strong>slope_vs_nominal_M0M1</strong>    <strong>reference_target</strong>                               <strong>target_role</strong>                                 <strong>bias</strong>      <strong>MAE_all</strong>    <strong>MAE_nonM0</strong>    <strong>r_nominal</strong>    <strong>r_hardnet</strong>     <strong>r_GTq</strong>     <strong>r_GTopp</strong>    <strong>r_oFRICg</strong>    <strong>r_oFRICvol</strong>    <strong>r_oFRICgAll</strong>    <strong>r_oRegout</strong>
+    <strong>_________________</strong>    <strong>________</strong>    <strong>_______________________</strong>    <strong>_____________________</strong>    <strong>________________</strong>    <strong>_________________________________________________________________</strong>    <strong>________</strong>    <strong>_______</strong>    <strong>_________</strong>    <strong>_________</strong>    <strong>_________</strong>    <strong>_______</strong>    <strong>_______</strong>    <strong>________</strong>    <strong>__________</strong>    <strong>___________</strong>    <strong>_________</strong>
+
+    {'qGN'          }     0.95965             4.5313                    1.4873            {'GTq'      }      {'matched functional'                                           }      -1.975     2.1494      2.2684      0.98294      0.98294     0.99942    0.81071    0.90053      0.86118        0.90053       0.81071 
+    {'FRICvol'      }     0.25523            0.63014                   0.61352            {'oFRICvol' }      {'matched functional'                                           }     0.07081     0.3433      0.3521      0.84646      0.84646      0.8665    0.99195     0.9937      0.99955         0.9937       0.99195 
+    {'FRICg_volROI' }     0.06074            0.36253                    0.3328            {'oFRICg'   }      {'matched functional'                                           }    0.053213    0.10257     0.10675      0.88456      0.88456     0.90695    0.97249    0.99888      0.99091        0.99888       0.97249 
+    {'FRICg_unitROI'}    0.079022            0.38864                   0.34005            {'oFRICg'   }      {'sensitivity vs primary oracle (unit weights)'                 }     0.12129    0.16568     0.17434      0.89145      0.89145     0.91326    0.96833    0.99814      0.98846        0.99814       0.96833 
+    {'FRICg_volAll' }    0.095636             0.4119                   0.33147            {'oFRICgAll'}      {'matched functional'                                           }    0.086896    0.12651      0.1296      0.88223      0.88223     0.90529    0.97323      0.999      0.99132          0.999       0.97323 
+    {'opp'          }           0            0.22157                   0.46405            {'GTopp'    }      {'matched functional'                                           }    -0.50093    0.50093     0.55103       0.7778       0.7778     0.79722    0.99976    0.97211       0.9934        0.97211       0.99976 
+    {'regout'       }           0            0.22157                   0.46405            {'oRegout'  }      {'matched functional'                                           }    -0.50093    0.50093     0.55103       0.7778       0.7778     0.79722    0.99976    0.97211       0.9934        0.97211       0.99976 
+    {'Sang'         }     0.60346             1.1147                   0.18422            {0×0 char   }      {'no own oracle'                                                }         NaN        NaN         NaN      0.70886      0.70886     0.77391    0.96977    0.95645      0.96552        0.95645       0.96977 
+    {'HKflux'       }      1.0312             3.5102                    1.1399            {'GTq'      }      {'cross-target (common regional target; r_flux = r_reg - r_src)'}     -4.5166     4.7041      5.0714      0.98449      0.98449     0.99912    0.80961     0.8996      0.86019         0.8996       0.80961 
+    {'HKreg'        }      1.0924             4.7202                    1.5015            {'GTq'      }      {'matched functional'                                           }     -1.7808     1.9794      2.0681      0.98217      0.98217     0.99926    0.81509    0.90362      0.86492        0.90362       0.81509 
+
+          <strong>index</strong>          <strong>r_nominal_noM1x2</strong>    <strong>r_hardnet_noM1x2</strong>    <strong>r_GTq_noM1x2</strong>    <strong>r_GTopp_noM1x2</strong>    <strong>r_oFRICg_noM1x2</strong>    <strong>r_oFRICvol_noM1x2</strong>    <strong>r_oFRICgAll_noM1x2</strong>    <strong>r_oRegout_noM1x2</strong>
+    <strong>_________________</strong>    <strong>________________</strong>    <strong>________________</strong>    <strong>____________</strong>    <strong>______________</strong>    <strong>_______________</strong>    <strong>_________________</strong>    <strong>__________________</strong>    <strong>________________</strong>
+
+    {'qGN'          }         0.95329             0.95329            0.99874         0.08096           0.78147             0.72064              0.78147               0.08096    
+    {'FRICvol'      }         0.67115             0.67115            0.82875         0.56002            0.9855             0.98274               0.9855               0.56002    
+    {'FRICg_volROI' }         0.75261             0.75261            0.86741         0.43536           0.98307             0.94496              0.98307               0.43536    
+    {'FRICg_unitROI'}         0.77411             0.77411            0.88043         0.39833           0.97484             0.93107              0.97484               0.39833    
+    {'FRICg_volAll' }          0.7409              0.7409            0.86072         0.44761           0.98481             0.94892              0.98481               0.44761    
+    {'opp'          }        -0.27527            -0.27527         -0.0049356         0.97668            0.4366             0.57977               0.4366               0.97668    
+    {'regout'       }        -0.27527            -0.27527         -0.0049356         0.97668            0.4366             0.57977               0.4366               0.97668    
+    {'Sang'         }        -0.21231            -0.21231           0.087718         0.93516           0.50596             0.63106              0.50596               0.93516    
+    {'HKflux'       }         0.95761             0.95761            0.99785        0.072533           0.77833             0.71549              0.77833              0.072533    
+    {'HKreg'        }         0.95128             0.95128            0.99867        0.088253           0.78357              0.7243              0.78357              0.088253    
+
+Targets: nominal = 100 Q0/TV (imposed redistribution amplitude of the generator); hardnet = 100 gamma Q0/TV, gamma = 0.8658 (net displacement into the hard P region).
+bias/MAE against the reference target in the same unit; target_role says whether it is the matched functional, a sensitivity comparison or a cross-target benchmark; Sang has no own oracle. MAE_nonM0 excludes M0 by name.
+Units: qGN, FRICvol, opp, regout, Sang, HK in %TV of the breath; FRICg in % of the pixel impedance change (a fraction, not %TV).
+r_* = Pearson r over 11 conditions (seed means); slope = d index / d nominal amplitude over M0, M1 (4 points).
+
+===== Part A (R2-02): row space of the linearized model =====
+lung elements: A 208 x 6345, unweighted (iid noise), s1 2.482e-02, rank() 104
+  rank() default   r 104 s_r/s1 2.6e-06 | eta S 0.2990 N 0.3058 G 0.1084 | witness dS +1.00 dN  -0.878 dG  +0.122 %TV | ||Av||/(sig sqrt m) 2.83e-14 | max|v|/max(base) 0.264 neg vol 0.000
+  s > 1e-06 s1     r 104 s_r/s1 2.6e-06 | eta S 0.2990 N 0.3058 G 0.1084 | witness dS +1.00 dN  -0.878 dG  +0.122 %TV | ||Av||/(sig sqrt m) 2.83e-14 | max|v|/max(base) 0.264 neg vol 0.000
+  s > 1e-04 s1     r  90 s_r/s1 1.0e-04 | eta S 0.3172 N 0.3262 G 0.1121 | witness dS +1.00 dN  -0.890 dG  +0.110 %TV | ||Av||/(sig sqrt m) 1.45e-04 | max|v|/max(base) 0.299 neg vol 0.000
+  s > 1e-03 s1     r  72 s_r/s1 1.1e-03 | eta S 0.3255 N 0.3323 G 0.1301 | witness dS +1.00 dN  -0.849 dG  +0.151 %TV | ||Av||/(sig sqrt m) 9.97e-04 | max|v|/max(base) 0.271 neg vol 0.000
+  s > 1e-02 s1     r  51 s_r/s1 1.1e-02 | eta S 0.3491 N 0.3507 G 0.1625 | witness dS +1.00 dN  -0.776 dG  +0.224 %TV | ||Av||/(sig sqrt m) 1.75e-02 | max|v|/max(base) 0.230 neg vol 0.000
+clusters: A 208 x 788, unweighted (iid noise), s1 6.198e-02, rank() 104
+  rank() default   r 104 s_r/s1 2.0e-06 | eta S 0.2719 N 0.2730 G 0.0761 | witness dS +1.00 dN  -0.929 dG  +0.071 %TV | ||Av||/(sig sqrt m) 2.68e-14 | max|v|/max(base) 0.204 neg vol 0.000
+  s > 1e-06 s1     r 104 s_r/s1 2.0e-06 | eta S 0.2719 N 0.2730 G 0.0761 | witness dS +1.00 dN  -0.929 dG  +0.071 %TV | ||Av||/(sig sqrt m) 2.68e-14 | max|v|/max(base) 0.204 neg vol 0.000
+  s > 1e-04 s1     r  88 s_r/s1 1.2e-04 | eta S 0.2993 N 0.3006 G 0.0819 | witness dS +1.00 dN  -0.933 dG  +0.067 %TV | ||Av||/(sig sqrt m) 2.11e-04 | max|v|/max(base) 0.207 neg vol 0.000
+  s > 1e-03 s1     r  69 s_r/s1 1.1e-03 | eta S 0.3091 N 0.3103 G 0.1020 | witness dS +1.00 dN  -0.899 dG  +0.101 %TV | ||Av||/(sig sqrt m) 1.35e-03 | max|v|/max(base) 0.203 neg vol 0.000
+  s > 1e-02 s1     r  49 s_r/s1 1.0e-02 | eta S 0.3316 N 0.3252 G 0.1386 | witness dS +1.00 dN  -0.809 dG  +0.191 %TV | ||Av||/(sig sqrt m) 1.71e-02 | max|v|/max(base) 0.177 neg vol 0.000
+Noise: sd 4.741e-05 per measurement (1 %), expected noise norm 6.837e-04; TVref 8.8850e-02 (M0 breath 1).
+
+===== Part B (R2-02): transfer vs airway reallocation with equal regional sums =====
+beta [-2.5112 2.0531]; inspiratory steps per record 45
+dose 0.5 | regional-sum diff / TV: fine 1.6e-15, recon 2.2e-05 | min insp increment: cA +0.000548 cP +0.000548 (steps < 0: 0, 0) | elements with an inspiratory decrease: 0.0000 of lung volume | min hard-region insp increment A +2.159e-04 P +2.708e-04 | min lung conductivity 0.2869 | airway-only admissible 1
+dose 0.5 | ||V_A - V_B||_F / sigma = 21.33 over 93 frames (2 complete breaths analysed, per breath [12.31 12.31]); max_t ||dV|| / max_t ||V_A - V_H|| = 0.0032
+  A transfer            | true: GTq 12.4317 GTopp  0.000 FRICg  0.000 FRICvol  0.000 Sang  0.000 | GN: qGN 10.6394 opp  0.000 FRICg  0.057 FRICvol  0.215 Sang  0.569
+  B constructed airway  | true: GTq 12.4278 GTopp  0.000 FRICg  0.000 FRICvol  0.000 Sang  0.000 | GN: qGN 10.6499 opp  0.000 FRICg  0.057 FRICvol  0.215 Sang  0.569
+dose 1.0 | regional-sum diff / TV: fine 1.2e-15, recon 4.4e-05 | min insp increment: cA -0.001396 cP -0.001730 (steps < 0: 6, 6) | elements with an inspiratory decrease: 0.7599 of lung volume | min hard-region insp increment A +8.674e-19 P -1.914e-04 | min lung conductivity 0.2869 | airway-only admissible 0
+dose 1.0 | ||V_A - V_B||_F / sigma = 42.39 over 93 frames (2 complete breaths analysed, per breath [24.48 24.48]); max_t ||dV|| / max_t ||V_A - V_H|| = 0.0064
+  A transfer            | true: GTq 24.8636 GTopp  0.217 FRICg  1.625 FRICvol  1.679 Sang  0.000 | GN: qGN 21.3957 opp  0.000 FRICg  1.732 FRICvol  1.994 Sang  0.443
+  B constructed airway  | true: GTq 24.8558 GTopp  0.214 FRICg  1.629 FRICvol  1.684 Sang  0.000 | GN: qGN 21.4281 opp  0.000 FRICg  1.737 FRICvol  1.995 Sang  0.439
+
+Done 2026-12-09 19:30:02. Outputs in C:\Hoang\HK-dEIT\R2_results
