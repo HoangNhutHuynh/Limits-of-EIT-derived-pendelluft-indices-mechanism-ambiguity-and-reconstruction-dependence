@@ -1,0 +1,859 @@
+draeger: done (skipped)
+
+################ swisstom ################
+  13-Nov-2026 11:44:35: Reading EIT frame     0/1550  100/1550  200/1550  300/1550  400/1550  500/1550  600/1550  700/1550  800/1550  900/1550 1000/1550 1100/1550 1200/1550 1300/1550 1400/1550 1500/1550Done (0.023 s)
+swisstom: 1024 rows x 1550 frames, 28.04 fps, meas_select 736 of 1024
+rates: RR 0.08 Hz (4.8 /min), HR 0.81 Hz (48 /min, prominence 5.6) -> fc 0.42 Hz | 55 s
+[Warning:
+================================================================================
+If you use NG_MK_EXTRUDED_MODEL in a publication, please cite:
+
+B Grychtol et al. (2012) "Impact of model shape mismatch on reconstruction
+quality in Electrical Impedance Tomography" IEEE Trans Med Imag 31(9) <a href="matlab: web http://www.sce.carleton.ca/faculty/adler/publications/2012/grychtol-2012-model-shape-EIT.pdf -browser">PDF</a>
+DOI:<a href="matlab: web http://dx.doi.org/10.1109/TMI.2012.2200904 -browser">10.1109/TMI.2012.2200904</a>
+================================================================================] 
+Continuing in  210
+ 
+C:\Hoang\HK-dEIT>set NETGEN=C:/Hoang/HK-dEIT/eidors-v3.12-ng/eidors/../Netgen-5.3_x64/bin  
+ 
+C:\Hoang\HK-dEIT>set NETGENDIR=C:/Hoang/HK-dEIT/eidors-v3.12-ng/eidors/../Netgen-5.3_x64/bin  
+ 
+C:\Hoang\HK-dEIT>"C:/Hoang/HK-dEIT/eidors-v3.12-ng/eidors/../Netgen-5.3_x64/bin/netgen.exe" -batchmode -geofile="C:\Users\Hoang\AppData\Local\Temp\tp7c0fc742_3cec_4352_8590_0e79b8e94ec7.geo"  -meshfile="C:\Users\Hoang\AppData\Local\Temp\tp7c0fc742_3cec_4352_8590_0e79b8e94ec7.vol"  
+NETGEN-5.3 
+Developed by Joachim Schoeberl at 
+2010-xxxx Vienna University of Technology 
+2006-2010 RWTH Aachen University 
+1996-2006 Johannes Kepler University Linz 
+optfile C:/Hoang/HK-dEIT/ng.opt does not exist - using default values 
+no OpenGL 
+ Load CSG geometry file C:\Users\Hoang\AppData\Local\Temp\tp7c0fc742_3cec_4352_8590_0e79b8e94ec7.geo 
+ Calc Triangle Approximation 
+ Object 0 has 269523 triangles 
+ Object 1 has 269523 triangles 
+ Object 2 has 269523 triangles 
+ Object 3 has 72434 triangles 
+ Object 4 has 80613 triangles 
+ Object 5 has 19085 triangles 
+ Object 6 has 17361 triangles 
+ Object 7 has 15603 triangles 
+ Object 8 has 15108 triangles 
+ Object 9 has 15492 triangles 
+ Object 10 has 15913 triangles 
+ Object 11 has 15439 triangles 
+ Object 12 has 16005 triangles 
+ Object 13 has 14257 triangles 
+ Object 14 has 15304 triangles 
+ Object 15 has 13859 triangles 
+ Object 16 has 15758 triangles 
+ Object 17 has 16161 triangles 
+ Object 18 has 16408 triangles 
+ Object 19 has 16128 triangles 
+ Object 20 has 15846 triangles 
+ Object 21 has 17768 triangles 
+ Object 22 has 15999 triangles 
+ Object 23 has 15762 triangles 
+ Object 24 has 16551 triangles 
+ Object 25 has 16637 triangles 
+ Object 26 has 15428 triangles 
+ Object 27 has 13630 triangles 
+ Object 28 has 15484 triangles 
+ Object 29 has 14265 triangles 
+ Object 30 has 16184 triangles 
+ Object 31 has 15306 triangles 
+ Object 32 has 15756 triangles 
+ Object 33 has 16057 triangles 
+ Object 34 has 15397 triangles 
+ Object 35 has 15799 triangles 
+ Object 36 has 15932 triangles 
+ Start Findpoints 
+ Analyze spec points 
+ Find edges 
+ Start Findpoints 
+ Analyze spec points 
+ Find edges 
+ Start Findpoints 
+ Analyze spec points 
+ Find edges 
+ Surface 1 / 247 
+ Optimize Surface 
+ Surface 2 / 247 
+ Optimize Surface 
+ Surface 3 / 247 
+ Optimize Surface 
+ Surface 4 / 247 
+ Optimize Surface 
+ Surface 5 / 247 
+ Optimize Surface 
+ Surface 6 / 247 
+ Optimize Surface 
+ Surface 7 / 247 
+ Optimize Surface 
+ Surface 8 / 247 
+ Optimize Surface 
+ Surface 9 / 247 
+ Optimize Surface 
+ Surface 10 / 247 
+ Optimize Surface 
+ Surface 11 / 247 
+ Optimize Surface 
+ Surface 12 / 247 
+ Optimize Surface 
+ Surface 13 / 247 
+ Optimize Surface 
+ Surface 14 / 247 
+ Optimize Surface 
+ Surface 15 / 247 
+ Optimize Surface 
+ Surface 16 / 247 
+ Optimize Surface 
+ Surface 17 / 247 
+ Optimize Surface 
+ Surface 18 / 247 
+ Optimize Surface 
+ Surface 19 / 247 
+ Optimize Surface 
+ Surface 20 / 247 
+ Optimize Surface 
+ Surface 21 / 247 
+ Optimize Surface 
+ Surface 22 / 247 
+ Optimize Surface 
+ Surface 23 / 247 
+ Optimize Surface 
+ Surface 24 / 247 
+ Optimize Surface 
+ Surface 25 / 247 
+ Optimize Surface 
+ Surface 26 / 247 
+ Optimize Surface 
+ Surface 27 / 247 
+ Optimize Surface 
+ Surface 28 / 247 
+ Optimize Surface 
+ Surface 29 / 247 
+ Optimize Surface 
+ Surface 30 / 247 
+ Optimize Surface 
+ Surface 31 / 247 
+ Optimize Surface 
+ Surface 32 / 247 
+ Optimize Surface 
+ Surface 33 / 247 
+ Optimize Surface 
+ Surface 34 / 247 
+ Optimize Surface 
+ Surface 35 / 247 
+ Optimize Surface 
+ Surface 36 / 247 
+ Optimize Surface 
+ Surface 37 / 247 
+ Optimize Surface 
+ Surface 38 / 247 
+ Optimize Surface 
+ Surface 39 / 247 
+ Optimize Surface 
+ Surface 40 / 247 
+ Optimize Surface 
+ Surface 41 / 247 
+ Optimize Surface 
+ Surface 42 / 247 
+ Optimize Surface 
+ Surface 43 / 247 
+ Optimize Surface 
+ Surface 44 / 247 
+ Optimize Surface 
+ Surface 45 / 247 
+ Optimize Surface 
+ Surface 46 / 247 
+ Optimize Surface 
+ Surface 47 / 247 
+ Optimize Surface 
+ Surface 48 / 247 
+ Optimize Surface 
+ Surface 49 / 247 
+ Optimize Surface 
+ Surface 50 / 247 
+ Optimize Surface 
+ Surface 51 / 247 
+ Optimize Surface 
+ Surface 52 / 247 
+ Optimize Surface 
+ Surface 53 / 247 
+ Optimize Surface 
+ Surface 54 / 247 
+ Optimize Surface 
+ Surface 55 / 247 
+ Optimize Surface 
+ Surface 56 / 247 
+ Optimize Surface 
+ Surface 57 / 247 
+ Optimize Surface 
+ Surface 58 / 247 
+ Optimize Surface 
+ Surface 59 / 247 
+ Optimize Surface 
+ Surface 60 / 247 
+ Optimize Surface 
+ Surface 61 / 247 
+ Optimize Surface 
+ Surface 62 / 247 
+ Optimize Surface 
+ Surface 63 / 247 
+ Optimize Surface 
+ Surface 64 / 247 
+ Optimize Surface 
+ Surface 65 / 247 
+ Optimize Surface 
+ Surface 66 / 247 
+ Optimize Surface 
+ Surface 67 / 247 
+ Optimize Surface 
+ Surface 68 / 247 
+ Optimize Surface 
+ Surface 69 / 247 
+ Optimize Surface 
+ Surface 70 / 247 
+ Optimize Surface 
+ Surface 71 / 247 
+ Optimize Surface 
+ Surface 72 / 247 
+ Optimize Surface 
+ Surface 73 / 247 
+ Optimize Surface 
+ Surface 74 / 247 
+ Optimize Surface 
+ Surface 75 / 247 
+ Optimize Surface 
+ Surface 76 / 247 
+ Optimize Surface 
+ Surface 77 / 247 
+ Optimize Surface 
+ Surface 78 / 247 
+ Optimize Surface 
+ Surface 79 / 247 
+ Optimize Surface 
+ Surface 80 / 247 
+ Optimize Surface 
+ Surface 81 / 247 
+ Optimize Surface 
+ Surface 82 / 247 
+ Optimize Surface 
+ Surface 83 / 247 
+ Optimize Surface 
+ Surface 84 / 247 
+ Optimize Surface 
+ Surface 85 / 247 
+ Optimize Surface 
+ Surface 86 / 247 
+ Optimize Surface 
+ Surface 87 / 247 
+ Optimize Surface 
+ Surface 88 / 247 
+ Optimize Surface 
+ Surface 89 / 247 
+ Optimize Surface 
+ Surface 90 / 247 
+ Optimize Surface 
+ Surface 91 / 247 
+ Optimize Surface 
+ Surface 92 / 247 
+ Optimize Surface 
+ Surface 93 / 247 
+ Optimize Surface 
+ Surface 94 / 247 
+ Optimize Surface 
+ Surface 95 / 247 
+ Optimize Surface 
+ Surface 96 / 247 
+ Optimize Surface 
+ Surface 97 / 247 
+ Optimize Surface 
+ Surface 98 / 247 
+ Optimize Surface 
+ Surface 99 / 247 
+ Optimize Surface 
+ Surface 100 / 247 
+ Optimize Surface 
+ Surface 101 / 247 
+ Optimize Surface 
+ Surface 102 / 247 
+ Optimize Surface 
+ Surface 103 / 247 
+ Optimize Surface 
+ Surface 104 / 247 
+ Optimize Surface 
+ Surface 105 / 247 
+ Optimize Surface 
+ Surface 106 / 247 
+ Optimize Surface 
+ Surface 107 / 247 
+ Optimize Surface 
+ Surface 108 / 247 
+ Optimize Surface 
+ Surface 109 / 247 
+ Optimize Surface 
+ Surface 110 / 247 
+ Optimize Surface 
+ Surface 111 / 247 
+ Optimize Surface 
+ Surface 112 / 247 
+ Optimize Surface 
+ Surface 113 / 247 
+ Optimize Surface 
+ Surface 114 / 247 
+ Optimize Surface 
+ Surface 115 / 247 
+ Optimize Surface 
+ Surface 116 / 247 
+ Optimize Surface 
+ Surface 117 / 247 
+ Optimize Surface 
+ Surface 118 / 247 
+ Optimize Surface 
+ Surface 119 / 247 
+ Optimize Surface 
+ Surface 120 / 247 
+ Optimize Surface 
+ Surface 121 / 247 
+ Optimize Surface 
+ Surface 122 / 247 
+ Optimize Surface 
+ Surface 123 / 247 
+ Optimize Surface 
+ Surface 124 / 247 
+ Optimize Surface 
+ Surface 125 / 247 
+ Optimize Surface 
+ Surface 126 / 247 
+ Optimize Surface 
+ Surface 127 / 247 
+ Optimize Surface 
+ Surface 128 / 247 
+ Optimize Surface 
+ Surface 129 / 247 
+ Optimize Surface 
+ Surface 130 / 247 
+ Optimize Surface 
+ Surface 131 / 247 
+ Optimize Surface 
+ Surface 132 / 247 
+ Optimize Surface 
+ Surface 133 / 247 
+ Optimize Surface 
+ Surface 134 / 247 
+ Optimize Surface 
+ Surface 135 / 247 
+ Optimize Surface 
+ Surface 136 / 247 
+ Optimize Surface 
+ Surface 137 / 247 
+ Optimize Surface 
+ Surface 138 / 247 
+ Optimize Surface 
+ Surface 139 / 247 
+ Optimize Surface 
+ Surface 140 / 247 
+ Optimize Surface 
+ Surface 141 / 247 
+ Optimize Surface 
+ Surface 142 / 247 
+ Optimize Surface 
+ Surface 143 / 247 
+ Optimize Surface 
+ Surface 144 / 247 
+ Optimize Surface 
+ Surface 145 / 247 
+ Optimize Surface 
+ Surface 146 / 247 
+ Optimize Surface 
+ Surface 147 / 247 
+ Optimize Surface 
+ Surface 148 / 247 
+ Optimize Surface 
+ Surface 149 / 247 
+ Optimize Surface 
+ Surface 150 / 247 
+ Optimize Surface 
+ Surface 151 / 247 
+ Optimize Surface 
+ Surface 152 / 247 
+ Optimize Surface 
+ Surface 153 / 247 
+ Optimize Surface 
+ Surface 154 / 247 
+ Optimize Surface 
+ Surface 155 / 247 
+ Optimize Surface 
+ Surface 156 / 247 
+ Optimize Surface 
+ Surface 157 / 247 
+ Optimize Surface 
+ Surface 158 / 247 
+ Optimize Surface 
+ Surface 159 / 247 
+ Optimize Surface 
+ Surface 160 / 247 
+ Optimize Surface 
+ Surface 161 / 247 
+ Optimize Surface 
+ Surface 162 / 247 
+ Optimize Surface 
+ Surface 163 / 247 
+ Optimize Surface 
+ Surface 164 / 247 
+ Optimize Surface 
+ Surface 165 / 247 
+ Optimize Surface 
+ Surface 166 / 247 
+ Optimize Surface 
+ Surface 167 / 247 
+ Optimize Surface 
+ Surface 168 / 247 
+ Optimize Surface 
+ Surface 169 / 247 
+ Optimize Surface 
+ Surface 170 / 247 
+ Optimize Surface 
+ Surface 171 / 247 
+ Optimize Surface 
+ Surface 172 / 247 
+ Optimize Surface 
+ Surface 173 / 247 
+ Optimize Surface 
+ Surface 174 / 247 
+ Optimize Surface 
+ Surface 175 / 247 
+ Optimize Surface 
+ Surface 176 / 247 
+ Optimize Surface 
+ Surface 177 / 247 
+ Optimize Surface 
+ Surface 178 / 247 
+ Optimize Surface 
+ Surface 179 / 247 
+ Optimize Surface 
+ Surface 180 / 247 
+ Optimize Surface 
+ Surface 181 / 247 
+ Optimize Surface 
+ Surface 182 / 247 
+ Optimize Surface 
+ Surface 183 / 247 
+ Optimize Surface 
+ Surface 184 / 247 
+ Optimize Surface 
+ Surface 185 / 247 
+ Optimize Surface 
+ Surface 186 / 247 
+ Optimize Surface 
+ Surface 187 / 247 
+ Optimize Surface 
+ Surface 188 / 247 
+ Optimize Surface 
+ Surface 189 / 247 
+ Optimize Surface 
+ Surface 190 / 247 
+ Optimize Surface 
+ Surface 191 / 247 
+ Optimize Surface 
+ Surface 192 / 247 
+ Optimize Surface 
+ Surface 193 / 247 
+ Optimize Surface 
+ Surface 194 / 247 
+ Optimize Surface 
+ Surface 195 / 247 
+ Optimize Surface 
+ Surface 196 / 247 
+ Optimize Surface 
+ Surface 197 / 247 
+ Optimize Surface 
+ Surface 198 / 247 
+ Optimize Surface 
+ Surface 199 / 247 
+ Optimize Surface 
+ Surface 200 / 247 
+ Optimize Surface 
+ Surface 201 / 247 
+ Optimize Surface 
+ Surface 202 / 247 
+ Optimize Surface 
+ Surface 203 / 247 
+ Optimize Surface 
+ Surface 204 / 247 
+ Optimize Surface 
+ Surface 205 / 247 
+ Optimize Surface 
+ Surface 206 / 247 
+ Optimize Surface 
+ Surface 207 / 247 
+ Optimize Surface 
+ Surface 208 / 247 
+ Optimize Surface 
+ Surface 209 / 247 
+ Optimize Surface 
+ Surface 210 / 247 
+ Optimize Surface 
+ Surface 211 / 247 
+ Optimize Surface 
+ Surface 212 / 247 
+ Optimize Surface 
+ Surface 213 / 247 
+ Optimize Surface 
+ Surface 214 / 247 
+ Optimize Surface 
+ Surface 215 / 247 
+ Optimize Surface 
+ Surface 216 / 247 
+ Optimize Surface 
+ Surface 217 / 247 
+ Optimize Surface 
+ Surface 218 / 247 
+ Optimize Surface 
+ Surface 219 / 247 
+ Optimize Surface 
+ Surface 220 / 247 
+ Optimize Surface 
+ Surface 221 / 247 
+ Optimize Surface 
+ Surface 222 / 247 
+ Optimize Surface 
+ Surface 223 / 247 
+ Optimize Surface 
+ Surface 224 / 247 
+ Optimize Surface 
+ Surface 225 / 247 
+ Optimize Surface 
+ Surface 226 / 247 
+ Optimize Surface 
+ Surface 227 / 247 
+ Optimize Surface 
+ Surface 228 / 247 
+ Optimize Surface 
+ Surface 229 / 247 
+ Optimize Surface 
+ Surface 230 / 247 
+ Optimize Surface 
+ Surface 231 / 247 
+ Optimize Surface 
+ Surface 232 / 247 
+ Optimize Surface 
+ Surface 233 / 247 
+ Optimize Surface 
+ Surface 234 / 247 
+ Optimize Surface 
+ Surface 235 / 247 
+ Optimize Surface 
+ Surface 236 / 247 
+ Optimize Surface 
+ Surface 237 / 247 
+ Optimize Surface 
+ Surface 238 / 247 
+ Optimize Surface 
+ Surface 239 / 247 
+ Optimize Surface 
+ Surface 240 / 247 
+ Optimize Surface 
+ Surface 241 / 247 
+ Optimize Surface 
+ Surface 242 / 247 
+ Optimize Surface 
+ Surface 243 / 247 
+ Optimize Surface 
+ Surface 244 / 247 
+ Optimize Surface 
+ Surface 245 / 247 
+ Optimize Surface 
+ Surface 246 / 247 
+ Optimize Surface 
+ Surface 247 / 247 
+ Optimize Surface 
+  
+ Meshing subdomain 1 of 37 
+  
+ Meshing subdomain 2 of 37 
+  
+ Meshing subdomain 3 of 37 
+ Delaunay meshing 
+ start tetmeshing 
+ Success ! 
+ 9611 points, 26314 elements 
+  
+ Meshing subdomain 4 of 37 
+ Delaunay meshing 
+ start tetmeshing 
+ Success ! 
+ 9875 points, 29697 elements 
+  
+ Meshing subdomain 5 of 37 
+ Delaunay meshing 
+ start tetmeshing 
+ Success ! 
+ 10219 points, 33727 elements 
+  
+ Meshing subdomain 6 of 37 
+ Delaunay meshing 
+ start tetmeshing 
+ Success ! 
+ 10232 points, 34097 elements 
+  
+ Meshing subdomain 7 of 37 
+ Delaunay meshing 
+ start tetmeshing 
+ Success ! 
+ 10247 points, 34513 elements 
+  
+ Meshing subdomain 8 of 37 
+ Delaunay meshing 
+ start tetmeshing 
+ Success ! 
+ 10264 points, 34889 elements 
+  
+ Meshing subdomain 9 of 37 
+ Delaunay meshing 
+ start tetmeshing 
+ Success ! 
+ 10271 points, 35228 elements 
+  
+ Meshing subdomain 10 of 37 
+ Delaunay meshing 
+ start tetmeshing 
+ Success ! 
+ 10280 points, 35601 elements 
+  
+ Meshing subdomain 11 of 37 
+ Delaunay meshing 
+ start tetmeshing 
+ Success ! 
+ 10284 points, 35919 elements 
+  
+ Meshing subdomain 12 of 37 
+ Delaunay meshing 
+ start tetmeshing 
+ Success ! 
+ 10295 points, 36302 elements 
+  
+ Meshing subdomain 13 of 37 
+ Delaunay meshing 
+ start tetmeshing 
+ Success ! 
+ 10305 points, 36659 elements 
+  
+ Meshing subdomain 14 of 37 
+ Delaunay meshing 
+ start tetmeshing 
+ Success ! 
+ 10317 points, 37063 elements 
+  
+ Meshing subdomain 15 of 37 
+ Delaunay meshing 
+ start tetmeshing 
+ Success ! 
+ 10333 points, 37471 elements 
+  
+ Meshing subdomain 16 of 37 
+ Delaunay meshing 
+ start tetmeshing 
+ Success ! 
+ 10340 points, 37826 elements 
+  
+ Meshing subdomain 17 of 37 
+ Delaunay meshing 
+ start tetmeshing 
+ Success ! 
+ 10353 points, 38215 elements 
+  
+ Meshing subdomain 18 of 37 
+ Delaunay meshing 
+ start tetmeshing 
+ Success ! 
+ 10365 points, 38589 elements 
+  
+ Meshing subdomain 19 of 37 
+ Delaunay meshing 
+ start tetmeshing 
+ Success ! 
+ 10377 points, 38949 elements 
+  
+ Meshing subdomain 20 of 37 
+ Delaunay meshing 
+ start tetmeshing 
+ Success ! 
+ 10389 points, 39299 elements 
+  
+ Meshing subdomain 21 of 37 
+ Delaunay meshing 
+ start tetmeshing 
+ Success ! 
+ 10403 points, 39731 elements 
+  
+ Meshing subdomain 22 of 37 
+ Delaunay meshing 
+ start tetmeshing 
+ Success ! 
+ 10416 points, 40115 elements 
+  
+ Meshing subdomain 23 of 37 
+ Delaunay meshing 
+ start tetmeshing 
+ Success ! 
+ 10432 points, 40565 elements 
+  
+ Meshing subdomain 24 of 37 
+ Delaunay meshing 
+ start tetmeshing 
+ Success ! 
+ 10443 points, 40922 elements 
+  
+ Meshing subdomain 25 of 37 
+ Delaunay meshing 
+ start tetmeshing 
+ Success ! 
+ 10453 points, 41278 elements 
+  
+ Meshing subdomain 26 of 37 
+ Delaunay meshing 
+ start tetmeshing 
+ Success ! 
+ 10463 points, 41652 elements 
+  
+ Meshing subdomain 27 of 37 
+ Delaunay meshing 
+ start tetmeshing 
+ Success ! 
+ 10468 points, 41972 elements 
+  
+ Meshing subdomain 28 of 37 
+ Delaunay meshing 
+ start tetmeshing 
+ Success ! 
+ 10474 points, 42332 elements 
+  
+ Meshing subdomain 29 of 37 
+ Delaunay meshing 
+ start tetmeshing 
+ Success ! 
+ 10483 points, 42684 elements 
+  
+ Meshing subdomain 30 of 37 
+ Delaunay meshing 
+ start tetmeshing 
+ Success ! 
+ 10491 points, 43043 elements 
+  
+ Meshing subdomain 31 of 37 
+ Delaunay meshing 
+ start tetmeshing 
+ Success ! 
+ 10501 points, 43391 elements 
+  
+ Meshing subdomain 32 of 37 
+ Delaunay meshing 
+ start tetmeshing 
+ Success ! 
+ 10510 points, 43761 elements 
+  
+ Meshing subdomain 33 of 37 
+ Delaunay meshing 
+ start tetmeshing 
+ Success ! 
+ 10520 points, 44141 elements 
+  
+ Meshing subdomain 34 of 37 
+ Delaunay meshing 
+ start tetmeshing 
+ Success ! 
+ 10527 points, 44493 elements 
+  
+ Meshing subdomain 35 of 37 
+ Delaunay meshing 
+ start tetmeshing 
+ Success ! 
+ 10535 points, 44842 elements 
+  
+ Meshing subdomain 36 of 37 
+ Delaunay meshing 
+ start tetmeshing 
+ Success ! 
+ 10550 points, 45209 elements 
+  
+ Meshing subdomain 37 of 37 
+ Delaunay meshing 
+ start tetmeshing 
+ Success ! 
+ 10560 points, 45594 elements 
+ Remove Illegal Elements 
+ Volume Optimization 
+ Meshing done, time = 19.197 sec 
+ Save mesh to file C:\Users\Hoang\AppData\Local\Temp\tp7c0fc742_3cec_4352_8590_0e79b8e94ec7.vol.... Please Wait! 
+ Save mesh to file .... DONE! 
+ EIDORS:[Removed 98 objects with 322081409 bytes from cache]
+orientation e1 anterior, e9 on the subject's left: heart at anterior +0.448, right +0.561
+orientation e1 anterior, e9 on the subject's right: heart at anterior +0.540, right -0.434
+ EIDORS:[Removed 99 objects with 324076198 bytes from cache]
+orientation e1 posterior, e9 on the subject's right: heart at anterior -0.386, right -0.610
+orientation e1 posterior, e9 on the subject's left: heart at anterior -0.413, right +0.642
+chosen: e1 anterior, e9 on the subject's right
+model adult_male_32el_lungs, whole thorax: 1048 clusters
+  9 fps: 2 breaths (0 not touching a hold), holds [18.4 33.2;29.4 48.6] s | GN hp 0.718 | corr(GN gas, voltage sum) +1.00
+{Error using <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('hk_core', 'C:\Hoang\HK-dEIT\hk_core.m', 143)" style="font-weight:bold">hk_core</a> (<a href="matlab: opentoline('C:\Hoang\HK-dEIT\hk_core.m',143,0)">line 143</a>)
+hk_core: vent_w must be N x 1, >= 0, not all 0
+
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('run_E7_healthy>analyse', 'C:\Hoang\HK-dEIT\run_E7_healthy.m', 217)" style="font-weight:bold">run_E7_healthy>analyse</a> (<a href="matlab: opentoline('C:\Hoang\HK-dEIT\run_E7_healthy.m',217,0)">line 217</a>)
+[rho, m, ~, info] = hk_core(-J, speye(size(J,1)), Yk, Gc, o);
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('run_E7_healthy', 'C:\Hoang\HK-dEIT\run_E7_healthy.m', 153)" style="font-weight:bold">run_E7_healthy</a> (<a href="matlab: opentoline('C:\Hoang\HK-dEIT\run_E7_healthy.m',153,0)">line 153</a>)
+    E7.(RUNS{ir,1}) = analyse(V_lp(:, 1:RUNS{ir,2}:end), RUNS{ir,2}/fps, RR, RUNS{ir,3}, fm, J, Gc, Ac, ant_c, L_ap, ...
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+} 
+cd('C:\Hoang\HK-dEIT');  clear functions; rehash
+diary('logs\E7b.log');      run_E7_healthy;     diary off
+diary('logs\E6_noise.log'); run_E6_mechanism;   diary off
+diary('logs\make_figs.log'); make_figs_HK;      diary off
+draeger: done (skipped)
+
+################ swisstom ################
+  13-Nov-2026 12:08:00: Reading EIT frame     0/1550  100/1550  200/1550  300/1550  400/1550  500/1550  600/1550  700/1550  800/1550  900/1550 1000/1550 1100/1550 1200/1550 1300/1550 1400/1550 1500/1550Done (0.067 s)
+swisstom: 1024 rows x 1550 frames, 28.04 fps, meas_select 736 of 1024
+rates: RR 0.08 Hz (4.8 /min), HR 0.81 Hz (48 /min, prominence 5.6) -> fc 0.42 Hz | 55 s
+ EIDORS:[MK_LIBRARY_MODEL: Using stored model]
+orientation e1 anterior, e9 on the subject's left: heart at anterior +0.448, right +0.561
+orientation e1 anterior, e9 on the subject's right: heart at anterior +0.540, right -0.434
+orientation e1 posterior, e9 on the subject's right: heart at anterior -0.386, right -0.610
+orientation e1 posterior, e9 on the subject's left: heart at anterior -0.413, right +0.642
+chosen: e1 anterior, e9 on the subject's right
+model adult_male_32el_lungs, whole thorax: 1048 clusters
+  end-expirations at [13.5 29.5 51.1] s
+swisstom real: no complete tidal breath outside the holds - dataset skipped
+
+################ midas ################
+load_real_eit: EITData2024_10_31_08_43_09__S01.vtm | 192 meas x 1930 frames | 19.76 fps (reader) | bad frames 0, flagged channels 0, jumps 1
+rates: RR 0.18 Hz (10.6 /min), HR 0.76 Hz (46 /min, prominence 12.0) -> fc 0.53 Hz | 93 s
+ EIDORS:[MK_LIBRARY_MODEL: Using stored model]
+orientation e1 anterior, e5 on the subject's left: heart at anterior +0.185, right +0.748
+orientation e1 anterior, e5 on the subject's right: heart at anterior +0.055, right -0.690
+ EIDORS:[Removed 682 objects with 342275164 bytes from cache]
+orientation e1 posterior, e5 on the subject's right: heart at anterior -0.065, right -0.692
+orientation e1 posterior, e5 on the subject's left: heart at anterior -0.029, right +0.545
+chosen: e1 anterior, e5 on the subject's right
+model adult_male_16el_lungs, whole thorax: 1050 clusters
+  end-expirations at [5.5 10.6 15.8 21.9 26.9 32.4 73.3 77.4 82.6 87.6 92.5] s
+  10 fps: 10 breaths (9 not touching a hold), holds [37.2;70.8] s | GN hp 0.211 | corr(GN gas, voltage sum) +1.00
+  HK: misfit 0.175, 6000 it | tidal quad P>A 3.45 A>P 7.58 %TV | holds HK md 0.54 max 1.41, GN md 0.48 (12 windows of 26 frames)
+real done (61 min)
+  end-expirations at [5.5 10.6 15.8 21.9 26.9 32.4 73.3 77.4 82.6 87.6 92.5] s
+  10 fps: 10 breaths (9 not touching a hold), holds [37.2;70.8] s | GN hp 0.211 | corr(GN gas, voltage sum) +1.00
+  HK: misfit 0.200, 1800 it | tidal quad P>A 1.17 A>P 0.76 %TV | holds HK md 1.33 max 2.48, GN md 0.85 (12 windows of 26 frames)
+null done (15 min)
+
+============ E7 healthy adults (seated): quadrature volume, % of tidal volume ============
+data     run     |  nb  nh | tidal HK quad (P>A A>P)  | tidal GN opp qGN FRIC Sang | HOLDS HK quad md / max      | holds qGN md / max | lag ms
+draeger  real    |   3   2 |  9.76  0.78 (tot 10.54) |  0.74 12.93 109.72 223.20 |   1.16 /   1.92 (n   5)  |  1.55 /  1.95 | +257
+draeger  null    |   3   2 |  0.12  0.08 (tot  0.20) |  0.09  2.00 31.58 140.41 |   0.32 /   0.33 (n   5)  |  2.25 /  2.81 | -59
+draeger  real10  |   3   2 |  9.56  0.75 (tot 10.30) |  0.52 12.73 108.54 222.99 |   1.10 /   1.88 (n   5)  |  1.56 /  1.88 | +317
+draeger  real5   |   4   2 |  9.42  0.92 (tot 10.34) |  0.87 12.76 109.61 221.84 |   1.04 /   1.80 (n   5)  |  1.44 /  1.80 | +451
+draeger  real2p5 |   3   2 |  9.50  1.29 (tot 10.80) |  0.46 13.18 110.25 228.58 |   1.10 /   1.44 (n   6)  |  1.26 /  1.70 | +314
+midas    real    |   9   1 |  3.45  7.58 (tot 11.04) |  0.25 11.67 40.17  87.56 |   0.54 /   1.41 (n  12)  |  0.48 /  1.22 | -183
+midas    null    |   9   1 |  1.17  0.76 (tot  1.93) |  0.00  1.26  6.34  18.07 |   1.33 /   2.48 (n  12)  |  0.85 /  1.51 | +25
+Reading: HOLDS = in-vivo false positive of the whole chain (no flow); compare with the tidal values and
+with the simulated / null floors. Decimated runs: effect of frames per breath on PV and lag.

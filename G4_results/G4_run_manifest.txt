@@ -1,0 +1,9 @@
+G4 run manifest, written 2026-12-09 19:30:18
+MATLAB 26.2.0.3386108 (R2026b)
+EIDORS C:\Hoang\HK-dEIT\eidors-v3.12-ng\eidors\models\mk_library_model.m
+RNG: phase_rand calls rng(seed) (default generator, Mersenne Twister); seeds per run in G4_*_runs.csv
+Percentile: primary prctile(x,95) of this MATLAB release; sensitivity prc_old (linear, rank 1+(n-1)p)
+Units: PV, J, C in % of the breath's own GN tidal volume (holds: median tidal GN TV of the run); N_b in GN image units
+Protocol: G4-0 as locked in rounds 4-6, amendments in rounds 7-8 (fixed-TV diagnostic, alternate percentile counts)
+Manifest rows: 148 (G4_manifest.csv; G4_manifest.csv and G4_run_manifest.txt are not hashed)
+Hashes establish file identity, not scientific validity.

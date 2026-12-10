@@ -1,0 +1,31 @@
+file,state,level,label,segment,breaths_in_segment,first_breath_dropped,breaths_retained,status
+g08-c003,normal,1,ZEEP,11,4,1,3,analysed
+g08-c003,normal,2,PEEP10 inc,3,4,1,3,analysed
+g08-c003,normal,3,PEEP25,6,4,1,3,analysed
+g08-c003,normal,4,PEEP10 dec,9,2,0,0,< 2 breaths after the first was dropped
+g08-c003,normal,5,ZEEP end,11,4,0,0,segment already analysed
+g08-c017,lavaged,1,ZEEP,1,7,1,6,analysed
+g08-c017,lavaged,2,PEEP10 inc,3,5,1,4,analysed
+g08-c017,lavaged,3,PEEP25,6,5,1,4,analysed
+g08-c017,lavaged,4,PEEP10 dec,9,5,1,4,analysed
+g08-c017,lavaged,5,ZEEP end,11,7,1,6,analysed
+g08-c035,surfactant,1,ZEEP,1,10,1,9,analysed
+g08-c035,surfactant,2,PEEP10 inc,3,10,1,9,analysed
+g08-c035,surfactant,3,PEEP25,6,14,1,13,analysed
+g08-c035,surfactant,4,PEEP10 dec,9,6,1,5,analysed
+g08-c035,surfactant,5,ZEEP end,11,12,1,11,analysed
+g10-c005,normal,1,ZEEP,11,3,1,2,analysed
+g10-c005,normal,2,PEEP10 inc,3,2,0,0,< 2 breaths after the first was dropped
+g10-c005,normal,3,PEEP25,6,5,1,4,analysed
+g10-c005,normal,4,PEEP10 dec,9,2,0,0,< 2 breaths after the first was dropped
+g10-c005,normal,5,ZEEP end,11,3,0,0,segment already analysed
+g10-c019,lavaged,1,ZEEP,1,7,1,6,analysed
+g10-c019,lavaged,2,PEEP10 inc,3,4,1,3,analysed
+g10-c019,lavaged,3,PEEP25,6,5,1,4,analysed
+g10-c019,lavaged,4,PEEP10 dec,9,4,1,3,analysed
+g10-c019,lavaged,5,ZEEP end,11,2,0,0,< 2 breaths after the first was dropped
+g10-c029,surfactant,1,ZEEP,1,9,1,8,analysed
+g10-c029,surfactant,2,PEEP10 inc,3,5,1,4,analysed
+g10-c029,surfactant,3,PEEP25,6,5,1,4,analysed
+g10-c029,surfactant,4,PEEP10 dec,9,4,1,3,analysed
+g10-c029,surfactant,5,ZEEP end,11,3,1,2,analysed

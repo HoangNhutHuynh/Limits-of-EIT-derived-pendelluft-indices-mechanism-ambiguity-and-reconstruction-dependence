@@ -1,0 +1,48 @@
+qc_R12 2026-12-09 19:45:36
+[Warning: 1001_d4.get: no frame rate in file or .prl - ASSUMING 13 fps. Verify from the data (e.g. cardiac peak vs
+known heart rate).] 
+[> In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('load_real_eit', 'C:\Hoang\HK-dEIT\load_real_eit.m', 100)" style="font-weight:bold">load_real_eit</a> (<a href="matlab: opentoline('C:\Hoang\HK-dEIT\load_real_eit.m',100,0)">line 100</a>)
+In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('qc_R12', 'C:\Hoang\HK-dEIT\qc_R12.m', 20)" style="font-weight:bold">qc_R12</a> (<a href="matlab: opentoline('C:\Hoang\HK-dEIT\qc_R12.m',20,0)">line 20</a>)] 
+load_real_eit: 1001_d4.get | 208 meas x 780 frames | 13 fps (assumed) | bad frames 0, flagged channels 0, jumps 20
+1001_d4: 780 frames, 20 jump frames in the record, 0 inside the analysis window 411-780
+  jump frames: [88 110 111 128 133 178 179 202 203 205 206 215 216 258 259 260 261 263 356 357]
+  jump size / median frame-to-frame change: [10 10.4 10.5 10.2 10 10.6 10.6 10.4 10.3 10.8 10.7 11.3 10.3 10.8 10.7 10.2 10.4 10.7 10.6 10.8]
+g08-c003  normal     L1 ZEEP       | segment 11:  4 breaths, first dropped 1, retained  3 | analysed
+g08-c003  normal     L2 PEEP10 inc | segment  3:  4 breaths, first dropped 1, retained  3 | analysed
+g08-c003  normal     L3 PEEP25     | segment  6:  4 breaths, first dropped 1, retained  3 | analysed
+g08-c003  normal     L4 PEEP10 dec | segment  9:  2 breaths, first dropped 0, retained  0 | < 2 breaths after the first was dropped
+g08-c003  normal     L5 ZEEP end   | segment 11:  4 breaths, first dropped 0, retained  0 | segment already analysed
+g08-c003  total breaths in the 11 segments: 38
+g08-c017  lavaged    L1 ZEEP       | segment  1:  7 breaths, first dropped 1, retained  6 | analysed
+g08-c017  lavaged    L2 PEEP10 inc | segment  3:  5 breaths, first dropped 1, retained  4 | analysed
+g08-c017  lavaged    L3 PEEP25     | segment  6:  5 breaths, first dropped 1, retained  4 | analysed
+g08-c017  lavaged    L4 PEEP10 dec | segment  9:  5 breaths, first dropped 1, retained  4 | analysed
+g08-c017  lavaged    L5 ZEEP end   | segment 11:  7 breaths, first dropped 1, retained  6 | analysed
+g08-c017  total breaths in the 11 segments: 57
+g08-c035  surfactant L1 ZEEP       | segment  1: 10 breaths, first dropped 1, retained  9 | analysed
+g08-c035  surfactant L2 PEEP10 inc | segment  3: 10 breaths, first dropped 1, retained  9 | analysed
+g08-c035  surfactant L3 PEEP25     | segment  6: 14 breaths, first dropped 1, retained 13 | analysed
+g08-c035  surfactant L4 PEEP10 dec | segment  9:  6 breaths, first dropped 1, retained  5 | analysed
+g08-c035  surfactant L5 ZEEP end   | segment 11: 12 breaths, first dropped 1, retained 11 | analysed
+g08-c035  total breaths in the 11 segments: 96
+g10-c005  normal     L1 ZEEP       | segment 11:  3 breaths, first dropped 1, retained  2 | analysed
+g10-c005  normal     L2 PEEP10 inc | segment  3:  2 breaths, first dropped 0, retained  0 | < 2 breaths after the first was dropped
+g10-c005  normal     L3 PEEP25     | segment  6:  5 breaths, first dropped 1, retained  4 | analysed
+g10-c005  normal     L4 PEEP10 dec | segment  9:  2 breaths, first dropped 0, retained  0 | < 2 breaths after the first was dropped
+g10-c005  normal     L5 ZEEP end   | segment 11:  3 breaths, first dropped 0, retained  0 | segment already analysed
+g10-c005  total breaths in the 11 segments: 36
+g10-c019  lavaged    L1 ZEEP       | segment  1:  7 breaths, first dropped 1, retained  6 | analysed
+g10-c019  lavaged    L2 PEEP10 inc | segment  3:  4 breaths, first dropped 1, retained  3 | analysed
+g10-c019  lavaged    L3 PEEP25     | segment  6:  5 breaths, first dropped 1, retained  4 | analysed
+g10-c019  lavaged    L4 PEEP10 dec | segment  9:  4 breaths, first dropped 1, retained  3 | analysed
+g10-c019  lavaged    L5 ZEEP end   | segment 11:  2 breaths, first dropped 0, retained  0 | < 2 breaths after the first was dropped
+g10-c019  total breaths in the 11 segments: 52
+g10-c029  surfactant L1 ZEEP       | segment  1:  9 breaths, first dropped 1, retained  8 | analysed
+g10-c029  surfactant L2 PEEP10 inc | segment  3:  5 breaths, first dropped 1, retained  4 | analysed
+g10-c029  surfactant L3 PEEP25     | segment  6:  5 breaths, first dropped 1, retained  4 | analysed
+g10-c029  surfactant L4 PEEP10 dec | segment  9:  4 breaths, first dropped 1, retained  3 | analysed
+g10-c029  surfactant L5 ZEEP end   | segment 11:  3 breaths, first dropped 1, retained  2 | analysed
+g10-c029  total breaths in the 11 segments: 56
+E5b: 30 slots, 24 analysed windows, 123 retained breaths, 24 first breaths dropped in analysed windows
+All breaths in the 6 recordings: 335
+Done 2026-12-09 19:45:37

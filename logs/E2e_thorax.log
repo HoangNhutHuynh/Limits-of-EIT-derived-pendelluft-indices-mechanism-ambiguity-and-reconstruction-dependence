@@ -1,0 +1,23 @@
+load_real_eit: P04P-1016.get | 208 meas x 220 frames | 13 fps (prl) | bad frames 0, flagged channels 0, jumps 0
+ EIDORS:[MK_LIBRARY_MODEL: Using stored model]
+real data: element-GN anti-phase loss 51.1 %TV | cluster-GN min gas / mean TIV -8.7
+real     | a -0.0191 corr(QG,F) -0.35 | raw P>A 1.67 A>P 4.22 | quadrature P>A 2.29 A>P 2.73 %TV | res 1e-04 4550 it 536 s
+null-g+  | a +0.0715 corr(QG,F) +1.00 | raw P>A 7.25 A>P 0.00 | quadrature P>A 0.19 A>P 0.24 %TV | res 1e-04 2500 it 271 s
+null-g-  | a -0.0591 corr(QG,F) -0.99 | raw P>A 0.00 A>P 6.06 | quadrature P>A 0.34 A>P 0.25 %TV | res 1e-04 2400 it 276 s
+inj 5    | a -0.0255 corr(QG,F) -0.50 | raw P>A 1.43 A>P 3.87 | quadrature P>A 1.84 A>P 1.52 %TV | res 1e-04 4600 it 569 s
+inj 10   | a -0.0321 corr(QG,F) -0.37 | raw P>A 4.87 A>P 7.52 | quadrature P>A 6.10 A>P 5.08 %TV | res 1e-04 4700 it 590 s
+inj 20   | a -0.0459 corr(QG,F) -0.25 | raw P>A 12.67 A>P 15.51 | quadrature P>A 14.70 A>P 12.20 %TV | res 1e-04 5050 it 657 s
+
+============ E2e: real vs in-phase floor (max of null-g+/-), %TV ============
+estimator      real P>A  floor P>A   real A>P  floor A>P
+raw                1.67       7.25       4.22       6.06
+quadrature         2.29       0.34       2.73       0.25
+
+============ E2e: dose-response on the real background (increment vs real) ============
+estimator    dir       slope     icpt       R2   increments at [5 10 20]
+raw          P>A       0.591   -1.597    0.922   [-0.114 3.33 11.1]
+raw          A>P       0.597   -1.600    0.924   [-0.0935 3.38 11.2]
+quadrature   P>A       0.655   -1.818    0.919   [-0.33 3.79 12.2]
+quadrature   A>P       0.510   -1.788    0.877   [-1.02 2.41 9.31]
+
+Detection threshold of each estimator = its floor / its slope (in injected %TV).

@@ -1,0 +1,12 @@
+load_real_eit: P04P-1016.get | 208 meas x 220 frames | 13 fps (prl) | bad frames 0, flagged channels 0, jumps 0
+ EIDORS:[MK_LIBRARY_MODEL: Using stored model]
+real data: element-GN anti-phase loss 51.1 %TV | cluster-GN min gas / mean TIV -8.7
+
+============ E2f baselines on GN images (%TV per breath; lag of posterior behind anterior) ============
+estim.   |    real | null md null p95 | real breaths > p95 | real/p95
+opp      |    0.00 |    0.00    0.13 | 3 of 9 | 0.00
+quadGN   |    5.09 |    1.12    1.48 | 9 of 9 | 3.44
+FRIC     |   53.36 |   16.78   24.91 | 9 of 9 | 2.14
+regout   |    0.00 |    0.00    0.24 | 2 of 9 | 0.00
+Sang     |  120.68 |   50.05   71.38 | 9 of 9 | 1.69
+lag (ms): real -15.8 | nulls [2.2 0.2 6.6 -12.3]

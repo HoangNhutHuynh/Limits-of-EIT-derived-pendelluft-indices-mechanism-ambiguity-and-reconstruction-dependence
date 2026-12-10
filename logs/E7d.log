@@ -1,0 +1,77 @@
+
+################ draeger ################
+  13-Nov-2026 19:54:00: Reading EIT frame     0/1200  100/1200  200/1200  300/1200  400/1200  500/1200  600/1200  700/1200  800/1200  900/1200 1000/1200 1100/1200 1200/1200Done (0.021 s)
+load_real_eit: ET_Test_File_Healthy_Lung_01.eit | 208 meas x 1200 frames | 20 fps (reader) | bad frames 0, flagged channels 0, jumps 0
+rates: RR 0.13 Hz (7.7 /min), HR 0.91 Hz (54 /min, prominence 14.2) -> fc 0.52 Hz | 60 s
+ EIDORS:[MK_LIBRARY_MODEL: Using stored model]
+orientation e1 at   -2 deg, e5 at  +88 deg (0 anterior, +90 left): heart at anterior -0.267, right -0.083
+chosen: e1 at   -2 deg, e5 at  +88 deg (0 anterior, +90 left)
+model adult_male_16el_lungs, whole thorax: 1050 clusters
+  end-expirations at [0 5.4 10.8 16 22.1 38.7 52.1 56.6 59.9] s
+  20 fps: 8 breaths (6 not touching a hold), holds [30.4 41.6;38.3 48.3] s | GN hp 0.122 | corr(GN gas, voltage sum) +1.00
+  HK: misfit 0.062, 6000 it | tidal quad P>A 1.04 A>P 5.41 %TV | holds HK md 1.08 max 2.41, GN md 1.19 (6 windows of 37 frames)
+real done (82 min)
+  end-expirations at [0 5.4 10.8 16 22.1 38.7 52.1 56.6 59.9] s
+  20 fps: 8 breaths (6 not touching a hold), holds [30.4 41.6;38.3 48.3] s | GN hp 0.122 | corr(GN gas, voltage sum) +1.00
+  HK: misfit 0.072, 4500 it | tidal quad P>A 0.36 A>P 0.41 %TV | holds HK md 0.97 max 1.75, GN md 0.73 (6 windows of 37 frames)
+null done (50 min)
+  end-expirations at [0 5.4 10.8 16 22 38.7 52.1 56.5 59.9] s
+  10 fps: 8 breaths (6 not touching a hold), holds [30.4 41.7;38.4 48.3] s | GN hp 0.122 | corr(GN gas, voltage sum) +1.00
+  HK: misfit 0.062, 5450 it | tidal quad P>A 0.93 A>P 5.29 %TV | holds HK md 1.06 max 2.26, GN md 1.16 (6 windows of 18 frames)
+real10 done (36 min)
+  end-expirations at [0 5.4 10.8 16 22 38.6 52 56.6 59.8] s
+  5 fps: 8 breaths (6 not touching a hold), holds [30.6 41.8;38.6 48.4] s | GN hp 0.122 | corr(GN gas, voltage sum) +1.00
+  HK: misfit 0.062, 5650 it | tidal quad P>A 1.01 A>P 5.40 %TV | holds HK md 0.93 max 1.39, GN md 0.99 (5 windows of 10 frames)
+real5 done (18 min)
+  end-expirations at [0 5.2 10.8 16 22 38.8 52 56.4 59.6] s
+  2 fps: 8 breaths (6 not touching a hold), holds [30.8 42;38.8 48.4] s | GN hp 0.122 | corr(GN gas, voltage sum) +1.00
+  HK: misfit 0.062, 6000 it | tidal quad P>A 1.36 A>P 5.44 %TV | holds HK md 0.79 max 2.35, GN md 0.94 (6 windows of 5 frames)
+real2p5 done (9 min)
+
+################ swisstom ################
+  13-Nov-2026 23:09:28: Reading EIT frame     0/1550  100/1550  200/1550  300/1550  400/1550  500/1550  600/1550  700/1550  800/1550  900/1550 1000/1550 1100/1550 1200/1550 1300/1550 1400/1550 1500/1550Done (0.070 s)
+swisstom: 1024 rows x 1550 frames, 28.04 fps, meas_select 736 of 1024
+rates: RR 0.08 Hz (4.8 /min), HR 0.81 Hz (48 /min, prominence 5.6) -> fc 0.42 Hz | 55 s
+ EIDORS:[MK_LIBRARY_MODEL: Using stored model]
+swisstom measurement order: GN misfit rotate_meas 0.809, no_rotate_meas 0.809 -> no_meas_current_next1
+orientation e1 at   -2 deg, e9 at  +88 deg (0 anterior, +90 left): heart at anterior +0.448, right +0.561
+chosen: e1 at   -2 deg, e9 at  +88 deg (0 anterior, +90 left)
+model adult_male_32el_lungs, whole thorax: 1048 clusters
+  end-expirations at [6.8 13.5 29.5 51.1 55.2] s
+  9 fps: 4 breaths (2 not touching a hold), holds [18.4 33.2;29.4 48.6] s | GN hp 1.14 | corr(GN gas, voltage sum) +1.00
+  HK: misfit 0.649, 3600 it | tidal quad P>A 6.77 A>P 5.08 %TV | holds HK md 1.74 max 6.07, GN md 1.18 (10 windows of 22 frames)
+real done (21 min)
+  end-expirations at [6.8 13.5 29.5 51.1 55.2] s
+  9 fps: 4 breaths (2 not touching a hold), holds [18.4 33.2;29.4 48.6] s | GN hp 1.14 | corr(GN gas, voltage sum) +1.00
+  HK: misfit 0.910, 3150 it | tidal quad P>A 3.13 A>P 0.60 %TV | holds HK md 3.50 max 9.47, GN md 1.48 (10 windows of 22 frames)
+null done (17 min)
+
+################ midas ################
+load_real_eit: EITData2024_10_31_08_43_09__S01.vtm | 192 meas x 1930 frames | 19.76 fps (reader) | bad frames 0, flagged channels 0, jumps 1
+rates: RR 0.18 Hz (10.6 /min), HR 0.76 Hz (46 /min, prominence 12.0) -> fc 0.53 Hz | 93 s
+ EIDORS:[MK_LIBRARY_MODEL: Using stored model]
+orientation e1 at   -2 deg, e5 at  +88 deg (0 anterior, +90 left): heart at anterior +0.185, right +0.748
+chosen: e1 at   -2 deg, e5 at  +88 deg (0 anterior, +90 left)
+model adult_male_16el_lungs, whole thorax: 1050 clusters
+  end-expirations at [5.5 10.6 15.8 22 26.9 32.4 73.3 77.4 82.6 87.6 92.5] s
+  10 fps: 10 breaths (9 not touching a hold), holds [37.2;70.8] s | GN hp 0.237 | corr(GN gas, voltage sum) +1.00
+  HK: misfit 0.170, 5200 it | tidal quad P>A 3.92 A>P 9.15 %TV | holds HK md 0.62 max 1.49, GN md 0.47 (12 windows of 26 frames)
+real done (54 min)
+  end-expirations at [5.5 10.6 15.8 22 26.9 32.4 73.3 77.4 82.6 87.6 92.5] s
+  10 fps: 10 breaths (9 not touching a hold), holds [37.2;70.8] s | GN hp 0.237 | corr(GN gas, voltage sum) +1.00
+  HK: misfit 0.191, 2600 it | tidal quad P>A 1.50 A>P 0.84 %TV | holds HK md 2.13 max 2.71, GN md 1.33 (12 windows of 26 frames)
+null done (23 min)
+
+============ E7 healthy adults (seated): quadrature volume, % of tidal volume ============
+data     run     |  nb  nh | tidal HK quad (P>A A>P)  | tidal GN opp qGN FRIC Sang | HOLDS HK quad md / max      | holds qGN md / max | lag ms
+draeger  real    |   6   2 |  1.04  5.41 (tot  6.46) |  0.40  7.90 71.70 148.43 |   1.08 /   2.41 (n   6)  |  1.19 /  2.58 | -624
+draeger  null    |   6   2 |  0.36  0.41 (tot  0.77) |  0.00  0.77 17.69  67.97 |   0.97 /   1.75 (n   6)  |  0.73 /  1.45 | -98
+draeger  real10  |   6   2 |  0.93  5.29 (tot  6.23) |  0.24  7.69 71.41 148.46 |   1.06 /   2.26 (n   6)  |  1.16 /  2.40 | -630
+draeger  real5   |   6   2 |  1.01  5.40 (tot  6.41) |  0.23  7.79 72.55 148.37 |   0.93 /   1.39 (n   5)  |  0.99 /  1.40 | -643
+draeger  real2p5 |   6   2 |  1.36  5.44 (tot  6.80) |  0.00  7.89 73.15 150.46 |   0.79 /   2.35 (n   6)  |  0.94 /  2.41 | -672
+swisstom real    |   2   2 |  6.77  5.08 (tot 11.85) |  1.00  8.71 120.24 258.14 |   1.74 /   6.07 (n  10)  |  1.18 /  4.65 | +1018
+swisstom null    |   2   2 |  3.13  0.60 (tot  3.74) |  0.22  2.88 52.32 136.59 |   3.50 /   9.47 (n  10)  |  1.48 /  3.23 | +193
+midas    real    |   9   1 |  3.92  9.15 (tot 13.07) |  0.51 12.83 34.56  75.12 |   0.62 /   1.49 (n  12)  |  0.47 /  1.30 | -225
+midas    null    |   9   1 |  1.50  0.84 (tot  2.35) |  0.00  1.64  6.31  17.81 |   2.13 /   2.71 (n  12)  |  1.33 /  1.86 | +29
+Reading: HOLDS = in-vivo false positive of the whole chain (no flow); compare with the tidal values and
+with the simulated / null floors. Decimated runs: effect of frames per breath on PV and lag.

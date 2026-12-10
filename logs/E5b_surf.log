@@ -1,0 +1,213 @@
+load_real_eit: g08-c003.get | 208 meas x 2340 frames | 13 fps (prl) | bad frames 0, flagged channels 0, jumps 0
+ EIDORS:[MK_LIBRARY_MODEL: Using stored model]
+load_real_eit: g08-c003.get | 208 meas x 2340 frames | 13 fps (prl) | bad frames 0, flagged channels 0, jumps 0
+
+g08-c003 (normal) ZEEP [E5 segment 11]: 3 breaths, 171 frames, GN hp 0.157
+  real  | baselines opp 0.00 quadGN 1.70 FRIC 25.95 regout 7.19 Sang 46.28 %TV | lag -53 ms
+  null1 | baselines opp 0.00 quadGN 1.33 FRIC 17.26 regout 8.11 Sang 25.87 %TV | lag -34 ms
+  null2 | baselines opp 0.00 quadGN 1.23 FRIC 15.12 regout 7.74 Sang 20.92 %TV | lag -16 ms
+  null3 | baselines opp 0.00 quadGN 0.72 FRIC 13.61 regout 7.10 Sang 27.01 %TV | lag -6 ms
+
+g08-c003 (normal) PEEP10 inc [E5 segment 3]: 3 breaths, 114 frames, GN hp 0.198
+  real  | baselines opp 0.00 quadGN 2.13 FRIC 17.18 regout 0.22 Sang 33.22 %TV | lag -55 ms
+  null1 | baselines opp 0.02 quadGN 1.21 FRIC 8.71 regout 0.31 Sang 14.77 %TV | lag +3 ms
+  null2 | baselines opp 0.01 quadGN 1.12 FRIC 5.14 regout 0.22 Sang 12.92 %TV | lag +5 ms
+  null3 | baselines opp 0.05 quadGN 1.12 FRIC 5.55 regout 0.06 Sang 10.82 %TV | lag -20 ms
+
+g08-c003 (normal) PEEP25 [E5 segment 6]: 3 breaths, 226 frames, GN hp 0.222
+  real  | baselines opp 0.02 quadGN 2.53 FRIC 20.92 regout 0.02 Sang 40.45 %TV | lag -16 ms
+  null1 | baselines opp 0.18 quadGN 1.07 FRIC 5.65 regout 0.18 Sang 12.57 %TV | lag -3 ms
+  null2 | baselines opp 0.00 quadGN 0.83 FRIC 4.00 regout 0.00 Sang 8.19 %TV | lag -13 ms
+  null3 | baselines opp 0.00 quadGN 1.29 FRIC 6.09 regout 0.00 Sang 13.34 %TV | lag +14 ms
+g08-c003 PEEP10 dec: < 2 breaths - skipped
+g08-c003 ZEEP end: segment 11 already analysed - skipped
+load_real_eit: g08-c017.get | 208 meas x 2340 frames | 13 fps (prl) | bad frames 0, flagged channels 0, jumps 0
+
+g08-c017 (lavaged) ZEEP [E5 segment 1]: 6 breaths, 264 frames, GN hp 0.14
+  real  | baselines opp 0.00 quadGN 2.59 FRIC 51.58 regout 0.00 Sang 114.64 %TV | lag +26 ms
+  null1 | baselines opp 0.00 quadGN 0.73 FRIC 10.62 regout 0.00 Sang 48.61 %TV | lag -28 ms
+  null2 | baselines opp 0.00 quadGN 0.75 FRIC 12.98 regout 0.00 Sang 41.04 %TV | lag -30 ms
+  null3 | baselines opp 0.00 quadGN 1.34 FRIC 21.15 regout 0.00 Sang 53.57 %TV | lag -22 ms
+
+g08-c017 (lavaged) PEEP10 inc [E5 segment 3]: 4 breaths, 153 frames, GN hp 0.28
+  real  | baselines opp 0.02 quadGN 6.01 FRIC 21.03 regout 0.02 Sang 43.26 %TV | lag +118 ms
+  null1 | baselines opp 0.29 quadGN 4.49 FRIC 9.85 regout 0.29 Sang 19.53 %TV | lag -24 ms
+  null2 | baselines opp 0.02 quadGN 4.70 FRIC 8.29 regout 0.02 Sang 21.63 %TV | lag -25 ms
+  null3 | baselines opp 0.02 quadGN 5.34 FRIC 10.91 regout 0.02 Sang 25.91 %TV | lag -10 ms
+
+g08-c017 (lavaged) PEEP25 [E5 segment 6]: 4 breaths, 151 frames, GN hp 0.222
+  real  | baselines opp 0.00 quadGN 1.53 FRIC 32.20 regout 0.00 Sang 65.05 %TV | lag +22 ms
+  null1 | baselines opp 0.00 quadGN 1.71 FRIC 8.01 regout 0.00 Sang 18.52 %TV | lag -11 ms
+  null2 | baselines opp 0.00 quadGN 2.04 FRIC 6.72 regout 0.00 Sang 17.46 %TV | lag -9 ms
+  null3 | baselines opp 0.00 quadGN 2.14 FRIC 12.16 regout 0.00 Sang 25.17 %TV | lag -3 ms
+
+g08-c017 (lavaged) PEEP10 dec [E5 segment 9]: 4 breaths, 142 frames, GN hp 0.222
+  real  | baselines opp 0.00 quadGN 2.60 FRIC 38.82 regout 5.57 Sang 113.41 %TV | lag -47 ms
+  null1 | baselines opp 0.40 quadGN 5.07 FRIC 21.56 regout 6.20 Sang 63.87 %TV | lag -38 ms
+  null2 | baselines opp 0.43 quadGN 6.34 FRIC 26.90 regout 6.22 Sang 59.29 %TV | lag -11 ms
+  null3 | baselines opp 0.09 quadGN 5.05 FRIC 20.80 regout 5.74 Sang 70.22 %TV | lag +5 ms
+
+g08-c017 (lavaged) ZEEP end [E5 segment 11]: 6 breaths, 227 frames, GN hp 0.177
+  real  | baselines opp 0.00 quadGN 1.72 FRIC 33.93 regout 0.05 Sang 87.63 %TV | lag +1 ms
+  null1 | baselines opp 0.00 quadGN 1.26 FRIC 6.12 regout 0.00 Sang 41.55 %TV | lag -37 ms
+  null2 | baselines opp 0.00 quadGN 1.16 FRIC 6.88 regout 0.00 Sang 32.98 %TV | lag -51 ms
+  null3 | baselines opp 0.02 quadGN 1.47 FRIC 8.36 regout 0.04 Sang 40.60 %TV | lag +28 ms
+load_real_eit: g08-c035.get | 208 meas x 2340 frames | 13 fps (prl) | bad frames 0, flagged channels 0, jumps 0
+
+g08-c035 (surfactant) ZEEP [E5 segment 1]: 9 breaths, 256 frames, GN hp 0.157
+  real  | a +0.065 corr +0.96 | PV P>A  1.17 A>P  0.70 %TV | C  -1.54 %TV  z  -1.9 | misfit 0.116 bound 0.003 | 3850 it 7.5 min
+  null1 | a +0.019 corr +0.82 | PV P>A  0.20 A>P  0.27 %TV | C  +0.11 %TV  z  +0.8 | misfit 0.142 bound 0.000 | 2200 it 4.0 min
+  null2 | a +0.022 corr +0.89 | PV P>A  0.19 A>P  0.27 %TV | C  +0.22 %TV  z  +1.6 | misfit 0.142 bound 0.000 | 2250 it 4.1 min
+  null3 | a +0.017 corr +0.77 | PV P>A  0.14 A>P  0.46 %TV | C  -0.32 %TV  z  -2.8 | misfit 0.142 bound 0.000 | 2300 it 4.2 min
+
+g08-c035 (surfactant) PEEP10 inc [E5 segment 3]: 9 breaths, 199 frames, GN hp 0.249
+  real  | a +0.034 corr +0.62 | PV P>A  1.07 A>P  0.54 %TV | C  +0.36 %TV  z  +1.1 | misfit 0.165 bound 0.007 | 4850 it 7.5 min
+  null1 | a +0.044 corr +0.76 | PV P>A  1.46 A>P  1.22 %TV | C  -0.83 %TV  z  -1.7 | misfit 0.207 bound 0.000 | 2200 it 3.2 min
+  null2 | a +0.039 corr +0.70 | PV P>A  1.42 A>P  2.03 %TV | C  -1.29 %TV  z  -3.3 | misfit 0.207 bound 0.000 | 2200 it 3.2 min
+  null3 | a +0.019 corr +0.41 | PV P>A  1.74 A>P  1.75 %TV | C  -1.20 %TV  z  -1.0 | misfit 0.207 bound 0.000 | 2550 it 3.6 min
+
+g08-c035 (surfactant) PEEP25 [E5 segment 6]: 13 breaths, 352 frames, GN hp 0.177
+  real  | a +0.058 corr +0.87 | PV P>A  1.40 A>P  1.54 %TV | C  -2.11 %TV  z  -2.0 | misfit 0.134 bound 0.007 | 3850 it 10.2 min
+  null1 | a +0.020 corr +0.94 | PV P>A  0.35 A>P  0.09 %TV | C  +0.14 %TV  z  +0.1 | misfit 0.163 bound 0.000 | 2200 it 5.5 min
+  null2 | a +0.023 corr +0.95 | PV P>A  0.30 A>P  0.19 %TV | C  +0.15 %TV  z  +0.4 | misfit 0.163 bound 0.000 | 1900 it 4.8 min
+  null3 | a +0.020 corr +0.94 | PV P>A  0.29 A>P  0.24 %TV | C  -0.26 %TV  z  -2.0 | misfit 0.163 bound 0.000 | 2350 it 5.8 min
+
+g08-c035 (surfactant) PEEP10 dec [E5 segment 9]: 5 breaths, 113 frames, GN hp 0.222
+  real  | a +0.029 corr +0.56 | PV P>A  0.95 A>P  0.55 %TV | C  -0.55 %TV  z  -0.8 | misfit 0.147 bound 0.007 | 4150 it 3.2 min
+  null1 | a +0.016 corr +0.52 | PV P>A  1.08 A>P  0.85 %TV | C  -1.27 %TV  z  -4.7 | misfit 0.174 bound 0.000 | 1800 it 1.3 min
+  null2 | a +0.038 corr +0.89 | PV P>A  0.91 A>P  0.43 %TV | C  -0.40 %TV  z  -1.0 | misfit 0.174 bound 0.000 | 1900 it 1.4 min
+  null3 | a +0.007 corr +0.28 | PV P>A  0.44 A>P  1.21 %TV | C  +0.49 %TV  z  +0.8 | misfit 0.174 bound 0.000 | 2100 it 1.6 min
+
+g08-c035 (surfactant) ZEEP end [E5 segment 11]: 11 breaths, 243 frames, GN hp 0.157
+  real  | a +0.045 corr +0.81 | PV P>A  1.62 A>P  0.71 %TV | C  -2.05 %TV  z  -1.5 | misfit 0.115 bound 0.003 | 4300 it 7.8 min
+  null1 | a +0.022 corr +0.78 | PV P>A  0.73 A>P  0.29 %TV | C  +0.30 %TV  z  +0.1 | misfit 0.137 bound 0.000 | 2450 it 4.2 min
+  null2 | a +0.021 corr +0.75 | PV P>A  0.73 A>P  0.64 %TV | C  +0.89 %TV  z  +1.9 | misfit 0.137 bound 0.000 | 2550 it 4.4 min
+  null3 | a +0.007 corr +0.40 | PV P>A  0.53 A>P  0.43 %TV | C  +0.01 %TV  z  -0.1 | misfit 0.138 bound 0.000 | 2050 it 3.5 min
+load_real_eit: g10-c005.get | 208 meas x 2340 frames | 13 fps (prl) | bad frames 0, flagged channels 0, jumps 0
+
+g10-c005 (normal) ZEEP [E5 segment 11]: 2 breaths, 150 frames, GN hp 0.222
+  real  | baselines opp 0.13 quadGN 1.36 FRIC 29.76 regout 5.88 Sang 80.17 %TV | lag -25 ms
+  null1 | baselines opp 0.00 quadGN 0.50 FRIC 14.02 regout 5.77 Sang 44.94 %TV | lag +4 ms
+  null2 | baselines opp 0.00 quadGN 0.17 FRIC 10.63 regout 5.78 Sang 36.37 %TV | lag +2 ms
+  null3 | baselines opp 0.00 quadGN 0.37 FRIC 12.78 regout 5.71 Sang 40.11 %TV | lag +4 ms
+g10-c005 PEEP10 inc: < 2 breaths - skipped
+
+g10-c005 (normal) PEEP25 [E5 segment 6]: 4 breaths, 341 frames, GN hp 0.28
+  real  | baselines opp 0.14 quadGN 3.29 FRIC 29.63 regout 9.07 Sang 42.99 %TV | lag -18 ms
+  null1 | baselines opp 0.04 quadGN 2.18 FRIC 15.77 regout 9.30 Sang 19.02 %TV | lag -32 ms
+  null2 | baselines opp 0.07 quadGN 2.29 FRIC 15.94 regout 9.52 Sang 16.55 %TV | lag -33 ms
+  null3 | baselines opp 0.04 quadGN 2.14 FRIC 15.17 regout 9.05 Sang 21.05 %TV | lag -16 ms
+g10-c005 PEEP10 dec: < 2 breaths - skipped
+g10-c005 ZEEP end: segment 11 already analysed - skipped
+load_real_eit: g10-c019.get | 208 meas x 2340 frames | 13 fps (prl) | bad frames 0, flagged channels 0, jumps 0
+
+g10-c019 (lavaged) ZEEP [E5 segment 1]: 6 breaths, 227 frames, GN hp 0.177
+  real  | baselines opp 0.00 quadGN 2.02 FRIC 35.88 regout 0.00 Sang 90.19 %TV | lag +29 ms
+  null1 | baselines opp 0.00 quadGN 1.20 FRIC 6.80 regout 0.00 Sang 29.59 %TV | lag +4 ms
+  null2 | baselines opp 0.00 quadGN 0.97 FRIC 6.96 regout 0.00 Sang 27.36 %TV | lag +6 ms
+  null3 | baselines opp 0.00 quadGN 1.27 FRIC 8.25 regout 0.00 Sang 31.48 %TV | lag -6 ms
+
+g10-c019 (lavaged) PEEP10 inc [E5 segment 3]: 3 breaths, 114 frames, GN hp 0.198
+  real  | baselines opp 0.00 quadGN 2.79 FRIC 16.27 regout 0.00 Sang 34.95 %TV | lag +48 ms
+  null1 | baselines opp 0.00 quadGN 0.54 FRIC 7.46 regout 0.00 Sang 16.36 %TV | lag +6 ms
+  null2 | baselines opp 0.00 quadGN 0.70 FRIC 6.41 regout 0.00 Sang 18.62 %TV | lag -5 ms
+  null3 | baselines opp 0.00 quadGN 0.71 FRIC 6.47 regout 0.00 Sang 12.83 %TV | lag +4 ms
+
+g10-c019 (lavaged) PEEP25 [E5 segment 6]: 4 breaths, 151 frames, GN hp 0.198
+  real  | baselines opp 0.00 quadGN 1.74 FRIC 24.37 regout 0.00 Sang 50.15 %TV | lag +43 ms
+  null1 | baselines opp 0.00 quadGN 1.70 FRIC 7.47 regout 0.00 Sang 17.16 %TV | lag -10 ms
+  null2 | baselines opp 0.00 quadGN 1.81 FRIC 6.85 regout 0.00 Sang 16.83 %TV | lag -9 ms
+  null3 | baselines opp 0.00 quadGN 2.10 FRIC 10.48 regout 0.00 Sang 21.73 %TV | lag -2 ms
+
+g10-c019 (lavaged) PEEP10 dec [E5 segment 9]: 3 breaths, 103 frames, GN hp 0.198
+  real  | baselines opp 0.00 quadGN 2.09 FRIC 24.68 regout 0.00 Sang 60.65 %TV | lag -36 ms
+  null1 | baselines opp 0.00 quadGN 1.86 FRIC 15.12 regout 0.04 Sang 32.89 %TV | lag -9 ms
+  null2 | baselines opp 0.00 quadGN 1.36 FRIC 7.81 regout 0.20 Sang 31.83 %TV | lag +18 ms
+  null3 | baselines opp 0.00 quadGN 1.60 FRIC 9.80 regout 0.09 Sang 30.78 %TV | lag -27 ms
+g10-c019 ZEEP end: < 2 breaths - skipped
+load_real_eit: g10-c029.get | 208 meas x 2340 frames | 13 fps (prl) | bad frames 0, flagged channels 0, jumps 0
+
+g10-c029 (surfactant) ZEEP [E5 segment 1]: 8 breaths, 341 frames, GN hp 0.198
+  real  | a +0.027 corr +0.84 | PV P>A  1.79 A>P  0.48 %TV | C  +0.26 %TV  z  +1.1 | misfit 0.120 bound 0.008 | 3150 it 8.5 min
+  null1 | a -0.014 corr -0.74 | PV P>A  0.37 A>P  0.81 %TV | C  -0.15 %TV  z  -0.4 | misfit 0.132 bound 0.000 | 2900 it 7.0 min
+  null2 | a -0.015 corr -0.75 | PV P>A  0.50 A>P  0.77 %TV | C  +0.01 %TV  z  +0.3 | misfit 0.132 bound 0.000 | 2950 it 7.2 min
+  null3 | a -0.013 corr -0.68 | PV P>A  0.62 A>P  0.41 %TV | C  +0.15 %TV  z  +0.6 | misfit 0.133 bound 0.000 | 2800 it 6.8 min
+
+g10-c029 (surfactant) PEEP10 inc [E5 segment 3]: 4 breaths, 152 frames, GN hp 0.177
+  real  | a +0.048 corr +0.80 | PV P>A  1.34 A>P  1.40 %TV | C  +1.66 %TV  z  +5.7 | misfit 0.109 bound 0.006 | 4250 it 4.4 min
+  null1 | a +0.034 corr +0.71 | PV P>A  0.69 A>P  0.90 %TV | C  -0.52 %TV  z  -1.3 | misfit 0.131 bound 0.000 | 2000 it 2.0 min
+  null2 | a +0.039 corr +0.78 | PV P>A  0.74 A>P  0.87 %TV | C  +0.16 %TV  z  +0.3 | misfit 0.131 bound 0.000 | 1800 it 1.8 min
+  null3 | a +0.032 corr +0.70 | PV P>A  0.95 A>P  0.98 %TV | C  -0.50 %TV  z  -1.1 | misfit 0.131 bound 0.000 | 1900 it 1.9 min
+
+g10-c029 (surfactant) PEEP25 [E5 segment 6]: 4 breaths, 142 frames, GN hp 0.177
+  real  | a +0.047 corr +0.80 | PV P>A  1.52 A>P  0.51 %TV | C  -1.76 %TV  z  -1.4 | misfit 0.111 bound 0.006 | 4400 it 4.2 min
+  null1 | a +0.033 corr +0.91 | PV P>A  0.71 A>P  0.69 %TV | C  -0.19 %TV  z  -1.3 | misfit 0.131 bound 0.000 | 2150 it 2.0 min
+  null2 | a +0.036 corr +0.93 | PV P>A  0.88 A>P  0.59 %TV | C  +0.05 %TV  z  -0.0 | misfit 0.131 bound 0.000 | 2550 it 2.4 min
+  null3 | a +0.031 corr +0.90 | PV P>A  0.89 A>P  0.73 %TV | C  -0.07 %TV  z  -0.3 | misfit 0.131 bound 0.000 | 2150 it 2.0 min
+
+g10-c029 (surfactant) PEEP10 dec [E5 segment 9]: 3 breaths, 138 frames, GN hp 0.198
+  real  | a -0.006 corr -0.42 | PV P>A  0.75 A>P  0.14 %TV | C  -0.50 %TV  z  -2.2 | misfit 0.128 bound 0.005 | 3200 it 3.0 min
+  null1 | a -0.006 corr -0.44 | PV P>A  0.61 A>P  0.52 %TV | C  -0.68 %TV  z  -2.5 | misfit 0.139 bound 0.000 | 1800 it 1.6 min
+  null2 | a -0.001 corr -0.12 | PV P>A  0.53 A>P  0.15 %TV | C  -0.32 %TV  z  -0.8 | misfit 0.138 bound 0.000 | 2200 it 2.0 min
+  null3 | a -0.008 corr -0.54 | PV P>A  0.66 A>P  0.10 %TV | C  -0.38 %TV  z  -0.8 | misfit 0.138 bound 0.000 | 2250 it 2.0 min
+
+g10-c029 (surfactant) ZEEP end [E5 segment 11]: 2 breaths, 76 frames, GN hp 0.222
+  real  | a +0.023 corr +0.57 | PV P>A  1.74 A>P  1.40 %TV | C  +0.79 %TV  z  +2.3 | misfit 0.110 bound 0.000 | 2500 it 1.3 min
+  null1 | a +0.015 corr +0.47 | PV P>A  0.82 A>P  1.02 %TV | C  -0.47 %TV  z  -0.6 | misfit 0.121 bound 0.000 | 1900 it 1.0 min
+  null2 | a +0.019 corr +0.58 | PV P>A  0.52 A>P  1.20 %TV | C  -0.86 %TV  z  -1.6 | misfit 0.121 bound 0.000 | 2050 it 1.1 min
+  null3 | a +0.022 corr +0.65 | PV P>A  0.59 A>P  0.92 %TV | C  +0.12 %TV  z  +0.1 | misfit 0.121 bound 0.000 | 2000 it 1.0 min
+
+============ E5b calibration from 72 null runs: p95 |C| 1.23 %TV, p95 |z| 2.86, p95 total PV 4.85 %TV ============
+file      state    level        nb |      a  corr |    P>A    A>P  total |       C     z |  null C flags
+g08-c003  normal   ZEEP          3 | +0.028 +0.77 |   1.24   0.60   1.84 |   -1.37  -1.8 | [-0.63 -0.089 0.067]  |C|>p95
+g08-c003  normal   PEEP10 inc    3 | +0.023 +0.61 |   1.94   0.08   2.02 |   -0.97  -1.2 | [-0.4 -0.63 0.28] 
+g08-c003  normal   PEEP25        3 | +0.054 +0.92 |   1.52   0.83   2.35 |   -2.10  -2.4 | [-0.43 -0.14 -0.45]  |C|>p95
+g08-c017  lavaged  ZEEP          6 | +0.109 +0.99 |   0.55   1.30   1.85 |   +1.23  +3.9 | [0.24 -0.24 -0.53]  |z|>p95
+g08-c017  lavaged  PEEP10 inc    4 | +0.017 +0.24 |   3.56   0.53   4.09 |   +1.51  +2.3 | [-2.4 -0.85 -2.2]  |C|>p95
+g08-c017  lavaged  PEEP25        4 | +0.051 +0.86 |   0.95   0.14   1.09 |   -0.31  -0.0 | [-0.11 -0.24 -0.45] 
+g08-c017  lavaged  PEEP10 dec    4 | +0.032 +0.66 |   1.55   0.95   2.51 |   -1.81  -2.4 | [-0.53 0.26 -0.57]  |C|>p95
+g08-c017  lavaged  ZEEP end      6 | +0.054 +0.93 |   2.25   0.00   2.25 |   -0.78  -1.0 | [0.31 0.021 -0.069] 
+g08-c035  surfactant ZEEP          9 | +0.065 +0.96 |   1.17   0.70   1.87 |   -1.54  -1.9 | [0.11 0.22 -0.32]  |C|>p95
+g08-c035  surfactant PEEP10 inc    9 | +0.034 +0.62 |   1.07   0.54   1.61 |   +0.36  +1.1 | [-0.83 -1.3 -1.2] 
+g08-c035  surfactant PEEP25       13 | +0.058 +0.87 |   1.40   1.54   2.94 |   -2.11  -2.0 | [0.14 0.15 -0.26]  |C|>p95
+g08-c035  surfactant PEEP10 dec    5 | +0.029 +0.56 |   0.95   0.55   1.49 |   -0.55  -0.8 | [-1.3 -0.4 0.49] 
+g08-c035  surfactant ZEEP end     11 | +0.045 +0.81 |   1.62   0.71   2.33 |   -2.05  -1.5 | [0.3 0.89 0.013]  |C|>p95
+g10-c005  normal   ZEEP          2 | -0.004 -0.16 |   1.05   0.35   1.40 |   -1.17  -1.6 | [-0.41 0.053 -0.11] 
+g10-c005  normal   PEEP25        4 | +0.037 +0.72 |   2.34   0.90   3.25 |   -2.14  -1.2 | [-0.1 -0.36 -0.72]  |C|>p95
+g10-c019  lavaged  ZEEP          6 | +0.060 +0.95 |   0.81   1.42   2.23 |   +1.30  +3.3 | [-0.24 -0.22 0.0062]  |C|>p95 |z|>p95
+g10-c019  lavaged  PEEP10 inc    3 | +0.018 +0.50 |   2.17   0.10   2.27 |   +0.44  +1.6 | [-0.028 -0.91 0.43] 
+g10-c019  lavaged  PEEP25        4 | +0.052 +0.85 |   0.81   0.48   1.29 |   -0.01  +0.6 | [0.02 -0.22 -0.52] 
+g10-c019  lavaged  PEEP10 dec    3 | +0.029 +0.71 |   0.82   0.76   1.58 |   -1.22  -1.1 | [-0.91 0.051 -0.049] 
+g10-c029  surfactant ZEEP          8 | +0.027 +0.84 |   1.79   0.48   2.27 |   +0.26  +1.1 | [-0.15 0.0066 0.15] 
+g10-c029  surfactant PEEP10 inc    4 | +0.048 +0.80 |   1.34   1.40   2.74 |   +1.66  +5.7 | [-0.52 0.16 -0.5]  |C|>p95 |z|>p95
+g10-c029  surfactant PEEP25        4 | +0.047 +0.80 |   1.52   0.51   2.03 |   -1.76  -1.4 | [-0.19 0.047 -0.071]  |C|>p95
+g10-c029  surfactant PEEP10 dec    3 | -0.006 -0.42 |   0.75   0.14   0.89 |   -0.50  -2.2 | [-0.68 -0.32 -0.38] 
+g10-c029  surfactant ZEEP end      2 | +0.023 +0.57 |   1.74   1.40   3.14 |   +0.79  +2.3 | [-0.47 -0.86 0.12] 
+C > 0: dorsal (dependent) region later.  A level is interpretable only if it exceeds the calibrated null thresholds.
+
+============ baselines on GN images (%TV), * = above pooled null p95 [0.17  4.86 18.86  7.91 57.47] ============
+file      state      level       |      opp   quadGN     FRIC   regout     Sang |  lag ms | HK quad total (p95 4.85)
+g08-c003  normal     ZEEP        |    0.00     1.70    25.95*    7.19    46.28  |     -53 | 1.84 
+g08-c003  normal     PEEP10 inc  |    0.00     2.13    17.18     0.22    33.22  |     -55 | 2.02 
+g08-c003  normal     PEEP25      |    0.02     2.53    20.92*    0.02    40.45  |     -16 | 2.35 
+g08-c017  lavaged    ZEEP        |    0.00     2.59    51.58*    0.00   114.64* |     +26 | 1.85 
+g08-c017  lavaged    PEEP10 inc  |    0.02     6.01*   21.03*    0.02    43.26  |    +118 | 4.09 
+g08-c017  lavaged    PEEP25      |    0.00     1.53    32.20*    0.00    65.05* |     +22 | 1.09 
+g08-c017  lavaged    PEEP10 dec  |    0.00     2.60    38.82*    5.57   113.41* |     -47 | 2.51 
+g08-c017  lavaged    ZEEP end    |    0.00     1.72    33.93*    0.05    87.63* |      +1 | 2.25 
+g08-c035  surfactant ZEEP        |    0.00     1.91    38.85*    0.00    80.81* |     -17 | 1.87 
+g08-c035  surfactant PEEP10 inc  |    0.00     2.09    28.79*    1.43    55.66  |     +18 | 1.61 
+g08-c035  surfactant PEEP25      |    0.00     3.80    42.99*    1.92    87.23* |     -29 | 2.94 
+g08-c035  surfactant PEEP10 dec  |    0.15     1.64    33.79*    2.84    65.13* |     -31 | 1.49 
+g08-c035  surfactant ZEEP end    |    0.00     2.38    34.44*    0.00    70.56* |     -36 | 2.33 
+g10-c005  normal     ZEEP        |    0.13     1.36    29.76*    5.88    80.17* |     -25 | 1.40 
+g10-c005  normal     PEEP25      |    0.14     3.29    29.63*    9.07*   42.99  |     -18 | 3.25 
+g10-c019  lavaged    ZEEP        |    0.00     2.02    35.88*    0.00    90.19* |     +29 | 2.23 
+g10-c019  lavaged    PEEP10 inc  |    0.00     2.79    16.27     0.00    34.95  |     +48 | 2.27 
+g10-c019  lavaged    PEEP25      |    0.00     1.74    24.37*    0.00    50.15  |     +43 | 1.29 
+g10-c019  lavaged    PEEP10 dec  |    0.00     2.09    24.68*    0.00    60.65* |     -36 | 1.58 
+g10-c029  surfactant ZEEP        |    0.00     1.79    35.71*    0.01    62.40* |     +10 | 2.27 
+g10-c029  surfactant PEEP10 inc  |    0.00     3.13    29.16*    0.00    61.52* |     +86 | 2.74 
+g10-c029  surfactant PEEP25      |    0.14     3.66    30.98*    1.31   101.14* |     -78 | 2.03 
+g10-c029  surfactant PEEP10 dec  |    0.01     0.70    28.19*    0.01    71.68* |      -7 | 0.89 
+g10-c029  surfactant ZEEP end    |    0.00     3.44    15.81     0.00    31.87  |     +35 | 3.14 

@@ -1,0 +1,32 @@
+load_real_eit: P04P-1016.get | 208 meas x 220 frames | 13 fps (prl) | bad frames 0, flagged channels 0, jumps 0
+ EIDORS:[MK_LIBRARY_MODEL: Using stored model]
+RR 0.63 Hz, HR 2.48 Hz, fc 1.62 Hz | 9 breaths | hp 0.142
+real       | misfit HK 0.131 GN 0.126 | bound 0.017 | res 1e-04 4550 it 524 s | median %TV: HK P>A 1.67 A>P 4.22 | FRIC 53.4 net 49.44 | regout A 0.00 P 0.00
+null-w r1  | misfit HK 0.179 GN 0.177 | bound 0.000 | res 9e-05 2200 it 246 s | median %TV: HK P>A 0.45 A>P 0.10 | FRIC 15.2 net 5.34 | regout A 0.00 P 0.00
+null-w r2  | misfit HK 0.179 GN 0.177 | bound 0.000 | res 9e-05 2250 it 255 s | median %TV: HK P>A 0.53 A>P 0.06 | FRIC 15.3 net 5.60 | regout A 0.00 P 0.00
+null-g r1  | misfit HK 0.181 GN 0.179 | bound 0.000 | res 1e-04 2500 it 269 s | median %TV: HK P>A 7.25 A>P 0.00 | FRIC 17.5 net 6.29 | regout A 0.00 P 0.00
+null-g r2  | misfit HK 0.181 GN 0.179 | bound 0.000 | res 9e-05 2550 it 276 s | median %TV: HK P>A 7.20 A>P 0.00 | FRIC 14.2 net 6.76 | regout A 0.00 P 0.00
+inj 2.5    | misfit HK 0.131 GN 0.126 | bound 0.017 | res 1e-04 4600 it 537 s | median %TV: HK P>A 0.42 A>P 3.27 | FRIC 53.6 net 49.44 | regout A 0.00 P 0.00
+inj 5      | misfit HK 0.131 GN 0.127 | bound 0.017 | res 1e-04 4600 it 552 s | median %TV: HK P>A 1.43 A>P 3.87 | FRIC 54.0 net 49.44 | regout A 0.00 P 0.52
+inj 10     | misfit HK 0.131 GN 0.127 | bound 0.017 | res 1e-04 4700 it 552 s | median %TV: HK P>A 4.87 A>P 7.52 | FRIC 55.8 net 49.44 | regout A 0.00 P 2.05
+inj 20     | misfit HK 0.131 GN 0.126 | bound 0.017 | res 1e-04 5050 it 593 s | median %TV: HK P>A 12.67 A>P 15.51 | FRIC 62.6 net 49.44 | regout A 3.30 P 6.53
+
+============ E2b: noise floor (max over the 4 null surrogates) vs real, % of TV ============
+estimator      null-w max null-g max       real   real/floor
+HK post->ant         0.53       7.25       1.67         0.23
+HK ant->post         0.10       0.00       4.22        43.81
+FRIC-vol            15.29      17.48      53.36         3.05
+FRIC-net             5.60       6.76      49.44         7.31
+regout-ant           0.00       0.00       0.00         0.00
+regout-post          0.00       0.00       0.00         0.00
+
+============ E2b: dose-response on the real background (expected HK slope 1 per direction) ============
+estimator         slope     icpt       R2   increments at doses [2.5 5 10 20]
+HK post->ant      0.612   -1.959    0.929   [-1.15 -0.114 3.33 11.1]
+HK ant->post      0.617   -1.961    0.930   [-1.14 -0.0935 3.38 11.2]
+FRIC-vol          0.438   -1.033    0.935   [0.0874 0.514 2.2 8.45]
+FRIC-net          0.000   -0.000    1.000   [0 0 1.42e-14 1.42e-14]
+regout-ant        0.151   -0.529    0.781   [0 0 0 3.02]
+regout-post       0.340   -0.747    0.955   [0 0.485 2.04 6.49]
+
+Detection dose (HK) = smallest d whose increment exceeds the null floor of that direction.

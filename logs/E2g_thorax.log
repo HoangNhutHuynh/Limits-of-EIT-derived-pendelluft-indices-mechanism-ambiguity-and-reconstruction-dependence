@@ -1,0 +1,24 @@
+load_real_eit: P04P-1016.get | 208 meas x 220 frames | 13 fps (prl) | bad frames 0, flagged channels 0, jumps 0
+ EIDORS:[MK_LIBRARY_MODEL: Using stored model]
+real data: element-GN anti-phase loss 51.1 %TV | cluster-GN min gas / mean TIV -8.7
+regional lag anterior vs posterior (GN, > 0: anterior lags): real +28.6 ms (phase) +42.6 ms (xcorr) | in-phase null -1.6 / -2.4 ms
+  (frame interval 76.9 ms, inspiration median 615 ms)
+real quadrature PV %TV: P>A 2.29 A>P 2.73 | by thirds of inspiration (median over breaths):
+  P>A early 0.00 mid 0.00 late 2.26 | A>P early 1.71 mid 1.11 late 0.00
+asynchrony null tau -100.0 ms (GN-measured  -94.0 ms) | quadrature P>A 5.04 A>P 6.76 %TV | thirds P>A 4.33 0.81 0.00  A>P 0.00 0.78 5.71
+asynchrony null tau  -50.0 ms (GN-measured  -45.6 ms) | quadrature P>A 2.56 A>P 3.20 %TV | thirds P>A 1.93 0.66 0.00  A>P 0.00 0.21 2.93
+asynchrony null tau  -42.6 ms (GN-measured  -39.9 ms) | quadrature P>A 2.39 A>P 2.65 %TV | thirds P>A 1.84 0.62 0.00  A>P 0.00 0.21 2.57
+asynchrony null tau  -28.6 ms (GN-measured  -25.6 ms) | quadrature P>A 1.53 A>P 1.82 %TV | thirds P>A 1.31 0.49 0.00  A>P 0.00 0.09 1.67
+asynchrony null tau  +28.6 ms (GN-measured  +25.7 ms) | quadrature P>A 1.47 A>P 1.81 %TV | thirds P>A 0.00 0.01 1.46  A>P 1.24 0.50 0.00
+asynchrony null tau  +42.6 ms (GN-measured  +37.6 ms) | quadrature P>A 2.09 A>P 2.69 %TV | thirds P>A 0.00 0.01 2.02  A>P 1.68 0.85 0.00
+asynchrony null tau  +50.0 ms (GN-measured  +44.0 ms) | quadrature P>A 2.47 A>P 3.29 %TV | thirds P>A 0.00 0.00 2.31  A>P 2.07 1.02 0.00
+asynchrony null tau +100.0 ms (GN-measured  +88.2 ms) | quadrature P>A 4.17 A>P 6.11 %TV | thirds P>A 0.00 0.00 4.17  A>P 3.52 2.59 0.00
+
+============ E2g: real PV vs asynchrony-equivalent PV at the measured lag ============
+asynchrony curve points (GN lag ms: P>A, A>P): [-94: 5.04, 6.76] [-46: 2.56, 3.20] [-40: 2.39, 2.65] [-26: 1.53, 1.82] [+26: 1.47, 1.81] [+38: 2.09, 2.69] [+44: 2.47, 3.29] [+88: 4.17, 6.11]
+P>A: real 2.29 %TV | asynchrony curve at tau +28.6 ms: 1.62 %TV | ratio real/asynchrony 1.41
+A>P: real 2.73 %TV | asynchrony curve at tau +28.6 ms: 2.02 %TV | ratio real/asynchrony 1.35
+P>A: real 2.29 %TV | asynchrony curve at tau +42.6 ms: 2.39 %TV | ratio real/asynchrony 0.96
+A>P: real 2.73 %TV | asynchrony curve at tau +42.6 ms: 3.16 %TV | ratio real/asynchrony 0.87
+real timing (thirds): P>A 0.00 0.00 2.26  A>P 1.71 1.11 0.00 -> compare with the null rows of each sign
+(interpolation uses the GN-measured lag of each null, plus the point (0, 0))

@@ -1,0 +1,23 @@
+load_real_eit: P04P-1016.get | 208 meas x 220 frames | 13 fps (prl) | bad frames 0, flagged channels 0, jumps 0
+ EIDORS:[MK_LIBRARY_MODEL: Using stored model]
+real data: element-GN anti-phase loss 51.1 %TV | cluster-GN min gas / mean TIV -8.7
+real         | a -0.0191 corr(QG,F) -0.35 | raw P>A 1.67 A>P 4.22 | quadrature P>A 2.29 A>P 2.73 %TV | res 1e-04 4550 it 591 s
+null-w r1    | a +0.0039 corr(QG,F) +0.50 | raw P>A 0.45 A>P 0.10 | quadrature P>A 0.22 A>P 0.25 %TV | res 9e-05 2200 it 261 s
+null-w r2    | a +0.0042 corr(QG,F) +0.53 | raw P>A 0.53 A>P 0.06 | quadrature P>A 0.26 A>P 0.23 %TV | res 9e-05 2250 it 261 s
+mm 1.10/0.90 | a +0.0059 corr(QG,F) +0.68 | raw P>A 0.74 A>P 0.09 | quadrature P>A 0.27 A>P 0.26 %TV | res 9e-05 2300 it 276 s
+mm 0.90/1.10 | a +0.0011 corr(QG,F) +0.16 | raw P>A 0.21 A>P 0.13 | quadrature P>A 0.16 A>P 0.20 %TV | res 1e-04 2500 it 292 s
+real+nuis    | a -0.0191 corr(QG,F) -0.35 | raw P>A 1.67 A>P 4.22 | quadrature P>A 2.29 A>P 2.73 %TV | res 1e-04 4550 it 533 s
+
+============ E2f: quadrature floors (median %TV per condition) ============
+condition         P>A      A>P   (raw      P>A      A>P)
+real             2.29     2.73   (raw     1.67     4.22)
+null-w r1        0.22     0.25   (raw     0.45     0.10)
+null-w r2        0.26     0.23   (raw     0.53     0.06)
+mm 1.10/0.90     0.27     0.26   (raw     0.74     0.09)
+mm 0.90/1.10     0.16     0.20   (raw     0.21     0.13)
+real+nuis        2.29     2.73   (raw     1.67     4.22)
+w-amplitude floor (E2e, null-g+/-): quadrature 0.08 / 0.08, raw 6.29 / 7.26
+
+============ E2f: per-breath test, real (no nuisance) vs pooled nulls (36 null breaths) ============
+P>A: real median 2.29 | null median 0.23, 95th pct 0.38, max 0.64 | empirical p (null >= real median) 0.000 | real breaths > null p95: 9 of 9
+A>P: real median 2.73 | null median 0.25, 95th pct 0.51, max 0.67 | empirical p (null >= real median) 0.000 | real breaths > null p95: 9 of 9

@@ -1,0 +1,149 @@
+relative_path,artifact_role,experiment_id,protocol_version,file_size_bytes,sha256
+"Data\baby\if-neonate-spontaneous (1)\P04P-1016.get","input recording",E2,G4-0 (rounds 4-8),225280,2424ad2b8e4b52cf290b283a669bd8f637aab860fbcf6e04c6019a9cdc681243
+"Data\Pig_torso\g08-c003.get","input recording",E5b,G4-0 (rounds 4-8),2396160,7c99d3da6cb01f550ed1d0000f41720b0004c7ef6891af51765b23c6efcc1723
+"Data\Pig_torso\g08-c017.get","input recording",E5b,G4-0 (rounds 4-8),2396160,c484e1b0fb1be62e04d37ff20888c0a62a12a25d40fb62cd7c3bd9601d6d692f
+"Data\Pig_torso\g08-c035.get","input recording",E5b,G4-0 (rounds 4-8),2396160,84fe2e45c09987b269fb9d5677b1c3a3dfe8cfdff81af9c947daf8ba208ae18c
+"Data\Pig_torso\g10-c005.get","input recording",E5b,G4-0 (rounds 4-8),2396160,01bd60b2abe7c680eb97801cc13bef98e32f61aff181291d123e67f8eea4c241
+"Data\Pig_torso\g10-c019.get","input recording",E5b,G4-0 (rounds 4-8),2396160,589ab27a1270bafbcac9a1644f53e379b77ace48dd6ad1a7d1171d6c226ee6e1
+"Data\Pig_torso\g10-c029.get","input recording",E5b,G4-0 (rounds 4-8),2396160,bfb41cc5b08afe14d0cca08e65bef104dfada684f9bacc1cd7117f14037349e7
+"Data\child\cg_data_2012_p1\DATA\STUDYNAME\SUBJECT_1\YYYYMMDD\Eit\Viasys\1001_b.get","input recording",E3,G4-0 (rounds 4-8),798720,0cdb8ce2349db156b6211af0f627d78d3e712e7db2400f6bb3ce040350c4b692
+"Data\child\cg_data_2012_p1\DATA\STUDYNAME\SUBJECT_1\YYYYMMDD\Eit\Viasys\1001_c1.get","input recording",E3,G4-0 (rounds 4-8),798720,0813413f5c09ceadad093031251c580148a08c22294cc3011c9c133791526e61
+"Data\child\cg_data_2012_p1\DATA\STUDYNAME\SUBJECT_1\YYYYMMDD\Eit\Viasys\1001_c2.get","input recording",E3,G4-0 (rounds 4-8),798720,43bd38e9740dde43745678c6e73803bbf91f77e529298e56d342ffea9d298143
+"Data\child\cg_data_2012_p1\DATA\STUDYNAME\SUBJECT_1\YYYYMMDD\Eit\Viasys\1001_c3.get","input recording",E3,G4-0 (rounds 4-8),798720,0effd9be4b51a598bed35d69d6bc446422d3f5b9b932c484c39dcf19538efcef
+"Data\child\cg_data_2012_p1\DATA\STUDYNAME\SUBJECT_1\YYYYMMDD\Eit\Viasys\1001_c4.get","input recording",E3,G4-0 (rounds 4-8),798720,88a5cbf388a7f64e3b67c544214aa4a900ec75ee46e5a127f676fc88b6bfc12a
+"Data\child\cg_data_2012_p1\DATA\STUDYNAME\SUBJECT_1\YYYYMMDD\Eit\Viasys\1001_d1.get","input recording",E3,G4-0 (rounds 4-8),798720,ec5f94843c45fe496a66b0099857a4edee972ef69b5aac938d97417e7b457f6b
+"Data\child\cg_data_2012_p1\DATA\STUDYNAME\SUBJECT_1\YYYYMMDD\Eit\Viasys\1001_d2.get","input recording",E3,G4-0 (rounds 4-8),798720,120bcc5cd7efe87c27ce7c99c44ee4d9b9148093b05c6b71b6963c96de08bacd
+"Data\child\cg_data_2012_p1\DATA\STUDYNAME\SUBJECT_1\YYYYMMDD\Eit\Viasys\1001_d3.get","input recording",E3,G4-0 (rounds 4-8),798720,24dc67e84922e16296a4f97b9fcd60f40a858ea17037969f52549635f8518c48
+"Data\child\cg_data_2012_p1\DATA\STUDYNAME\SUBJECT_1\YYYYMMDD\Eit\Viasys\1001_d4.get","input recording",E3,G4-0 (rounds 4-8),798720,0545a1d38aa1fa2d1d52eafbf489c7408b38c425341d9e14254994e5b8b7ec74
+"Data\Draeger\ET_Test_File_Healthy_Lung_01.eit","input recording",E7,G4-0 (rounds 4-8),6601557,ebff0e8d716508f7e0cd2611f4d1bb55803cd4cb262b0171ddc16032831906b0
+"Data\Midas_Medical_Ventom\EITData2024_10_31_08_43_09__S01.vtm","input recording",E7,G4-0 (rounds 4-8),1687155,d7fb6402d5abaa4606e965250e475cb866453655e4f56607b641fc2fca862eb0
+"E2f_baselines_thorax.mat","historical result (regression reference)",G4,G4-0 (rounds 4-8),1813,2ef7e50a2c23a39f174b09cda4e1b8b15603a002e50540311b91b551f2c6b0e0
+"E2f_results_thorax.mat","historical result (regression reference)",G4,G4-0 (rounds 4-8),49676,6cf85c0f88e3ddccfcbfea6e048a4b82295698338f6b77ff57e4820a585955bc
+"E2g_v2_results_thorax.mat","historical result (regression reference)",G4,G4-0 (rounds 4-8),1355,b52f9c25f6f01d1ccd7d9e9f23695ba1e7f8b44c2728c76f2d97a65d18f0001a
+"E7_results_draeger.mat","historical result (regression reference)",G4,G4-0 (rounds 4-8),32945,7e3b2f05b9b6d66dfecaf1657f792457ab29f5248a42f43e0cd0c82221faab34
+"E7_results_midas.mat","historical result (regression reference)",G4,G4-0 (rounds 4-8),17822,4dc981ba9c5e08ee10f95430ade52c0149bb4dbb7e992797c91e39205bcf27e1
+"E6_results_bak_20261208.mat","historical result (regression reference)",G4,G4-0 (rounds 4-8),2506,b5275486cd1967bfb6a1d30e1ac228db3b0320865d6a5557c098b45cee4b2e75
+"E6_noise_results_bak_20261208.mat","historical result (regression reference)",G4,G4-0 (rounds 4-8),2964,457cb86eebd7eda2e8b0d72a76cbafeffdd3e1be8545b51bc4b16d501784ac5b
+"E5_results\g08-c003.mat","historical segmentation",E5b,G4-0 (rounds 4-8),75391,7d42a650d10e18ac432914290c865966617d6c1386fbcf77e2ffd1a079014a2a
+"E5_results\g08-c017.mat","historical segmentation",E5b,G4-0 (rounds 4-8),76494,7589db0ae919ea3e0358d255641c4a72cf9316f7eba1ff4accdce906459f9484
+"E5_results\g08-c035.mat","historical segmentation",E5b,G4-0 (rounds 4-8),40421,9a9ec20da31269fab3a0278fe0f7da260a53a0cc930579514cecf4183a6df804
+"E5_results\g10-c005.mat","historical segmentation",E5b,G4-0 (rounds 4-8),38353,e132a0fece5ec228ca4ef8ca52ba911914afc51ea3247e24d56e4d0f14f960bf
+"E5_results\g10-c019.mat","historical segmentation",E5b,G4-0 (rounds 4-8),38862,c9a340290c40e4fbbd3da183fefb5903054f2909bd4526a221a86661557f29c3
+"E5_results\g10-c029.mat","historical segmentation",E5b,G4-0 (rounds 4-8),39052,60d7b10d4a7305ffc753f09040882ba58468a415963b2a7b563241b0bf65a9e1
+"E5b_results\g08-c003_L1.mat","historical result (window identity; regression)",E5b,G4-0 (rounds 4-8),912,cced841d3e214405970548b40bc593efd72a228c72216c83bdd41ee4f077e65a
+"E5b_results\g08-c003_L2.mat","historical result (window identity; regression)",E5b,G4-0 (rounds 4-8),948,0fb98f7f72a1e31974c0ce1657f577883cd6a78ecc71beea4172e72a0259b033
+"E5b_results\g08-c003_L3.mat","historical result (window identity; regression)",E5b,G4-0 (rounds 4-8),911,013321987848d3fe984b9190703a2bc6252bd8ba2e3c61eb2882ea7af8580b99
+"E5b_results\g08-c017_L1.mat","historical result (window identity; regression)",E5b,G4-0 (rounds 4-8),904,f776d02d58245a71b70db7ba37083092334c7869910680a27f3423e541365e5b
+"E5b_results\g08-c017_L2.mat","historical result (window identity; regression)",E5b,G4-0 (rounds 4-8),951,5c521b254403740f761337c0bf702a468b866aff8a55abdd8ce75bc7ad7f4bb5
+"E5b_results\g08-c017_L3.mat","historical result (window identity; regression)",E5b,G4-0 (rounds 4-8),880,e1035667827c76419ce575cc064777a04b27994fada5ee60ec3511bc87f608fa
+"E5b_results\g08-c017_L4.mat","historical result (window identity; regression)",E5b,G4-0 (rounds 4-8),967,e0ae460134c3bf4bab344ed98506980e5d0481e9e5088c2584401ac4c8249724
+"E5b_results\g08-c017_L5.mat","historical result (window identity; regression)",E5b,G4-0 (rounds 4-8),928,5f465775d5513096bf950a1cebd44abe447246971be3ffc549af1bba83f2d4c6
+"E5b_results\g08-c035_L1.mat","historical result (window identity; regression)",E5b,G4-0 (rounds 4-8),929,f87b202a38a2706aa89476b03ee8fcf5a4944b1f398218d47913f97048f379a2
+"E5b_results\g08-c035_L2.mat","historical result (window identity; regression)",E5b,G4-0 (rounds 4-8),940,5a1d5d391dda200857d485a65ff05c6ca16712eff82a23dfff57b4756ff82d61
+"E5b_results\g08-c035_L3.mat","historical result (window identity; regression)",E5b,G4-0 (rounds 4-8),931,d06e52a6df63d964df3f9ae35a7f6c401c4ddc073f68f8f5ba30e18aebc16ed8
+"E5b_results\g08-c035_L4.mat","historical result (window identity; regression)",E5b,G4-0 (rounds 4-8),958,33875ba4799776ec5dda1e8e698449921b6c0f3b76094d8e854abef82763c794
+"E5b_results\g08-c035_L5.mat","historical result (window identity; regression)",E5b,G4-0 (rounds 4-8),927,5cd101f13903884fb9a412418d0f596d022fa812c3497ee139ecc1f0ea5a5f54
+"E5b_results\g10-c005_L1.mat","historical result (window identity; regression)",E5b,G4-0 (rounds 4-8),918,85f19d5b3109dab74f67222b26dd2cbcb327edcb4dba915dae937c1841d77c9e
+"E5b_results\g10-c005_L3.mat","historical result (window identity; regression)",E5b,G4-0 (rounds 4-8),960,1bf9af8e0961381e4dec10229aba973b28873ad750426c2b540b0f58b280a4ba
+"E5b_results\g10-c019_L1.mat","historical result (window identity; regression)",E5b,G4-0 (rounds 4-8),903,679dda15857a24b3cb852a4271b336fbdf3044136f14df2a28dd41c9d1637b15
+"E5b_results\g10-c019_L2.mat","historical result (window identity; regression)",E5b,G4-0 (rounds 4-8),891,f11ffde973ae00eccc0fa4a5a228678ea68f52b64e948d20deedfc7c941d5931
+"E5b_results\g10-c019_L3.mat","historical result (window identity; regression)",E5b,G4-0 (rounds 4-8),880,55b0dff9512cd1a17e65aba59564171f60df5d8ae84df23b6c619dfac0246686
+"E5b_results\g10-c019_L4.mat","historical result (window identity; regression)",E5b,G4-0 (rounds 4-8),936,82546521085021c2d33f6c0f2a5905f9b1d716482224f1235c923f75f3c53e1c
+"E5b_results\g10-c029_L1.mat","historical result (window identity; regression)",E5b,G4-0 (rounds 4-8),920,f7c08cb18f4bcbe5f15d808e5ce292009631b08313183a512dde13ae51f2ef49
+"E5b_results\g10-c029_L2.mat","historical result (window identity; regression)",E5b,G4-0 (rounds 4-8),922,16ea2e77ab06d0a372ffe347577c739294c4cb9644b7c8da23eaea752e2a8682
+"E5b_results\g10-c029_L3.mat","historical result (window identity; regression)",E5b,G4-0 (rounds 4-8),969,5c000af63cbb6795f37188b2e0f296adb0c8ad138f8934dfc9c1257f6aeb3dc9
+"E5b_results\g10-c029_L4.mat","historical result (window identity; regression)",E5b,G4-0 (rounds 4-8),925,516612d2970a4419e844f77bf7b703a292f16271c293585944af10e962649987
+"E5b_results\g10-c029_L5.mat","historical result (window identity; regression)",E5b,G4-0 (rounds 4-8),890,ac06789225f4bb84f5b682ea88a8caca385eca1c54983716bd199f495199e818
+"E3_results\1001_b_thorax_v2.mat","historical result (breaths; hp)",E3,G4-0 (rounds 4-8),18709,d54526fb4028cb132ecb6b7bc48d49b667b6aa8b450ff8b2fa9b128e89b6d5f9
+"E3_results\1001_c1_thorax_v2.mat","historical result (breaths; hp)",E3,G4-0 (rounds 4-8),10047,ce99acddc08a46a9408c4737c5a1deffe0c3042bcb7fc9385bea32bc88f85004
+"E3_results\1001_c2_thorax_v2.mat","historical result (breaths; hp)",E3,G4-0 (rounds 4-8),18745,86cbb6adc1b6b30a8cad36d08c36f049c4ebcc146cd32f0f525ebb5af4a8b3c8
+"E3_results\1001_c3_thorax_v2.mat","historical result (breaths; hp)",E3,G4-0 (rounds 4-8),10098,aff629b57e6889cfbd47c25c2ee2c2735a677da067d30c01d2fc425c48e1a8ac
+"E3_results\1001_c4_thorax_v2.mat","historical result (breaths; hp)",E3,G4-0 (rounds 4-8),18976,fdfc0b094af64c1765607a8e41e23ac08e4302f4bcedc4e205039d2c38017c0b
+"E3_results\1001_d1_thorax_v2.mat","historical result (breaths; hp)",E3,G4-0 (rounds 4-8),19282,f90bd2728d044a4ac72fdd092e86ac107cff4d6302fb2190a9c4e01176e9ce4e
+"E3_results\1001_d2_thorax_v2.mat","historical result (breaths; hp)",E3,G4-0 (rounds 4-8),10457,2c58303d4bad823885ac7f61c23fd58d22b33bdd873e9203011a7f4b0be44e71
+"E3_results\1001_d3_thorax_v2.mat","historical result (breaths; hp)",E3,G4-0 (rounds 4-8),8488,b795d3b4e49690d24373aa4a3e6e977bb8c6ef0fb624ea37d39337f139b91845
+"E3_results\1001_d4_thorax_v2.mat","historical result (breaths; hp)",E3,G4-0 (rounds 4-8),13735,1b888a4a426d2ffade4beb4e73be2869529900c46259e8d88a7a0d632a3920ab
+"run_G4_gn.m","code",G4,G4-0 (rounds 4-8),3511,36e737ebd7b8b1d04a3d202936d7480802ccdbfb3e84f052a8634df181c3da95
+"pend_estimators.m","code",G4,G4-0 (rounds 4-8),2799,7120ed1c96c2468c3a289652906387fde67728ea8bd5540628967337af05ad09
+"domain_graph.m","code",G4,G4-0 (rounds 4-8),1249,a63dd1ee46d3d9d594183044afbd67cc89016160eede4d215bd07f8b97c8051c
+"load_real_eit.m","code",G4,G4-0 (rounds 4-8),7297,8052a3267d1d2ce8c30a909602a342fc6f472d3f49b727806e37a62260760bdc
+"calc_dual_graph.m","code",G4,G4-0 (rounds 4-8),5729,e4d8ea5c2afa0f08ee6a784413ebd9a86215573c2a7457dccad24da6d59de01f
+"hk_core.m","code",G4,G4-0 (rounds 4-8),19420,1381d6404fea13e2737f5197ef307b523131a32b5f1d0015a938b4b170bd71cd
+"hk_pendelluft.m","code",G4,G4-0 (rounds 4-8),1505,42d112d997145466e396a2999713e3326bcf4e64eb3288abaa75835f9fa73a2f
+"hk_source_check.m","code",G4,G4-0 (rounds 4-8),6407,88408bed5c3df60a487cae46768cce422cb2fa554e83f2179dd5064c12e9db7b
+"rep_r2.m","code",G4,G4-0 (rounds 4-8),4906,f32f9db9e15d725da721b105f91404e0619047b1efd6744f9290e3218e55680f
+"smoke_E6_r2.m","code",G4,G4-0 (rounds 4-8),2288,87450a6a85aa64dedecf37b7c84bc5f777653f6396a114274c55a730ecc7378e
+"run_E6_mechanism.m","code",G4,G4-0 (rounds 4-8),15393,425e121e8012c12a7484461beada11abc135f2708bb1a776b2dbe6699faab16d
+"run_E2f_floors.m","code",G4,G4-0 (rounds 4-8),16196,6ae730900083d59ab1a8d68afb225e4c36d1d7b570d8b309dd2ab00bc11db2bc
+"run_E7_healthy.m","code",G4,G4-0 (rounds 4-8),22704,ca7abae1916c1d2a81986a9d00c68984ce7f85ab125f8879685a1caa4f65b321
+"g4\axes_dir.m","code",G4,G4-0 (rounds 4-8),431,c51ad996ad5d932c140b603dac4136380be605e29999ba09df5460b96d58f6fd
+"g4\breath_minima.m","code",G4,G4-0 (rounds 4-8),682,6e0b7ca8609b8daa594f3e8fb9747350d8185d620852f84ac485b5ae6fd984e7
+"g4\electrode_order.m","code",G4,G4-0 (rounds 4-8),548,cf1647f2d1d4c874eb5f6ff12a48c3157b5bd09deb36a2eaddc4e65867b9a770
+"g4\fft_lowpass.m","code",G4,G4-0 (rounds 4-8),425,8029a33e3c398de8d3cd914e44d632ab46ec9dc551b0b7726d0eef4778629ed3
+"g4\g4_E2.m","code",G4,G4-0 (rounds 4-8),13366,e07c21376cbeef20a563070fdd9c2793780c4a6b43330b1950586bebad6cfd00
+"g4\g4_E3.m","code",G4,G4-0 (rounds 4-8),7048,59c7c478a156333aa666b2e18e15b8388070381481255a15593014b7506509ba
+"g4\g4_E5b.m","code",G4,G4-0 (rounds 4-8),8787,b143ece0802212ea38329e3805dc2f0ffcdbb132d1d5dbca94d13f1a2c7542f4
+"g4\g4_E7.m","code",G4,G4-0 (rounds 4-8),9602,5762d73902d5979eb071f6b066d2cf78529828b2364af785d070a2d5970d8f6a
+"g4\g4_E7reg.m","code",G4,G4-0 (rounds 4-8),10963,08e81ca68fbb370758a03c8cfd5759e4d5998526a22e3c57a7551f2f50924214
+"g4\g4_post.m","code",G4,G4-0 (rounds 4-8),9194,181e95f504baa55073c22be6a72db5a5498169e9e24dffe9d458b81a339cf4c8
+"g4\g4_qgn.m","code",G4,G4-0 (rounds 4-8),3773,50dc77e5410d3d8eb8f8abfa61e92ab57317189914417ec780276c3ce2cc5b63
+"g4\g4_tables.m","code",G4,G4-0 (rounds 4-8),1760,6fd00e0ceb515894df1289aa7a8659db1583007b23b1cc529887296588ee4fa7
+"g4\gn_frames.m","code",G4,G4-0 (rounds 4-8),206,adf2251f9a18e9534244ebef3139818eff849274709b992f51a515e86d25a127
+"g4\lcurve_hp.m","code",G4,G4-0 (rounds 4-8),721,49f8d3431d95b9d8dd56a95f6ef4ba52626e30ff8fa84a11fc09e1e81e62c922
+"g4\p2p.m","code",G4,G4-0 (rounds 4-8),119,0dacc0562b140045ecc8a1d9dbecd3c0693a195f5235e8c407b9a52468505b7b
+"g4\peak_in.m","code",G4,G4-0 (rounds 4-8),195,6bc0c36793b77f1fcb28c1c92e358d09e14b60de892d9a2535e422d98fee57cc
+"g4\phase_rand.m","code",G4,G4-0 (rounds 4-8),306,24e8fbee9bfb6782d0854de2365cbbfc8de9006fda620b1fcbac181e01907416
+"g4\rc_filter.m","code",G4,G4-0 (rounds 4-8),444,44dfef0c1802dc262441cbde1b844c7e95c1a5a26596d84d20a53b19ca367139
+"g4\regional_lag.m","code",G4,G4-0 (rounds 4-8),850,d3b838aafda1b398aab6d614a721f17e285148095c9ba1b1d63f7b7c54b42342
+"g4\spectrum.m","code",G4,G4-0 (rounds 4-8),340,d8f317820b6f2acafcb81c5708973d4942bdf6ee72d7a9d242d7ecd5d1bf1762
+"E6_results.mat","R2-01 output (E6 / pilot G3)",E6/G3,G4-0 (rounds 4-8),73059,d64bf3b9495d195819bb69011a9f7bd238ee1a9543b82b716055840c2a1066e7
+"E6_noise_results.mat","R2-01 output (E6 / pilot G3)",E6/G3,G4-0 (rounds 4-8),118293,4390048d639f1563f67911c4bd45ef9bf4a5706cda1c073e7ffb5eedfd6945a5
+"E6_smoke.mat","R2-01 output (E6 / pilot G3)",E6/G3,G4-0 (rounds 4-8),7464,370024a08b58d34b4cbdfe0802835876139be3f6b169bbeada93d7b703f0edfa
+"E6_results_breath.csv","R2-01 output (E6 / pilot G3)",E6/G3,G4-0 (rounds 4-8),4235,94bdfb92f74fb6a391f7569eb1c3cb6f8cb01ef35283f34a7e0159b95ed2cd2e
+"E6_noise_results_breath.csv","R2-01 output (E6 / pilot G3)",E6/G3,G4-0 (rounds 4-8),6778,ce21db397b15d1c2d68070688e2b56fb5261b206417ce005be96db5aec1927d1
+"E6_smoke_breath.csv","R2-01 output (E6 / pilot G3)",E6/G3,G4-0 (rounds 4-8),473,29a81d3839dbb05c3f5d020cd2579a32e328c0ebd485b1c3076e0a5b4a63a39f
+"E7_r2_draeger.mat","R2-01 output (E6 / pilot G3)",E6/G3,G4-0 (rounds 4-8),98160,834bebebcd8e4c6b470b934ba2af9a015c521a85292b051324651e71c15b6a73
+"G4_results\G4_E2.mat","G4 output",G4,G4-0 (rounds 4-8),224319,b847169ce023a696b6f581ed1a7da1642f3b3ddf258222fc9829f88a54932699
+"G4_results\G4_E2_breaths.csv","G4 output",G4,G4-0 (rounds 4-8),22510,3bd136964602ec3e2d3648deca52bdc7294f8e0807d333f250ca30181c41f7a6
+"G4_results\G4_E2_runs.csv","G4 output",G4,G4-0 (rounds 4-8),5037,503319d0b270a9792926583f836de560765a1c8d8e0bfd6f83bfe3c2b6888ce2
+"G4_results\G4_E2_smoke.mat","G4 output",G4,G4-0 (rounds 4-8),30412,7d8f2a19df6c5574c12b15ecd752483c7870b4a48e543adbab6f8ae706e1a631
+"G4_results\G4_E2_smoke_breaths.csv","G4 output",G4,G4-0 (rounds 4-8),2898,081ed48732a32c91fd8f49fc44aa90042b40488903959ad384ffa3b8c83f7f34
+"G4_results\G4_E2_smoke_runs.csv","G4 output",G4,G4-0 (rounds 4-8),752,8890f8fad8e4929049c3a9161e612985e8d71ff99e8c0c435afeb96bd85f727e
+"G4_results\G4_E2_smoke_summary.csv","G4 output",G4,G4-0 (rounds 4-8),230,7375550781a8be085663401092929346568dbfd04eaa834a1df1fe65105dca4c
+"G4_results\G4_E2_summary.csv","G4 output",G4,G4-0 (rounds 4-8),309,0e85de40c7d2cb089168030a1127927a6dd41a4fc6d270ea1b5646564120ad2d
+"G4_results\G4_E3.mat","G4 output",G4,G4-0 (rounds 4-8),367206,8517727be119a15eaddf510d245a8ce749be439ed3e82e8b947c8669f18acc4e
+"G4_results\G4_E3_breaths.csv","G4 output",G4,G4-0 (rounds 4-8),21741,b6c19e67091c946291e53b8e0ec799ba74b99dc9e7cf3cda9ce6b82d653af809
+"G4_results\G4_E3_runs.csv","G4 output",G4,G4-0 (rounds 4-8),4523,a063172d2141024a1d93a0c1d0c3a0d752e05c9f07cd33c7fe2a8e7ea5706604
+"G4_results\G4_E3_smoke.mat","G4 output",G4,G4-0 (rounds 4-8),43069,e22f967d08194cdddfde3dfbde6e0ca151bba1b92a459f1a0bdd11c099faaf92
+"G4_results\G4_E3_smoke_breaths.csv","G4 output",G4,G4-0 (rounds 4-8),2055,4daf984c62c20bdc3898fe20bf8b7832c355318b9c61c4f1ceafb42056e6133e
+"G4_results\G4_E3_smoke_runs.csv","G4 output",G4,G4-0 (rounds 4-8),625,bb57d718aecc83a4df22d3ee5cc0eecfb09634311b6ac65d32260c7b74751f60
+"G4_results\G4_E3_summary.csv","G4 output",G4,G4-0 (rounds 4-8),1212,d86a0fa123b737c6e8b143b84d8c74f2c2084c8cc1d8347d9eee0bd0b1e14381
+"G4_results\G4_E5b.mat","G4 output",G4,G4-0 (rounds 4-8),796568,e5f0128c5a490690cb42c136f655435f4f0130b1325917bf00b7215510a46ea4
+"G4_results\G4_E5b_breaths.csv","G4 output",G4,G4-0 (rounds 4-8),56073,863944aedd32289c929f8abe13047376d75fd3cb2adef33c75d466d2efb61ced
+"G4_results\G4_E5b_runs.csv","G4 output",G4,G4-0 (rounds 4-8),25558,6d4f4722177f702e452dbc930d35c996bf9c4d255d9764109b7b788213aac192
+"G4_results\G4_E5b_smoke.mat","G4 output",G4,G4-0 (rounds 4-8),30043,8e4bcca5cfec107954f545a671af4488ad88d55e939ced0580586af17126b578
+"G4_results\G4_E5b_smoke_breaths.csv","G4 output",G4,G4-0 (rounds 4-8),1448,da236fd052858ac547dd7f818f9e130b06c69186a3b2fb166cdbd70804f4e226
+"G4_results\G4_E5b_smoke_runs.csv","G4 output",G4,G4-0 (rounds 4-8),1177,df55c9aaac1166701211a920e253463446f09e5fa9844eb7748bddce0fc86312
+"G4_results\G4_E5b_summary.csv","G4 output",G4,G4-0 (rounds 4-8),3982,7ca57bc6b3e171bae10cb010cada638c202d694e1c76a89b4506bcf46ea7cd43
+"G4_results\G4_E6_report.csv","G4 output",G4,G4-0 (rounds 4-8),6108,5066fcaf3ebbef11803e0b6af328214137dea1cce315e15c8c6bb228775e3f8f
+"G4_results\G4_E7.mat","G4 output",G4,G4-0 (rounds 4-8),214388,01692006699a747dc17c8ee84ce7684997bc1f9787a5bdf83e10aac8ae7f89b6
+"G4_results\G4_E7_breaths.csv","G4 output",G4,G4-0 (rounds 4-8),6640,fdbcbfef9efb8e6c1b4b6f3e00be23b4c1e60bfc39760895a574f747215250cf
+"G4_results\G4_E7_runs.csv","G4 output",G4,G4-0 (rounds 4-8),1905,9366cffd862507b1a636e30bfa4bb126f486e47239b2c48af4cfb5f973c6fe2d
+"G4_results\G4_E7_smoke.mat","G4 output",G4,G4-0 (rounds 4-8),47783,018f2a3bfb5cea0f84f5a493063798c5309dd78f1c4ae3688627a62f13016342
+"G4_results\G4_E7_smoke_breaths.csv","G4 output",G4,G4-0 (rounds 4-8),973,505751814b99d4a681f88cb439657ccf417cbbec841612a937dd0c88e37c0640
+"G4_results\G4_E7_smoke_runs.csv","G4 output",G4,G4-0 (rounds 4-8),384,ed61a23d2e983e83ba4b1c7839cd72a3566dc9bae243214c3a5d5e1094deeb8a
+"G4_results\G4_E7_smoke_summary.csv","G4 output",G4,G4-0 (rounds 4-8),187,e6e2c5a187779f01e174cac9815f07c417414ffca5fee6d426446cd81a601632
+"G4_results\G4_E7_summary.csv","G4 output",G4,G4-0 (rounds 4-8),2161,b147adeb34bd07f600d2e0d523bd517632da96ff65230de6097af872d4ee778e
+"G4_results\G4_canonical_registry.csv","G4 output",G4,G4-0 (rounds 4-8),2308,acac8716b2a903237c3a55ebd45d19599b4c4f8571c1232c72f1e773681a956f
+"G4_results\G4_log.txt","G4 output",G4,G4-0 (rounds 4-8),33312,2b39b234f39cdbbbbfb4fb7fd3420e5561becbc559d554cf6c5103cb0613d036
+"G4_results\G4_log_smoke.txt","G4 output",G4,G4-0 (rounds 4-8),7175,0d8ad97c6821741e835a415a03cb68113e417c641fbfbb4e36918fea16ae8c1a
+"G4_results\G4_pct_sensitivity_E2.csv","G4 output",G4,G4-0 (rounds 4-8),541,a912b28681c2ba286a27210a2a86af665e4ff8ac636b86838adefd024e64538a
+"G4_results\G4_pct_sensitivity_E5b.csv","G4 output",G4,G4-0 (rounds 4-8),806,235335c7daf63feeef00dbbf0fec657effe9421a8ca38cce841307d9562ebe5e
+"G4_results\E7reg_full\G4_E7reg.mat","G4 output",G4,G4-0 (rounds 4-8),13442,e6a86d37731a4ecdf5203044be1a3a1494bc8549f81ac2d2f38cd0994a3cad3e
+"G4_results\E7reg_full\G4_E7reg_breaths.csv","G4 output",G4,G4-0 (rounds 4-8),11778,84adec3baa8c4f671f134fd8ef24d60c9426b98ccb5a3e1cd209435fd6ef93f4
+"G4_results\E7reg_full\G4_E7reg_checkpoint.mat","G4 output",G4,G4-0 (rounds 4-8),13442,e6a86d37731a4ecdf5203044be1a3a1494bc8549f81ac2d2f38cd0994a3cad3e
+"G4_results\E7reg_full\G4_E7reg_mappings.csv","G4 output",G4,G4-0 (rounds 4-8),3885,7048a859f3e3cf4904693335c06474d52c9e358d5e5b370ab896e8258fdab1e5
+"G4_results\E7reg_smoke\G4_E7reg.mat","G4 output",G4,G4-0 (rounds 4-8),5858,198a61d534982060ec84ccfad30e85a3b0addf7ccc82bcfef676d99c2b2b9149
+"G4_results\E7reg_smoke\G4_E7reg_breaths.csv","G4 output",G4,G4-0 (rounds 4-8),5267,eecf3560b911e8a6a005aed19dc61afbb145c8f66344c0d8ed385a9534468819
+"G4_results\E7reg_smoke\G4_E7reg_checkpoint.mat","G4 output",G4,G4-0 (rounds 4-8),5858,198a61d534982060ec84ccfad30e85a3b0addf7ccc82bcfef676d99c2b2b9149
+"G4_results\E7reg_smoke\G4_E7reg_mappings.csv","G4 output",G4,G4-0 (rounds 4-8),2065,c9dc0524a99c86f6413766acb2e5141400fa7a53ee0274f8477c576e680e3810

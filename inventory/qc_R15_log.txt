@@ -1,0 +1,10 @@
+qc_R15 2026-12-10 12:22:32
+g08-c003  normal      38 breaths | retained   9 first  3 short  2 start-ZEEP  2 outside  22
+g08-c017  lavaged     57 breaths | retained  24 first  5 short  0 start-ZEEP  0 outside  28
+g08-c035  surfactant  96 breaths | retained  47 first  5 short  0 start-ZEEP  0 outside  44
+g10-c005  normal      36 breaths | retained   6 first  2 short  4 start-ZEEP  2 outside  22
+g10-c019  lavaged     52 breaths | retained  16 first  4 short  2 start-ZEEP  0 outside  30
+g10-c029  surfactant  56 breaths | retained  21 first  5 short  0 start-ZEEP  0 outside  30
+All 335 breaths: retained 123, first dropped 24, short segment 8, start-ZEEP skipped 4, outside levels 176
+Unique keys 335; all 123 retained breaths matched to G4_E5b_breaths.csv by run, breath, kmin and kei.
+Done 2026-12-10 12:22:33

@@ -1,0 +1,280 @@
+G4 run 2026-12-09 17:54:36 | MATLAB 26.2.0.3386108 (R2026b) | EIDORS C:\Hoang\HK-dEIT\eidors-v3.12-ng\eidors\models\mk_library_model.m | SMOKE 0
+
+==================== G4 block E2 ====================
+load_real_eit: P04P-1016.get | 208 meas x 220 frames | 13 fps (prl) | bad frames 0, flagged channels 0, jumps 0
+ EIDORS:[MK_LIBRARY_MODEL: Using stored model]
+G4 E2: 9 breaths, 13.0 fps, GN hp 0.1417, 951 clusters (_thorax)
+real             real     | J  5.09  P>A  2.43  A>P  2.71 | C new -4.14 old -3.96 | a +0.4320 | numerical reproduction (max |dJ| 5.5e-14)
+null-w r1        inphase  | J  1.05  P>A  0.40  A>P  0.59 | C new +0.10 old +0.10 | a +0.4702 | numerical reproduction (max |dJ| 1.1e-13)
+null-w r2        inphase  | J  1.19  P>A  0.50  A>P  0.54 | C new +0.23 old -0.10 | a +0.4715 | numerical reproduction (max |dJ| 1.3e-13)
+mm 1.10/0.90     mm       | J  1.11  P>A  0.41  A>P  0.64 | C new -0.05 old +0.09 | a +0.4725 | numerical reproduction (max |dJ| 1.3e-13)
+mm 0.90/1.10     mm       | J  1.12  P>A  0.36  A>P  0.52 | C new -0.08 old -0.16 | a +0.4695 | numerical reproduction (max |dJ| 1.3e-13)
+null-g+          grad     | J  1.01  P>A  0.45  A>P  0.48 | C new -0.06 old +0.00 | a +0.5446 | new realization
+null-g-          grad     | J  1.45  P>A  0.66  A>P  0.64 | C new -0.15 old +0.01 | a +0.4030 | new realization
+inj 5            inj      | J  4.32  P>A  2.28  A>P  1.96 | C new +3.45 old +3.55 | a +0.4247 | new realization
+inj 10           inj      | J 12.67  P>A  6.90  A>P  5.77 | C new +11.03 old +10.90 | a +0.4173 | new realization
+inj 20           inj      | J 29.72  P>A 16.14  A>P 13.48 | C new +26.16 old +26.37 | a +0.4020 | new realization
+delay -100.0 ms  async    | J 13.29  P>A  5.81  A>P  7.41 | C new +11.23 old +11.60 | a +0.4701 | null reproduced (GN lag -94.03 ms as E2g)
+delay -50.0 ms   async    | J  6.19  P>A  2.64  A>P  3.45 | C new +5.13 old +5.38 | a +0.4698 | null reproduced (GN lag -45.63 ms as E2g)
+delay -42.6 ms   async    | J  5.61  P>A  2.62  A>P  2.99 | C new +4.93 old +4.82 | a +0.4672 | null reproduced (GN lag -39.86 ms as E2g)
+delay -28.6 ms   async    | J  3.82  P>A  1.80  A>P  1.97 | C new +3.52 old +3.33 | a +0.4687 | null reproduced (GN lag -25.56 ms as E2g)
+delay +28.6 ms   async    | J  3.36  P>A  1.50  A>P  1.93 | C new -2.65 old -2.85 | a +0.4720 | null reproduced (GN lag +25.70 ms as E2g)
+delay +42.6 ms   async    | J  5.09  P>A  2.15  A>P  2.76 | C new -3.95 old -3.81 | a +0.4701 | null reproduced (GN lag +37.62 ms as E2g)
+delay +50.0 ms   async    | J  6.00  P>A  2.62  A>P  3.38 | C new -4.56 old -4.66 | a +0.4701 | null reproduced (GN lag +43.99 ms as E2g)
+delay +100.0 ms  async    | J 11.66  P>A  4.69  A>P  7.21 | C new -8.80 old -8.85 | a +0.4665 | null reproduced (GN lag +88.18 ms as E2g)
+ant tau 15 ms    rc       | J  2.17  P>A  0.96  A>P  1.08 | C new -1.43 old -1.50 | a +0.4701 | new realization
+ant tau 30 ms    rc       | J  3.16  P>A  1.40  A>P  1.84 | C new -2.69 old -2.72 | a +0.4671 | new realization
+ant tau 60 ms    rc       | J  6.22  P>A  2.67  A>P  3.70 | C new -4.73 old -4.73 | a +0.4598 | new realization
+ant tau 100 ms   rc       | J  9.42  P>A  3.96  A>P  5.34 | C new -7.11 old -7.14 | a +0.4439 | new realization
+post tau 30 ms   rc       | J  3.67  P>A  1.98  A>P  1.62 | C new +2.80 old +2.85 | a +0.4730 | new realization
+
+E2 null references (per breath, prctile 95, real breath counted if > p95):
+  inphase  n 18 (2 realizations) | p95 P>A 0.924 A>P 1.101 total 1.489 | real > p95: P>A 9/9 A>P 9/9 total 9/9 | null J median 1.154 max 1.545
+  mm       n 18 (2 realizations) | p95 P>A 1.190 A>P 1.020 total 1.640 | real > p95: P>A 9/9 A>P 9/9 total 9/9 | null J median 1.115 max 1.763
+  grad     n 18 (2 realizations) | p95 P>A 1.022 A>P 1.328 total 1.847 | real > p95: P>A 9/9 A>P 9/9 total 9/9 | null J median 1.118 max 1.950
+  pool36   n 36 (4 realizations) | p95 P>A 0.950 A>P 1.063 total 1.518 | real > p95: P>A 9/9 A>P 9/9 total 9/9 | null J median 1.122 max 1.763
+  pool54   n 54 (6 realizations) | p95 P>A 1.013 A>P 1.086 total 1.688 | real > p95: P>A 9/9 A>P 9/9 total 9/9 | null J median 1.121 max 1.950
+    E2/null-w r1   J median 1.051 max 1.545
+    E2/null-w r2   J median 1.194 max 1.405
+    E2/mm 1.10/0.90 J median 1.110 max 1.317
+    E2/mm 0.90/1.10 J median 1.120 max 1.763
+    E2/null-g+     J median 1.011 max 1.950
+    E2/null-g-     J median 1.452 max 1.693
+
+Transfer-free asynchrony nulls (outside the pools). Primary match criterion: |J_med - J_real|.
+  real: J 5.088  P>A 2.427  A>P 2.712  C_new -4.139
+  delay -100.0 ms  J 13.292 (|dJ| 8.205)  P>A 5.814  A>P 7.407  C_new +11.234  C_old +11.598
+  delay -50.0 ms   J 6.193 (|dJ| 1.105)  P>A 2.643  A>P 3.454  C_new +5.126  C_old +5.383
+  delay -42.6 ms   J 5.606 (|dJ| 0.518)  P>A 2.617  A>P 2.989  C_new +4.935  C_old +4.823
+  delay -28.6 ms   J 3.823 (|dJ| 1.265)  P>A 1.800  A>P 1.972  C_new +3.519  C_old +3.332
+  delay +28.6 ms   J 3.361 (|dJ| 1.726)  P>A 1.502  A>P 1.926  C_new -2.650  C_old -2.846
+  delay +42.6 ms   J 5.087 (|dJ| 0.001)  P>A 2.154  A>P 2.762  C_new -3.954  C_old -3.810
+  delay +50.0 ms   J 6.003 (|dJ| 0.915)  P>A 2.622  A>P 3.381  C_new -4.562  C_old -4.662
+  delay +100.0 ms  J 11.661 (|dJ| 6.573)  P>A 4.694  A>P 7.214  C_new -8.798  C_old -8.850
+  ant tau 15 ms    J 2.167 (|dJ| 2.920)  P>A 0.957  A>P 1.081  C_new -1.427  C_old -1.502
+  ant tau 30 ms    J 3.156 (|dJ| 1.932)  P>A 1.404  A>P 1.841  C_new -2.686  C_old -2.718
+  ant tau 60 ms    J 6.219 (|dJ| 1.131)  P>A 2.667  A>P 3.704  C_new -4.729  C_old -4.729
+  ant tau 100 ms   J 9.416 (|dJ| 4.328)  P>A 3.960  A>P 5.340  C_new -7.106  C_old -7.144
+  post tau 30 ms   J 3.671 (|dJ| 1.417)  P>A 1.980  A>P 1.623  C_new +2.804  C_old +2.846
+
+inj 5 %TV: signed gain 0.885 (frozen 0.878) relL2 0.115 (frozen 0.122) corr 1.000 | GN linearity err 1.5e-13 | TV_d/TV_0 1.0000
+  scalar increment, median of paired breath differences: P>A -0.069 A>P -0.798 total -0.866 | difference of medians -0.145 -0.750 -0.771
+  fixed baseline TV: -0.069 -0.798 -0.866 | J(dr) median 8.692 | cancellation median 9.558 (formula err 0.0e+00)
+
+inj 10 %TV: signed gain 0.885 (frozen 0.878) relL2 0.115 (frozen 0.122) corr 1.000 | GN linearity err 6.7e-14 | TV_d/TV_0 1.0000
+  scalar increment, median of paired breath differences: P>A +4.526 A>P +3.054 total +7.580 | difference of medians +4.475 +3.054 +7.580
+  fixed baseline TV: +4.526 +3.054 +7.580 | J(dr) median 17.380 | cancellation median 9.775 (formula err 1.8e-15)
+
+inj 20 %TV: signed gain 0.885 (frozen 0.878) relL2 0.115 (frozen 0.122) corr 1.000 | GN linearity err 3.0e-14 | TV_d/TV_0 1.0000
+  scalar increment, median of paired breath differences: P>A +13.766 A>P +10.765 total +24.531 | difference of medians +13.714 +10.765 +24.628
+  fixed baseline TV: +13.766 +10.765 +24.531 | J(dr) median 34.749 | cancellation median 10.175 (formula err 1.8e-15)
+G4 E2 saved: C:\Hoang\HK-dEIT\G4_results\G4_E2.mat / _runs.csv / _breaths.csv / _summary.csv
+block E2 done, wall time 0.0 min
+
+==================== G4 block E5b ====================
+load_real_eit: g08-c003.get | 208 meas x 2340 frames | 13 fps (prl) | bad frames 0, flagged channels 0, jumps 0
+ EIDORS:[MK_LIBRARY_MODEL: Using stored model]
+load_real_eit: g08-c003.get | 208 meas x 2340 frames | 13 fps (prl) | bad frames 0, flagged channels 0, jumps 0
+A1 normal ZEEP                     nb  3 | real J  1.70 C -1.38 (old -1.38) | nulls J [1.33 1.23 0.72] C [-1.03 -0.19 -0.04]
+A1 normal PEEP10 inc               nb  3 | real J  2.13 C -0.72 (old -0.97) | nulls J [1.21 1.12 1.12] C [-0.36 -0.42 0.3]
+A1 normal PEEP25                   nb  3 | real J  2.53 C -2.18 (old -2.21) | nulls J [1.07 0.83 1.29] C [0 -0.09 -0.21]
+load_real_eit: g08-c017.get | 208 meas x 2340 frames | 13 fps (prl) | bad frames 0, flagged channels 0, jumps 0
+A1 lavaged ZEEP                    nb  6 | real J  2.59 C +0.99 (old +0.98) | nulls J [0.73 0.75 1.34] C [0.21 -0.32 -0.88]
+A1 lavaged PEEP10 inc              nb  4 | real J  6.01 C +2.03 (old +1.81) | nulls J [4.49 4.7 5.34] C [-1.78 -0.89 -1.17]
+A1 lavaged PEEP25                  nb  4 | real J  1.53 C -0.46 (old -0.46) | nulls J [1.71 2.04 2.14] C [-0.37 -0.34 -0.88]
+A1 lavaged PEEP10 dec              nb  4 | real J  2.60 C -2.21 (old -2.19) | nulls J [5.07 6.34 5.05] C [-0.82 0.15 -0.73]
+A1 lavaged ZEEP end                nb  6 | real J  1.72 C -0.68 (old -0.78) | nulls J [1.26 1.16 1.47] C [0.13 0.26 -0.14]
+load_real_eit: g08-c035.get | 208 meas x 2340 frames | 13 fps (prl) | bad frames 0, flagged channels 0, jumps 0
+A1 surfactant ZEEP                 nb  9 | real J  1.91 C -1.41 (old -1.60) | nulls J [0.96 0.75 0.9] C [-0.06 0.35 -0.65]
+A1 surfactant PEEP10 inc           nb  9 | real J  2.09 C +0.96 (old +1.00) | nulls J [3.02 4.03 3.83] C [-1.28 -1.97 -1.12]
+A1 surfactant PEEP25               nb 13 | real J  3.80 C -2.67 (old -2.64) | nulls J [0.52 0.48 0.53] C [0.11 0.24 -0.1]
+A1 surfactant PEEP10 dec           nb  5 | real J  1.64 C -0.29 (old -0.27) | nulls J [2.19 2.06 2.5] C [-1.71 -0.57 0.49]
+A1 surfactant ZEEP end             nb 11 | real J  2.38 C -2.11 (old -2.07) | nulls J [1.61 2.2 1.38] C [0.34 1.39 0]
+load_real_eit: g10-c005.get | 208 meas x 2340 frames | 13 fps (prl) | bad frames 0, flagged channels 0, jumps 0
+A2 normal ZEEP                     nb  2 | real J  1.36 C -1.12 (old -1.12) | nulls J [0.5 0.17 0.37] C [-0.37 0.03 -0.08]
+A2 normal PEEP25                   nb  4 | real J  3.29 C -2.06 (old -2.11) | nulls J [2.18 2.29 2.14] C [0.27 -0.37 -0.27]
+load_real_eit: g10-c019.get | 208 meas x 2340 frames | 13 fps (prl) | bad frames 0, flagged channels 0, jumps 0
+A2 lavaged ZEEP                    nb  6 | real J  2.02 C +0.97 (old +1.04) | nulls J [1.2 0.97 1.27] C [-0.16 0.04 0.07]
+A2 lavaged PEEP10 inc              nb  3 | real J  2.79 C +0.57 (old +0.43) | nulls J [0.54 0.7 0.71] C [0.11 -0.46 0.14]
+A2 lavaged PEEP25                  nb  4 | real J  1.74 C -0.21 (old -0.12) | nulls J [1.7 1.81 2.1] C [-0.25 -0.24 -0.78]
+A2 lavaged PEEP10 dec              nb  3 | real J  2.09 C -1.33 (old -1.33) | nulls J [1.86 1.36 1.6] C [-1.34 -0.19 0.17]
+load_real_eit: g10-c029.get | 208 meas x 2340 frames | 13 fps (prl) | bad frames 0, flagged channels 0, jumps 0
+A2 surfactant ZEEP                 nb  8 | real J  1.79 C +0.33 (old +0.30) | nulls J [1.45 1.77 1.41] C [0.01 0.31 0.32]
+A2 surfactant PEEP10 inc           nb  4 | real J  3.13 C +1.58 (old +1.78) | nulls J [2.31 2.37 2.85] C [-0.79 0.02 -0.97]
+A2 surfactant PEEP25               nb  4 | real J  3.66 C -2.12 (old -2.31) | nulls J [2.48 2.24 2.28] C [-0.6 0.05 -0.39]
+A2 surfactant PEEP10 dec           nb  3 | real J  0.70 C -0.05 (old -0.05) | nulls J [0.15 0.17 0.26] C [-0.07 -0.06 -0.15]
+A2 surfactant ZEEP end             nb  2 | real J  3.44 C +0.88 (old +0.88) | nulls J [1.59 1.51 1.34] C [-0.42 -0.75 0.06]
+
+============ G4 E5b: qGN, 24 windows x (real + 3 in-phase nulls) ============
+pooled 95th percentiles over 72 null windows: J 5.018 %TV, |C| 1.390 %TV (|C_old| 1.542)
+window                             |      J      C |   J>T_J |C|>T_C | flag looJ looC |  T_J-w  T_C-w
+A1 normal ZEEP                     |   1.70  -1.38 |       0       0 |    0    0    0 |   5.05   1.41
+A1 normal PEEP10 inc               |   2.13  -0.72 |       0       0 |    0    0    0 |   5.05   1.41
+A1 normal PEEP25                   |   2.53  -2.18 |       0       1 |    0    0    1 |   5.05   1.41
+A1 lavaged ZEEP                    |   2.59  +0.99 |       0       0 |    0    0    0 |   5.05   1.41
+A1 lavaged PEEP10 inc              |   6.01  +2.03 |       1       1 |    1    1    1 |   4.09   1.34
+A1 lavaged PEEP25                  |   1.53  -0.46 |       0       0 |    0    0    0 |   5.05   1.41
+A1 lavaged PEEP10 dec              |   2.60  -2.21 |       0       1 |    0    0    1 |   4.06   1.41
+A1 lavaged ZEEP end                |   1.72  -0.68 |       0       0 |    0    0    0 |   5.05   1.41
+A1 surfactant ZEEP                 |   1.91  -1.41 |       0       1 |    0    0    1 |   5.05   1.41
+A1 surfactant PEEP10 inc           |   2.09  +0.96 |       0       0 |    1    0    0 |   5.05   1.34
+A1 surfactant PEEP25               |   3.80  -2.67 |       0       1 |    0    0    1 |   5.05   1.41
+A1 surfactant PEEP10 dec           |   1.64  -0.29 |       0       0 |    1    0    0 |   5.05   1.34
+A1 surfactant ZEEP end             |   2.38  -2.11 |       0       1 |    1    0    1 |   5.05   1.36
+A2 normal ZEEP                     |   1.36  -1.12 |       0       0 |    0    0    0 |   5.05   1.41
+A2 normal PEEP25                   |   3.29  -2.06 |       0       1 |    0    0    1 |   5.05   1.41
+A2 lavaged ZEEP                    |   2.02  +0.97 |       0       0 |    0    0    0 |   5.05   1.41
+A2 lavaged PEEP10 inc              |   2.79  +0.57 |       0       0 |    0    0    0 |   5.05   1.41
+A2 lavaged PEEP25                  |   1.74  -0.21 |       0       0 |    0    0    0 |   5.05   1.41
+A2 lavaged PEEP10 dec              |   2.09  -1.33 |       0       0 |    0    0    0 |   5.05   1.41
+A2 surfactant ZEEP                 |   1.79  +0.33 |       0       0 |    0    0    0 |   5.05   1.41
+A2 surfactant PEEP10 inc           |   3.13  +1.58 |       0       1 |    0    0    1 |   5.05   1.41
+A2 surfactant PEEP25               |   3.66  -2.12 |       0       1 |    0    0    1 |   5.05   1.41
+A2 surfactant PEEP10 dec           |   0.70  -0.05 |       0       0 |    0    0    0 |   5.05   1.41
+A2 surfactant ZEEP end             |   3.44  +0.88 |       0       0 |    0    0    0 |   5.05   1.41
+PRIMARY (all 24): J above T_J 1/24, |C| above T_C 9/24 | SENSITIVITY (unflagged 20): J 0, |C| 7 | LOO: J 1/24, |C| 9/24
+  A1: 13 windows, J above T_J 1, |C| above T_C 6, flagged 4
+  A2: 11 windows, J above T_J 0, |C| above T_C 3, flagged 0
+G4 E5b saved: C:\Hoang\HK-dEIT\G4_results\G4_E5b
+block E5b done, wall time 0.0 min
+
+==================== G4 block E3 ====================
+[Warning: 1001_b.get: no frame rate in file or .prl - ASSUMING 13 fps. Verify from the data (e.g. cardiac peak vs
+known heart rate).] 
+[> In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('load_real_eit', 'C:\Hoang\HK-dEIT\load_real_eit.m', 100)" style="font-weight:bold">load_real_eit</a> (<a href="matlab: opentoline('C:\Hoang\HK-dEIT\load_real_eit.m',100,0)">line 100</a>)
+In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('g4_E3', 'C:\Hoang\HK-dEIT\g4\g4_E3.m', 35)" style="font-weight:bold">g4_E3</a> (<a href="matlab: opentoline('C:\Hoang\HK-dEIT\g4\g4_E3.m',35,0)">line 35</a>)
+In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('run_G4_gn', 'C:\Hoang\HK-dEIT\run_G4_gn.m', 43)" style="font-weight:bold">run_G4_gn</a> (<a href="matlab: opentoline('C:\Hoang\HK-dEIT\run_G4_gn.m',43,0)">line 43</a>)] 
+load_real_eit: 1001_b.get | 208 meas x 780 frames | 13 fps (assumed) | bad frames 0, flagged channels 0, jumps 0
+ EIDORS:[MK_LIBRARY_MODEL: Using stored model]
+1001_b   baseline  PEEP 14 RR 15.5/min nb  9 | J  2.33 P>A  1.46 A>P  0.56 C -0.99 (old -1.07) | null J  1.09 C -0.20 (historical recipe and seed (HK only before))
+[Warning: 1001_c1.get: no frame rate in file or .prl - ASSUMING 13 fps. Verify from the data (e.g. cardiac peak vs
+known heart rate).] 
+[> In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('load_real_eit', 'C:\Hoang\HK-dEIT\load_real_eit.m', 100)" style="font-weight:bold">load_real_eit</a> (<a href="matlab: opentoline('C:\Hoang\HK-dEIT\load_real_eit.m',100,0)">line 100</a>)
+In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('g4_E3', 'C:\Hoang\HK-dEIT\g4\g4_E3.m', 35)" style="font-weight:bold">g4_E3</a> (<a href="matlab: opentoline('C:\Hoang\HK-dEIT\g4\g4_E3.m',35,0)">line 35</a>)
+In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('run_G4_gn', 'C:\Hoang\HK-dEIT\run_G4_gn.m', 43)" style="font-weight:bold">run_G4_gn</a> (<a href="matlab: opentoline('C:\Hoang\HK-dEIT\run_G4_gn.m',43,0)">line 43</a>)] 
+load_real_eit: 1001_c1.get | 208 meas x 780 frames | 13 fps (assumed) | bad frames 0, flagged channels 0, jumps 0
+1001_c1  increment PEEP 15 RR 15.5/min nb  9 | J  1.47 P>A  1.29 A>P  0.07 C +0.32 (old +0.54) | null J  1.07 C +0.26 (new realization)
+[Warning: 1001_c2.get: no frame rate in file or .prl - ASSUMING 13 fps. Verify from the data (e.g. cardiac peak vs
+known heart rate).] 
+[> In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('load_real_eit', 'C:\Hoang\HK-dEIT\load_real_eit.m', 100)" style="font-weight:bold">load_real_eit</a> (<a href="matlab: opentoline('C:\Hoang\HK-dEIT\load_real_eit.m',100,0)">line 100</a>)
+In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('g4_E3', 'C:\Hoang\HK-dEIT\g4\g4_E3.m', 35)" style="font-weight:bold">g4_E3</a> (<a href="matlab: opentoline('C:\Hoang\HK-dEIT\g4\g4_E3.m',35,0)">line 35</a>)
+In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('run_G4_gn', 'C:\Hoang\HK-dEIT\run_G4_gn.m', 43)" style="font-weight:bold">run_G4_gn</a> (<a href="matlab: opentoline('C:\Hoang\HK-dEIT\run_G4_gn.m',43,0)">line 43</a>)] 
+load_real_eit: 1001_c2.get | 208 meas x 780 frames | 13 fps (assumed) | bad frames 0, flagged channels 0, jumps 0
+1001_c2  increment PEEP 20 RR 15.5/min nb  9 | J  0.94 P>A  0.76 A>P  0.14 C +0.46 (old +0.47) | null J  0.52 C -0.19 (historical recipe and seed (HK only before))
+[Warning: 1001_c3.get: no frame rate in file or .prl - ASSUMING 13 fps. Verify from the data (e.g. cardiac peak vs
+known heart rate).] 
+[> In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('load_real_eit', 'C:\Hoang\HK-dEIT\load_real_eit.m', 100)" style="font-weight:bold">load_real_eit</a> (<a href="matlab: opentoline('C:\Hoang\HK-dEIT\load_real_eit.m',100,0)">line 100</a>)
+In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('g4_E3', 'C:\Hoang\HK-dEIT\g4\g4_E3.m', 35)" style="font-weight:bold">g4_E3</a> (<a href="matlab: opentoline('C:\Hoang\HK-dEIT\g4\g4_E3.m',35,0)">line 35</a>)
+In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('run_G4_gn', 'C:\Hoang\HK-dEIT\run_G4_gn.m', 43)" style="font-weight:bold">run_G4_gn</a> (<a href="matlab: opentoline('C:\Hoang\HK-dEIT\run_G4_gn.m',43,0)">line 43</a>)] 
+load_real_eit: 1001_c3.get | 208 meas x 780 frames | 13 fps (assumed) | bad frames 0, flagged channels 0, jumps 0
+1001_c3  increment PEEP 25 RR 15.5/min nb  8 | J  3.98 P>A  2.30 A>P  1.60 C +3.14 (old +3.02) | null J  0.91 C +0.52 (new realization)
+[Warning: 1001_c4.get: no frame rate in file or .prl - ASSUMING 13 fps. Verify from the data (e.g. cardiac peak vs
+known heart rate).] 
+[> In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('load_real_eit', 'C:\Hoang\HK-dEIT\load_real_eit.m', 100)" style="font-weight:bold">load_real_eit</a> (<a href="matlab: opentoline('C:\Hoang\HK-dEIT\load_real_eit.m',100,0)">line 100</a>)
+In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('g4_E3', 'C:\Hoang\HK-dEIT\g4\g4_E3.m', 35)" style="font-weight:bold">g4_E3</a> (<a href="matlab: opentoline('C:\Hoang\HK-dEIT\g4\g4_E3.m',35,0)">line 35</a>)
+In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('run_G4_gn', 'C:\Hoang\HK-dEIT\run_G4_gn.m', 43)" style="font-weight:bold">run_G4_gn</a> (<a href="matlab: opentoline('C:\Hoang\HK-dEIT\run_G4_gn.m',43,0)">line 43</a>)] 
+load_real_eit: 1001_c4.get | 208 meas x 780 frames | 13 fps (assumed) | bad frames 0, flagged channels 0, jumps 0
+1001_c4  increment PEEP 30 RR 20.7/min nb 12 | J  4.27 P>A  2.12 A>P  2.25 C +3.00 (old +3.12) | null J  0.99 C +0.50 (historical recipe and seed (HK only before))
+[Warning: 1001_d1.get: no frame rate in file or .prl - ASSUMING 13 fps. Verify from the data (e.g. cardiac peak vs
+known heart rate).] 
+[> In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('load_real_eit', 'C:\Hoang\HK-dEIT\load_real_eit.m', 100)" style="font-weight:bold">load_real_eit</a> (<a href="matlab: opentoline('C:\Hoang\HK-dEIT\load_real_eit.m',100,0)">line 100</a>)
+In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('g4_E3', 'C:\Hoang\HK-dEIT\g4\g4_E3.m', 35)" style="font-weight:bold">g4_E3</a> (<a href="matlab: opentoline('C:\Hoang\HK-dEIT\g4\g4_E3.m',35,0)">line 35</a>)
+In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('run_G4_gn', 'C:\Hoang\HK-dEIT\run_G4_gn.m', 43)" style="font-weight:bold">run_G4_gn</a> (<a href="matlab: opentoline('C:\Hoang\HK-dEIT\run_G4_gn.m',43,0)">line 43</a>)] 
+load_real_eit: 1001_d1.get | 208 meas x 780 frames | 13 fps (assumed) | bad frames 0, flagged channels 0, jumps 0
+1001_d1  decrement PEEP 20 RR 25.9/min nb 16 | J  7.91 P>A  4.67 A>P  2.99 C +6.14 (old +6.15) | null J  1.41 C -0.87 (historical recipe and seed (HK only before))
+[Warning: 1001_d2.get: no frame rate in file or .prl - ASSUMING 13 fps. Verify from the data (e.g. cardiac peak vs
+known heart rate).] 
+[> In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('load_real_eit', 'C:\Hoang\HK-dEIT\load_real_eit.m', 100)" style="font-weight:bold">load_real_eit</a> (<a href="matlab: opentoline('C:\Hoang\HK-dEIT\load_real_eit.m',100,0)">line 100</a>)
+In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('g4_E3', 'C:\Hoang\HK-dEIT\g4\g4_E3.m', 35)" style="font-weight:bold">g4_E3</a> (<a href="matlab: opentoline('C:\Hoang\HK-dEIT\g4\g4_E3.m',35,0)">line 35</a>)
+In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('run_G4_gn', 'C:\Hoang\HK-dEIT\run_G4_gn.m', 43)" style="font-weight:bold">run_G4_gn</a> (<a href="matlab: opentoline('C:\Hoang\HK-dEIT\run_G4_gn.m',43,0)">line 43</a>)] 
+load_real_eit: 1001_d2.get | 208 meas x 780 frames | 13 fps (assumed) | bad frames 0, flagged channels 0, jumps 0
+1001_d2  decrement PEEP 18 RR 25.9/min nb 16 | J 11.49 P>A  5.91 A>P  4.97 C +3.71 (old +3.57) | null J  2.43 C -0.46 (new realization)
+[Warning: 1001_d3.get: no frame rate in file or .prl - ASSUMING 13 fps. Verify from the data (e.g. cardiac peak vs
+known heart rate).] 
+[> In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('load_real_eit', 'C:\Hoang\HK-dEIT\load_real_eit.m', 100)" style="font-weight:bold">load_real_eit</a> (<a href="matlab: opentoline('C:\Hoang\HK-dEIT\load_real_eit.m',100,0)">line 100</a>)
+In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('g4_E3', 'C:\Hoang\HK-dEIT\g4\g4_E3.m', 35)" style="font-weight:bold">g4_E3</a> (<a href="matlab: opentoline('C:\Hoang\HK-dEIT\g4\g4_E3.m',35,0)">line 35</a>)
+In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('run_G4_gn', 'C:\Hoang\HK-dEIT\run_G4_gn.m', 43)" style="font-weight:bold">run_G4_gn</a> (<a href="matlab: opentoline('C:\Hoang\HK-dEIT\run_G4_gn.m',43,0)">line 43</a>)] 
+load_real_eit: 1001_d3.get | 208 meas x 780 frames | 13 fps (assumed) | bad frames 0, flagged channels 0, jumps 0
+1001_d3  decrement PEEP 16 RR 25.9/min nb 12 | J 27.76 P>A 13.91 A>P 13.41 C +7.08 (old +2.29) | null J  4.08 C -0.26 (new realization)
+[Warning: 1001_d4.get: no frame rate in file or .prl - ASSUMING 13 fps. Verify from the data (e.g. cardiac peak vs
+known heart rate).] 
+[> In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('load_real_eit', 'C:\Hoang\HK-dEIT\load_real_eit.m', 100)" style="font-weight:bold">load_real_eit</a> (<a href="matlab: opentoline('C:\Hoang\HK-dEIT\load_real_eit.m',100,0)">line 100</a>)
+In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('g4_E3', 'C:\Hoang\HK-dEIT\g4\g4_E3.m', 35)" style="font-weight:bold">g4_E3</a> (<a href="matlab: opentoline('C:\Hoang\HK-dEIT\g4\g4_E3.m',35,0)">line 35</a>)
+In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('run_G4_gn', 'C:\Hoang\HK-dEIT\run_G4_gn.m', 43)" style="font-weight:bold">run_G4_gn</a> (<a href="matlab: opentoline('C:\Hoang\HK-dEIT\run_G4_gn.m',43,0)">line 43</a>)] 
+load_real_eit: 1001_d4.get | 208 meas x 780 frames | 13 fps (assumed) | bad frames 0, flagged channels 0, jumps 20
+1001_d4  decrement PEEP 14 RR 20.8/min nb  8 | J  2.49 P>A  1.85 A>P  0.56 C -0.71 (old -0.74) | null J  0.57 C +0.00 (historical recipe and seed (HK only before))
+
+E3 matched-null references (descriptive maxima over 9 steps, not p95): J 4.083, |C| 0.874 %TV
+  RR 15.5/min: 1001_b PEEP 14 J 2.33 (null 1.09) C -0.99 (null -0.20) | 1001_c1 PEEP 15 J 1.47 (null 1.07) C +0.32 (null +0.26) | 1001_c2 PEEP 20 J 0.94 (null 0.52) C +0.46 (null -0.19) | 1001_c3 PEEP 25 J 3.98 (null 0.91) C +3.14 (null +0.52)
+  RR 20.7/min: 1001_c4 PEEP 30 J 4.27 (null 0.99) C +3.00 (null +0.50)
+  RR 20.8/min: 1001_d4 PEEP 14 J 2.49 (null 0.57) C -0.71 (null +0.00)
+  RR 25.9/min: 1001_d1 PEEP 20 J 7.91 (null 1.41) C +6.14 (null -0.87) | 1001_d2 PEEP 18 J 11.49 (null 2.43) C +3.71 (null -0.46) | 1001_d3 PEEP 16 J 27.76 (null 4.08) C +7.08 (null -0.26)
+G4 E3 saved: C:\Hoang\HK-dEIT\G4_results\G4_E3
+block E3 done, wall time 0.0 min
+
+==================== G4 block E7 ====================
+  09-Dec-2026 17:54:38: Reading EIT frame     0/1200  100/1200  200/1200  300/1200  400/1200  500/1200  600/1200  700/1200  800/1200  900/1200 1000/1200 1100/1200 1200/1200Done (0.055 s)
+load_real_eit: ET_Test_File_Healthy_Lung_01.eit | 208 meas x 1200 frames | 20 fps (reader) | bad frames 0, flagged channels 0, jumps 0
+ EIDORS:[MK_LIBRARY_MODEL: Using stored model]
+
+#### draeger: 20.0 fps, RR 7.7/min, fc 0.52 Hz, 1050 clusters
+draeger  real      20.0 fps | tidal 6: J  7.90 P>A  1.04 A>P  6.11 C -4.31 | TVm 0.1191 | holds 6 windows: md 1.19 max 2.58 | numerical reproduction (tidal 5.2e-14, holds 0.0e+00)
+   registration left shift 0   | J  7.90 P>A  1.04 A>P  6.11 | holds md 1.19 max 2.58 | TVm 0.1191
+   registration right shift 0  | J  8.68 P>A  2.82 A>P  6.41 | holds md 1.44 max 2.39 | TVm 0.1273
+   registration left shift 4   | J  5.98 P>A  3.26 A>P  2.21 | holds md 1.90 max 2.98 | TVm 0.8932
+   registration right shift 4  | J 14.53 P>A 13.18 A>P  0.01 | holds md 2.76 max 3.47 | TVm 0.3793
+   registration left shift 8   | J 12.24 P>A 10.27 A>P  0.90 | holds md 1.33 max 1.84 | TVm 0.13
+   registration right shift 8  | J  8.92 P>A  6.72 A>P  1.57 | holds md 1.37 max 1.56 | TVm 0.1256
+   registration left shift 12  | J  3.84 P>A  1.08 A>P  2.03 | holds md 1.81 max 4.23 | TVm 0.8023
+   registration right shift 12 | J 15.57 P>A  8.81 A>P  6.49 | holds md 4.45 max 9.06 | TVm 0.6127
+draeger  null      20.0 fps | tidal 6: J  0.77 P>A  0.18 A>P  0.34 C -0.20 | TVm 0.1085 | holds 6 windows: md 0.73 max 1.45 | numerical reproduction (tidal 7.7e-14, holds 0.0e+00)
+draeger  real10    10.0 fps | tidal 6: J  7.69 P>A  0.92 A>P  6.03 C -4.10 | TVm 0.119 | holds 6 windows: md 1.16 max 2.40 | numerical reproduction (tidal 3.7e-14, holds 0.0e+00)
+draeger  real5      5.0 fps | tidal 6: J  7.79 P>A  0.99 A>P  6.16 C -4.01 | TVm 0.1184 | holds 5 windows: md 0.99 max 1.40 | numerical reproduction (tidal 7.1e-14, holds 0.0e+00)
+draeger  real2p5    2.5 fps | tidal 6: J  7.89 P>A  1.37 A>P  6.29 C -4.45 | TVm 0.1183 | holds 6 windows: md 0.94 max 2.41 | numerical reproduction (tidal 6.2e-14, holds 0.0e+00)
+load_real_eit: EITData2024_10_31_08_43_09__S01.vtm | 192 meas x 1930 frames | 19.76 fps (reader) | bad frames 0, flagged channels 0, jumps 1
+ EIDORS:[MK_LIBRARY_MODEL: Using stored model]
+
+#### midas: 19.8 fps, RR 10.6/min, fc 0.53 Hz, 1050 clusters
+midas    real       9.9 fps | tidal 9: J 12.83 P>A  4.07 A>P  7.71 C -9.75 | TVm 0.08233 | holds 12 windows: md 0.47 max 1.30 | numerical reproduction (tidal 1.7e-13, holds 0.0e+00)
+   registration left shift 0   | J 12.83 P>A  4.07 A>P  7.71 | holds md 0.47 max 1.30 | TVm 0.08233
+   registration right shift 0  | J 11.67 P>A  4.05 A>P  6.77 | holds md 0.48 max 1.22 | TVm 0.08224
+   registration left shift 4   | J  9.96 P>A  7.07 A>P  2.89 | holds md 0.51 max 1.76 | TVm 0.1012
+   registration right shift 4  | J 10.33 P>A  7.59 A>P  2.74 | holds md 0.50 max 1.55 | TVm 0.1003
+   registration left shift 8   | J 15.09 P>A  9.82 A>P  5.27 | holds md 0.44 max 1.64 | TVm 0.07891
+ EIDORS:[Removed 229 objects with 274369818 bytes from cache]
+   registration right shift 8  | J 13.98 P>A  8.06 A>P  4.95 | holds md 0.48 max 1.47 | TVm 0.08545
+   registration left shift 12  | J 10.70 P>A  2.61 A>P  8.09 | holds md 0.56 max 1.43 | TVm 0.09653
+   registration right shift 12 | J 11.82 P>A  2.78 A>P  9.04 | holds md 0.62 max 1.42 | TVm 0.09201
+midas    null       9.9 fps | tidal 9: J  1.64 P>A  1.03 A>P  0.58 C +0.54 | TVm 0.08178 | holds 12 windows: md 1.33 max 1.86 | numerical reproduction (tidal 1.6e-13, holds 0.0e+00)
+G4 E7 saved: C:\Hoang\HK-dEIT\G4_results\G4_E7
+block E7 done, wall time 0.1 min
+G4 run 2026-12-09 18:23:02 | MATLAB 26.2.0.3386108 (R2026b) | EIDORS C:\Hoang\HK-dEIT\eidors-v3.12-ng\eidors\models\mk_library_model.m | SMOKE 0
+
+==================== G4 block E7reg ====================
+  09-Dec-2026 18:23:02: Reading EIT frame     0/1200  100/1200  200/1200  300/1200  400/1200  500/1200  600/1200  700/1200  800/1200  900/1200 1000/1200 1100/1200 1200/1200Done (0.061 s)
+load_real_eit: ET_Test_File_Healthy_Lung_01.eit | 208 meas x 1200 frames | 20 fps (reader) | bad frames 0, flagged channels 0, jumps 0
+ EIDORS:[MK_LIBRARY_MODEL: Using stored model]
+draeger  source-order regression vs G4_E7: per-breath J 0.0e+00, holds 0.0e+00 (J 7.90, hold md 1.19 max 2.58)
+draeger  source order: tidal J 7.90 (TV 0.1191), 8 breaths (6 tidal), 6 hold windows
+draeger  left shift 0    e1    -2 e5   +88 | hp 0.122 (grid -1.50) misfit 0.056 | a +0.434 | tidal 6: TV 0.1191 N 0.009941 J  7.90 J*  7.90 | holds 6: J md 1.19 max 2.58, J* md 1.19 max 2.58
+draeger  right shift 0   e1    -2 e5   -94 | hp 0.0487 (grid -2.30) misfit 0.041 | a +0.488 | tidal 6: TV 0.1273 N 0.01152 J  8.68 J*  9.28 | holds 6: J md 1.44 max 2.39, J* md 1.54 max 2.56
+draeger  left shift 4    e1   +88 e5  +179 | hp 0.000137 (grid -7.40) misfit 0.008 | a +0.618 | tidal 6: TV 0.8932 N 0.03947 J  5.98 J* 41.11 | holds 6: J md 1.90 max 2.98, J* md 14.24 max 22.37
+draeger  right shift 4   e1   -94 e5  +179 | hp 0.000274 (grid -6.80) misfit 0.008 | a +0.378 | tidal 6: TV 0.3793 N 0.0549 J 14.53 J* 52.88 | holds 6: J md 2.76 max 3.47, J* md 8.77 max 11.05
+draeger  left shift 8    e1  +179 e5   -94 | hp 0.0387 (grid -2.50) misfit 0.040 | a +0.640 | tidal 6: TV 0.13 N 0.01672 J 12.24 J* 13.40 | holds 6: J md 1.33 max 1.84, J* md 1.45 max 2.01
+draeger  right shift 8   e1  +179 e5   +88 | hp 0.0434 (grid -2.40) misfit 0.040 | a +0.540 | tidal 6: TV 0.1256 N 0.01167 J  8.92 J*  9.41 | holds 6: J md 1.37 max 1.56, J* md 1.45 max 1.64
+draeger  left shift 12   e1   -94 e5    -2 | hp 0.000109 (grid -7.60) misfit 0.008 | a +0.120 | tidal 6: TV 0.8023 N 0.02963 J  3.84 J* 25.19 | holds 6: J md 1.81 max 4.23, J* md 12.21 max 28.47
+draeger  right shift 12  e1   +88 e5    -2 | hp 0.000244 (grid -6.90) misfit 0.008 | a +0.728 | tidal 6: TV 0.6127 N 0.09779 J 15.57 J* 76.00 | holds 6: J md 4.45 max 9.06, J* md 22.88 max 46.59
+load_real_eit: EITData2024_10_31_08_43_09__S01.vtm | 192 meas x 1930 frames | 19.76 fps (reader) | bad frames 0, flagged channels 0, jumps 1
+ EIDORS:[MK_LIBRARY_MODEL: Using stored model]
+midas    source-order regression vs G4_E7: per-breath J 0.0e+00, holds 0.0e+00 (J 12.83, hold md 0.47 max 1.30)
+midas    source order: tidal J 12.83 (TV 0.08233), 10 breaths (9 tidal), 12 hold windows
+midas    left shift 0    e1    -2 e5   +88 | hp 0.237 (grid -0.80) misfit 0.174 | a +0.541 | tidal 9: TV 0.08233 N 0.01109 J 12.83 J* 12.83 | holds 12: J md 0.47 max 1.30, J* md 0.47 max 1.30
+midas    right shift 0   e1    -2 e5   -94 | hp 0.211 (grid -0.90) misfit 0.178 | a +0.540 | tidal 9: TV 0.08224 N 0.009985 J 11.67 J* 11.78 | holds 12: J md 0.48 max 1.22, J* md 0.48 max 1.22
+midas    left shift 4    e1   +88 e5  +179 | hp 0.376 (grid -0.40) misfit 0.205 | a +0.566 | tidal 9: TV 0.1012 N 0.009234 J  9.96 J* 12.14 | holds 12: J md 0.51 max 1.76, J* md 0.63 max 2.16
+midas    right shift 4   e1   -94 e5  +179 | hp 0.376 (grid -0.40) misfit 0.204 | a +0.589 | tidal 9: TV 0.1003 N 0.009562 J 10.33 J* 12.57 | holds 12: J md 0.50 max 1.55, J* md 0.61 max 1.89
+midas    left shift 8    e1  +179 e5   -94 | hp 0.237 (grid -0.80) misfit 0.174 | a +0.382 | tidal 9: TV 0.0795 N 0.01271 J 14.65 J* 14.26 | holds 12: J md 0.42 max 1.57, J* md 0.41 max 1.51
+midas    right shift 8   e1  +179 e5   +88 | hp 0.211 (grid -0.90) misfit 0.179 | a +0.383 | tidal 9: TV 0.08545 N 0.01211 J 13.98 J* 14.53 | holds 12: J md 0.48 max 1.47, J* md 0.50 max 1.53
+midas    left shift 12   e1   -94 e5    -2 | hp 0.376 (grid -0.40) misfit 0.205 | a +0.512 | tidal 9: TV 0.09653 N 0.009745 J 10.70 J* 12.81 | holds 12: J md 0.56 max 1.43, J* md 0.66 max 1.67
+midas    right shift 12  e1   +88 e5    -2 | hp 0.376 (grid -0.40) misfit 0.204 | a +0.512 | tidal 9: TV 0.09201 N 0.01049 J 11.82 J* 13.79 | holds 12: J md 0.62 max 1.42, J* md 0.69 max 1.58
+G4 E7reg saved: C:\Hoang\HK-dEIT\G4_results\E7reg_full\G4_E7reg
+block E7reg done, wall time 0.0 min

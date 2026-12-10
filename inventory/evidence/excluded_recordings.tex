@@ -1,0 +1,32 @@
+\section{Excluded Recordings}\label{sec:excl}
+
+\subsection{Second ARDS Patient}
+The second patient of the ARDS dataset (13.9~y, 76~kg, on extracorporeal support) had data of similar quality to the first: reciprocity error 0.023 to 0.035 (first patient 0.019 to 0.028) and ventilation-to-noise ratio 5 to 9 (6 to 16). The reconstruction nevertheless failed for the neonate and adult library models alike. The L-curve hyperparameter was at the lower search bound (about $10^{-4}$), the GN misfit 0.55 to 0.67, the HK misfit 0.77 to 0.90, and the HK tidal volume close to zero. The fraction of the mean tidal data pattern contained in the 30 leading singular vectors of the Jacobian was 0.96 for the first patient and 0.43 to 0.58 for the second, for every cyclic shift and direction of the electrode numbering; a random pattern gives 0.38. Adding the electrode-movement Jacobian did not close the gap. The library shapes evidently do not describe this thorax, and the patient was excluded.
+
+In the first patient no cardiac peak was found. The spectral peaks at 45 to 52/min, with prominences of 13 to 26, were the second and third harmonics of the ventilator rate, and the low-pass cut-off was set to three times the respiratory rate.
+
+\subsection{Adult Recordings With Two Electrode Planes}
+An adult recording of normal breathing with one and two electrode planes was analyzed first and abandoned. In the one-plane record the GN images violated the sign assumption of the gas model strongly: the minimum gas change per node, in units of the mean tidal variation, had a median of $-28.5$ and a minimum of $-288$. HK-dEIT could not follow the tidal swing; the ratio of HK to GN swing was 0.24 to 0.25 for $\beta$ between $10^{-4}$ and $10^{-2}$. In the two-plane record the L-curve hyperparameter was at the search bound. The recording nevertheless gives the only parameter scan on real data (Table~\ref{tab:sens}). The transport weight $\alpha$ had almost no effect between $10^{-4}$ and $10^{-3}$. The background factor $\kappa$ controlled the fraction of clusters at the positivity bound, and from $\kappa=100$ the bound was inactive, yet the swing ratio stayed at 0.50 with a misfit of 0.317 against 0.225 for GN. Lowering $\beta$ at $\kappa=100$ restored the swing (1.07 to 1.08 at $\beta=10^{-5}$ to $10^{-4}$) at the price of fitting noise. No setting met the acceptance criteria on both records with the values later fixed for the main text, and the recording was excluded.
+
+\begin{table}[h]
+\caption{Parameter Scan on the Excluded One-Plane Adult Recording}\label{tab:sens}
+\centering\footnotesize
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Setting & Clusters at bound & HK / GN swing & Misfit (GN 0.225)\\
+\midrule
+$\kappa=3$ & 0.64 & 0.24 & 0.52\\
+$\kappa=30$ & 0.036 & 0.49 & 0.33\\
+$\kappa\ge100$ & 0 & 0.50 & 0.317\\
+$\kappa=100$, $\beta=10^{-5}$ & & 1.07 & \\
+$\kappa=100$, $\beta=10^{-4}$ & & 1.08 & \\
+$\kappa=100$, $\beta=10^{-3}$ & & 0.50 & \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{32-Electrode Adult Recording}
+The 32-electrode recording (55~s, 28~frames/s) contains three tidal breaths followed by an end-expiratory hold, a deep breath, and an end-inspiratory hold; two tidal breaths did not touch a hold. With the electrode order of the source example the HK misfit was 0.65, FRIC-vol 120\TV, and pixel amplitude 258\TV. Rotated and unrotated measurement orders gave the same GN misfit (0.809), so the measurement sequence is not the cause. The tidal quadrature volume was 11.85\TV{} (6.77 and 5.08), the breath-hold value 1.74\TV{} with a maximum of 6.07\TV, and the breath-hold value of the in-phase null 3.50\TV{} with a maximum of 9.47\TV. A floor above the real data rules out quantitative use.
+
+%======================================================================
+\section{Electrode Registration in the Healthy Adults}\label{sec:orient}

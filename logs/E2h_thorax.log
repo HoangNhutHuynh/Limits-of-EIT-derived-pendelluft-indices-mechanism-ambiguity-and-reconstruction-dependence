@@ -1,0 +1,14 @@
+load_real_eit: P04P-1016.get | 208 meas x 220 frames | 13 fps (prl) | bad frames 0, flagged channels 0, jumps 0
+ EIDORS:[MK_LIBRARY_MODEL: Using stored model]
+real data: element-GN anti-phase loss 51.1 %TV | cluster-GN min gas / mean TIV -8.7
+condition       | inspiration P>A  A>P    | expiration P>A  A>P     | insp thirds P>A (e m l) A>P (e m l) | asym A>P/P>A
+real            |       2.29       2.73   |       2.65       3.02   |  0.00  0.00  2.26   1.71  1.11  0.00 |  1.19  (531 s)
+ant tau 15 ms   |       0.71       0.97   |       1.00       0.92   |  0.00  0.00  0.71   0.59  0.30  0.00 |  1.36  (243 s)
+ant tau 30 ms   |       1.36       1.52   |       1.54       1.44   |  0.00  0.00  1.34   1.09  0.48  0.00 |  1.12  (237 s)
+ant tau 60 ms   |       2.46       3.13   |       3.34       2.91   |  0.00  0.00  2.46   1.90  1.04  0.00 |  1.27  (269 s)
+ant tau 100 ms  |       3.36       4.46   |       5.35       4.29   |  0.00  0.00  3.36   2.70  1.78  0.00 |  1.33  (279 s)
+post tau 30 ms  |       1.78       1.38   |       1.36       1.46   |  1.11  0.54  0.00   0.00  0.00  1.38 |  0.77  (262 s)
+
+Pure-delay nulls (E2g v2) for comparison: tau +12.8 ms insp 0.67/0.71, thirds P>A 0.00 0.05 0.61 A>P 0.53 0.21 0.00 (asym 1.06);
+                                          tau +32.7 ms insp 1.56/1.86, thirds P>A 0.00 0.07 1.45 A>P 1.27 0.56 0.00 (asym 1.19)
+Reading: the RC null whose inspiration PV, timing AND asymmetry match the real row is the transfer-free explanation of the real flux.

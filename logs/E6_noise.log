@@ -1,0 +1,68 @@
+ EIDORS:[MK_LIBRARY_MODEL: Using stored model]
+ EIDORS:[MK_LIBRARY_MODEL: Using stored model]
+E6: Q0max 0.01258, delta_ref 0.173 | lung nodes 6345, clusters 788, fine lung elements 25911
+M0 in-phase                n0.003 s1 | GT opp  0.00 q  0.00 lag   +0.0 | HK raw  0.34 q  0.31 | GN opp  0.00 qGN  0.34 FRIC  0.03 regout  0.00 Sang  0.12 lag   +0.2 | res 1e-04 4000 it 126 s
+M0 in-phase                n0.003 s2 | GT opp  0.00 q  0.00 lag   +0.0 | HK raw  0.37 q  0.33 | GN opp  0.00 qGN  0.32 FRIC  0.02 regout  0.00 Sang  0.14 lag   +0.1 | res 1e-04 4000 it 126 s
+M0 in-phase                n0.003 s3 | GT opp  0.00 q  0.00 lag   +0.0 | HK raw  0.30 q  0.23 | GN opp  0.00 qGN  0.26 FRIC  0.04 regout  0.00 Sang  0.13 lag   -0.0 | res 1e-04 4000 it 126 s
+M0 in-phase                n0.030 s1 | GT opp  0.00 q  0.00 lag   +0.0 | HK raw  2.10 q  2.09 | GN opp  0.00 qGN  2.03 FRIC  1.86 regout  0.00 Sang  2.63 lag   -0.3 | res 1e-04 3150 it 100 s
+M0 in-phase                n0.030 s2 | GT opp  0.00 q  0.00 lag   +0.0 | HK raw  2.53 q  2.54 | GN opp  0.15 qGN  2.37 FRIC  2.23 regout  0.15 Sang  2.89 lag   +1.0 | res 1e-04 2900 it 91 s
+M0 in-phase                n0.030 s3 | GT opp  0.00 q  0.00 lag   +0.0 | HK raw  2.19 q  2.20 | GN opp  0.00 qGN  1.89 FRIC  1.85 regout  0.00 Sang  2.54 lag   +0.9 | res 9e-05 3050 it 96 s
+M0 in-phase                n0.100 s1 | GT opp  0.00 q  0.00 lag   +0.0 | HK raw  7.05 q  7.05 | GN opp  0.46 qGN  6.14 FRIC 21.73 regout  0.50 Sang 12.79 lag   +3.1 | res 1e-04 3400 it 107 s
+M0 in-phase                n0.100 s2 | GT opp  0.00 q  0.00 lag   +0.0 | HK raw  5.58 q  5.63 | GN opp  0.37 qGN  4.81 FRIC 18.54 regout  0.39 Sang 10.63 lag   -2.3 | res 1e-04 3500 it 110 s
+M0 in-phase                n0.100 s3 | GT opp  0.00 q  0.00 lag   +0.0 | HK raw  9.42 q  9.45 | GN opp  0.09 qGN  9.03 FRIC 21.87 regout  0.09 Sang 11.73 lag   -1.2 | res 1e-04 3200 it 101 s
+ EIDORS:[Removed 127 objects with 273521039 bytes from cache]
+M1 transfer 0.5            n0.003 s1 | GT opp  0.00 q 12.43 lag  -56.1 | HK raw  8.22 q  8.16 | GN opp  0.00 qGN 10.47 FRIC  0.03 regout  0.00 Sang  0.13 lag  -47.3 | res 1e-04 2950 it 93 s
+M1 transfer 0.5            n0.003 s2 | GT opp  0.00 q 12.43 lag  -56.1 | HK raw  8.17 q  8.14 | GN opp  0.00 qGN 10.45 FRIC  0.04 regout  0.00 Sang  0.15 lag  -47.4 | res 1e-04 2950 it 93 s
+M1 transfer 0.5            n0.003 s3 | GT opp  0.00 q 12.43 lag  -56.1 | HK raw  8.31 q  8.27 | GN opp  0.00 qGN 10.56 FRIC  0.03 regout  0.00 Sang  0.13 lag  -47.4 | res 1e-04 3000 it 95 s
+M1 transfer 0.5            n0.030 s1 | GT opp  0.00 q 12.43 lag  -56.1 | HK raw  8.65 q  8.62 | GN opp  0.00 qGN 11.09 FRIC  2.64 regout  0.00 Sang  2.61 lag  -47.9 | res 1e-04 3100 it 98 s
+M1 transfer 0.5            n0.030 s2 | GT opp  0.00 q 12.43 lag  -56.1 | HK raw  8.99 q  9.00 | GN opp  0.00 qGN 11.55 FRIC  2.40 regout  0.00 Sang  2.91 lag  -47.5 | res 9e-05 3150 it 100 s
+M1 transfer 0.5            n0.030 s3 | GT opp  0.00 q 12.43 lag  -56.1 | HK raw  8.70 q  8.70 | GN opp  0.00 qGN 10.95 FRIC  2.21 regout  0.00 Sang  2.58 lag  -47.6 | res 1e-04 3100 it 98 s
+M1 transfer 0.5            n0.100 s1 | GT opp  0.00 q 12.43 lag  -56.1 | HK raw 12.97 q 13.00 | GN opp  0.16 qGN 14.46 FRIC 22.71 regout  1.67 Sang 13.82 lag  -46.6 | res 1e-04 3750 it 118 s
+M1 transfer 0.5            n0.100 s2 | GT opp  0.00 q 12.43 lag  -56.1 | HK raw 12.18 q 12.18 | GN opp  0.12 qGN 14.43 FRIC 22.01 regout  0.12 Sang 13.07 lag  -48.1 | res 1e-04 3250 it 102 s
+M1 transfer 0.5            n0.100 s3 | GT opp  0.00 q 12.43 lag  -56.1 | HK raw 11.84 q 11.84 | GN opp  0.32 qGN 14.66 FRIC 21.01 regout  0.51 Sang 11.97 lag  -49.3 | res 1e-04 3150 it 99 s
+ EIDORS:[Removed 76 objects with 274751020 bytes from cache]
+M2 delay 100 ms            n0.003 s1 | GT opp  0.11 q  4.50 lag  +79.8 | HK raw  2.97 q  2.71 | GN opp  0.00 qGN  3.60 FRIC  0.27 regout  0.00 Sang  0.62 lag  +68.4 | res 9e-05 3050 it 97 s
+M2 delay 100 ms            n0.003 s2 | GT opp  0.11 q  4.50 lag  +79.8 | HK raw  3.01 q  2.74 | GN opp  0.00 qGN  3.62 FRIC  0.29 regout  0.00 Sang  0.64 lag  +68.4 | res 1e-04 3050 it 96 s
+M2 delay 100 ms            n0.003 s3 | GT opp  0.11 q  4.50 lag  +79.8 | HK raw  2.97 q  2.66 | GN opp  0.00 qGN  3.56 FRIC  0.27 regout  0.00 Sang  0.63 lag  +68.5 | res 1e-04 3050 it 96 s
+M2 delay 100 ms            n0.030 s1 | GT opp  0.11 q  4.50 lag  +79.8 | HK raw  4.20 q  4.00 | GN opp  0.00 qGN  4.57 FRIC  2.41 regout  0.00 Sang  3.33 lag  +67.3 | res 1e-04 3150 it 100 s
+M2 delay 100 ms            n0.030 s2 | GT opp  0.11 q  4.50 lag  +79.8 | HK raw  4.32 q  4.28 | GN opp  0.11 qGN  4.63 FRIC  2.36 regout  0.11 Sang  3.16 lag  +68.1 | res 1e-04 3150 it 100 s
+M2 delay 100 ms            n0.030 s3 | GT opp  0.11 q  4.50 lag  +79.8 | HK raw  4.10 q  3.84 | GN opp  0.09 qGN  4.53 FRIC  2.13 regout  0.09 Sang  3.25 lag  +69.1 | res 1e-04 3100 it 98 s
+M2 delay 100 ms            n0.100 s1 | GT opp  0.11 q  4.50 lag  +79.8 | HK raw  9.85 q  9.86 | GN opp  0.89 qGN  9.31 FRIC 22.17 regout  0.89 Sang 13.24 lag  +70.8 | res 1e-04 3650 it 115 s
+M2 delay 100 ms            n0.100 s2 | GT opp  0.11 q  4.50 lag  +79.8 | HK raw  7.22 q  6.93 | GN opp  0.16 qGN  6.63 FRIC 20.48 regout  0.31 Sang 13.64 lag  +68.9 | res 1e-04 3600 it 114 s
+M2 delay 100 ms            n0.100 s3 | GT opp  0.11 q  4.50 lag  +79.8 | HK raw  9.22 q  9.18 | GN opp  0.36 qGN 10.33 FRIC 24.02 regout  0.36 Sang 13.82 lag  +67.7 | res 1e-04 3200 it 101 s
+ EIDORS:[Removed 76 objects with 274751020 bytes from cache]
+M3 RC 100 ms               n0.003 s1 | GT opp  0.00 q  4.64 lag  +78.9 | HK raw  2.89 q  2.80 | GN opp  0.00 qGN  3.72 FRIC  0.03 regout  0.00 Sang  0.38 lag  +67.6 | res 1e-04 3150 it 100 s
+M3 RC 100 ms               n0.003 s2 | GT opp  0.00 q  4.64 lag  +78.9 | HK raw  2.92 q  2.82 | GN opp  0.00 qGN  3.75 FRIC  0.03 regout  0.00 Sang  0.31 lag  +67.7 | res 1e-04 3150 it 100 s
+M3 RC 100 ms               n0.003 s3 | GT opp  0.00 q  4.64 lag  +78.9 | HK raw  2.93 q  2.84 | GN opp  0.00 qGN  3.75 FRIC  0.02 regout  0.00 Sang  0.36 lag  +67.6 | res 1e-04 3150 it 99 s
+M3 RC 100 ms               n0.030 s1 | GT opp  0.00 q  4.64 lag  +78.9 | HK raw  3.69 q  3.71 | GN opp  0.00 qGN  4.29 FRIC  1.47 regout  0.00 Sang  2.77 lag  +66.6 | res 1e-04 3100 it 98 s
+M3 RC 100 ms               n0.030 s2 | GT opp  0.00 q  4.64 lag  +78.9 | HK raw  3.72 q  3.71 | GN opp  0.05 qGN  4.38 FRIC  1.86 regout  0.05 Sang  2.99 lag  +67.8 | res 1e-04 3150 it 100 s
+M3 RC 100 ms               n0.030 s3 | GT opp  0.00 q  4.64 lag  +78.9 | HK raw  3.89 q  3.88 | GN opp  0.00 qGN  4.46 FRIC  1.46 regout  0.00 Sang  2.38 lag  +66.4 | res 1e-04 3200 it 101 s
+M3 RC 100 ms               n0.100 s1 | GT opp  0.00 q  4.64 lag  +78.9 | HK raw  8.12 q  8.15 | GN opp  0.43 qGN  8.98 FRIC 21.79 regout  0.43 Sang 12.97 lag  +69.3 | res 1e-04 3800 it 120 s
+M3 RC 100 ms               n0.100 s2 | GT opp  0.00 q  4.64 lag  +78.9 | HK raw  7.38 q  7.43 | GN opp  0.00 qGN  7.35 FRIC 19.11 regout  0.00 Sang 12.47 lag  +65.5 | res 1e-04 3650 it 115 s
+M3 RC 100 ms               n0.100 s3 | GT opp  0.00 q  4.64 lag  +78.9 | HK raw  7.80 q  7.82 | GN opp  0.27 qGN  7.38 FRIC 20.75 regout  0.27 Sang 11.03 lag  +64.3 | res 1e-04 3600 it 114 s
+
+============ E6 noise: mean (min..max over 3 seeds), %TV ============
+noise 0.003
+  M0 in-phase        GTq   0.00 | HK quad   0.29 ( 0.23.. 0.33) | GN quadGN   0.31 ( 0.26.. 0.34) | GN FRIC   0.03 ( 0.02.. 0.04) | GN Sang   0.13 ( 0.12.. 0.14) |
+  M1 transfer 0.5    GTq  12.43 | HK quad   8.19 ( 8.14.. 8.27) | GN quadGN  10.49 (10.45..10.56) | GN FRIC   0.03 ( 0.03.. 0.04) | GN Sang   0.14 ( 0.13.. 0.15) |
+  M2 delay 100 ms    GTq   4.50 | HK quad   2.70 ( 2.66.. 2.74) | GN quadGN   3.59 ( 3.56.. 3.62) | GN FRIC   0.28 ( 0.27.. 0.29) | GN Sang   0.63 ( 0.62.. 0.64) |
+  M3 RC 100 ms       GTq   4.64 | HK quad   2.82 ( 2.80.. 2.84) | GN quadGN   3.74 ( 3.72.. 3.75) | GN FRIC   0.03 ( 0.02.. 0.03) | GN Sang   0.35 ( 0.31.. 0.38) |
+noise 0.030
+  M0 in-phase        GTq   0.00 | HK quad   2.28 ( 2.09.. 2.54) | GN quadGN   2.10 ( 1.89.. 2.37) | GN FRIC   1.98 ( 1.85.. 2.23) | GN Sang   2.68 ( 2.54.. 2.89) |
+  M1 transfer 0.5    GTq  12.43 | HK quad   8.77 ( 8.62.. 9.00) | GN quadGN  11.19 (10.95..11.55) | GN FRIC   2.41 ( 2.21.. 2.64) | GN Sang   2.70 ( 2.58.. 2.91) |
+  M2 delay 100 ms    GTq   4.50 | HK quad   4.04 ( 3.84.. 4.28) | GN quadGN   4.58 ( 4.53.. 4.63) | GN FRIC   2.30 ( 2.13.. 2.41) | GN Sang   3.25 ( 3.16.. 3.33) |
+  M3 RC 100 ms       GTq   4.64 | HK quad   3.77 ( 3.71.. 3.88) | GN quadGN   4.38 ( 4.29.. 4.46) | GN FRIC   1.60 ( 1.46.. 1.86) | GN Sang   2.72 ( 2.38.. 2.99) |
+noise 0.100
+  M0 in-phase        GTq   0.00 | HK quad   7.38 ( 5.63.. 9.45) | GN quadGN   6.66 ( 4.81.. 9.03) | GN FRIC  20.71 (18.54..21.87) | GN Sang  11.72 (10.63..12.79) |
+  M1 transfer 0.5    GTq  12.43 | HK quad  12.34 (11.84..13.00) | GN quadGN  14.52 (14.43..14.66) | GN FRIC  21.91 (21.01..22.71) | GN Sang  12.95 (11.97..13.82) |
+  M2 delay 100 ms    GTq   4.50 | HK quad   8.65 ( 6.93.. 9.86) | GN quadGN   8.76 ( 6.63..10.33) | GN FRIC  22.22 (20.48..24.02) | GN Sang  13.56 (13.24..13.82) |
+  M3 RC 100 ms       GTq   4.64 | HK quad   7.80 ( 7.43.. 8.15) | GN quadGN   7.90 ( 7.35.. 8.98) | GN FRIC  20.55 (19.11..21.79) | GN Sang  12.16 (11.03..12.97) |
+
+HK vs GN quadrature: gain = mean / GT_q; margin = (mean - max M0 seed) / GT_q (> 0: separable from the in-phase floor)
+  noise 0.003 HK quad   | M1 transfer 0.5 gain 0.66 margin +0.63 | M2 delay 100 ms gain 0.60 margin +0.53 | M3 RC 100 ms gain 0.61 margin +0.54 | floor 0.29
+  noise 0.003 GN quadGN | M1 transfer 0.5 gain 0.84 margin +0.82 | M2 delay 100 ms gain 0.80 margin +0.72 | M3 RC 100 ms gain 0.81 margin +0.73 | floor 0.31
+  noise 0.030 HK quad   | M1 transfer 0.5 gain 0.71 margin +0.50 | M2 delay 100 ms gain 0.90 margin +0.33 | M3 RC 100 ms gain 0.81 margin +0.26 | floor 2.28
+  noise 0.030 GN quadGN | M1 transfer 0.5 gain 0.90 margin +0.71 | M2 delay 100 ms gain 1.02 margin +0.49 | M3 RC 100 ms gain 0.94 margin +0.43 | floor 2.10
+  noise 0.100 HK quad   | M1 transfer 0.5 gain 0.99 margin +0.23 | M2 delay 100 ms gain 1.92 margin -0.18 | M3 RC 100 ms gain 1.68 margin -0.36 | floor 7.38
+  noise 0.100 GN quadGN | M1 transfer 0.5 gain 1.17 margin +0.44 | M2 delay 100 ms gain 1.95 margin -0.06 | M3 RC 100 ms gain 1.70 margin -0.24 | floor 6.66
+(the 1 % level is in E6_results.mat / E6.log)

@@ -1,0 +1,51 @@
+load_real_eit: P04P-1016.get | 208 meas x 220 frames | 13 fps (prl) | bad frames 0, flagged channels 0, jumps 0
+rates: RR 0.63 Hz (38 /min), HR 2.48 Hz (149 /min) -> cardiac low-pass fc 1.62 Hz
+ EIDORS:[MK_LIBRARY_MODEL: Using stored model]
+model: lung areas left 0.6364 right 0.6955 | e1 +2.5 deg from anterior | order [1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16]
+cardiac map: heart at anterior +0.518, right -0.218 (expect anterior > 0, right < 0)
+breaths: 9 complete (end-expiration frames [11 36 63 83 101 120 142 165 188 212]) | GN hp (L-curve) 0.14 | corr(voltage sum, GN gas) +0.99
+hk_core: it  1000  fit 1.6582e+00  rP 1.21e-03  rD 1.51e-03  min(rho0+rho) -1.1e-05
+hk_core: it  2000  fit 1.6581e+00  rP 4.59e-04  rD 3.28e-04  min(rho0+rho) -5.9e-06
+hk_core: it  3000  fit 1.6580e+00  rP 2.51e-04  rD 1.91e-04  min(rho0+rho) -1.3e-05
+hk_core: it  4000  fit 1.6580e+00  rP 1.37e-04  rD 1.37e-04  min(rho0+rho) -7.6e-06
+HK: anterior fraction of lung volume 0.51, L_AP 0.756, rho0 0.0413, 4000 it, res 1e-04
+HK vs GN: misfit HK 0.131 GN 0.126 | positivity bound active: all 0.017, ant 0.020, post 0.014 | GN min gas change / mean TIV: -8.72
+
+============ E2 neonate: per-breath pendelluft, % of tidal volume (9 breaths) ============
+estimator                          median   IQR lo   IQR hi       CV
+HK post->ant (into dependent)        1.49     1.39     1.62     0.34
+HK ant->post                         3.84     3.48     4.06     0.11
+FRIC-vol (GN)                       53.36    52.82    58.59     0.08
+region-out anterior (GN)             0.00     0.00     0.24     1.51
+region-out posterior (GN)            0.00     0.00     0.00     3.00
+inspiration length: median 9 frames (0.69 s)
+TV ratio HK/GN: median 1.10 | swing ratio HK/GN of the A-P half-difference: median 0.85
+global source accounted by the ventilation mode (vent-share): 1.00
+load_real_eit: P04P-1016.get | 208 meas x 220 frames | 13 fps (prl) | bad frames 0, flagged channels 0, jumps 0
+rates: RR 0.63 Hz (38 /min), HR 2.48 Hz (149 /min) -> cardiac low-pass fc 1.62 Hz
+ EIDORS:[MK_LIBRARY_MODEL: Using stored model]
+model: lung areas left 0.6364 right 0.6955 | e1 +2.5 deg from anterior | order [1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16]
+cardiac map: heart at anterior +0.518, right -0.218 (expect anterior > 0, right < 0)
+breaths: 9 complete (end-expiration frames [11 36 63 83 101 120 142 165 188 212]) | GN hp (L-curve) 0.14 | corr(voltage sum, GN gas) +0.99
+{Operation terminated by user during <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('prox_perspective', 'C:\Hoang\HK-dEIT\prox_perspective.m', 46)" style="font-weight:bold">prox_perspective</a> (<a href="matlab: opentoline('C:\Hoang\HK-dEIT\prox_perspective.m',46,0)">line 46</a>)
+
+
+In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('hk_core', 'C:\Hoang\HK-dEIT\hk_core.m', 266)" style="font-weight:bold">hk_core</a> (<a href="matlab: opentoline('C:\Hoang\HK-dEIT\hk_core.m',266,0)">line 266</a>)
+    [thp, mp]  = prox_perspective(q.th/sig_e, q.m/sig_e,  ce);
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('run_E2_neonate', 'C:\Hoang\HK-dEIT\run_E2_neonate.m', 134)" style="font-weight:bold">run_E2_neonate</a> (<a href="matlab: opentoline('C:\Hoang\HK-dEIT\run_E2_neonate.m',134,0)">line 134</a>)
+[rho, m, ~, info] = hk_core(-J, speye(size(J,1)), Y, Gc, o);
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+} 
+clc
+make_figures
+Figures written to C:\Hoang\ECG\calm-ecg\figures\out
+make_figures
+Figures written to C:\Hoang\ECG\calm-ecg\figures\out
+C:\Hoang\HK-dEIT
+ C:\Hoang\HK-dEIT
+   ↑
+{Invalid use of operator.
+} 
+clear functions; rehash
+diary('logs\make_figs.log');  make_figs_HK;  diary off

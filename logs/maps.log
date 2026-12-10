@@ -1,0 +1,72 @@
+[Warning: 1001_b.get: no frame rate in file or .prl - ASSUMING 13 fps. Verify from the data (e.g. cardiac peak vs known heart rate).] 
+[> In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('load_real_eit', 'C:\Hoang\HK-dEIT\load_real_eit.m', 100)" style="font-weight:bold">load_real_eit</a> (<a href="matlab: opentoline('C:\Hoang\HK-dEIT\load_real_eit.m',100,0)">line 100</a>)
+In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('run_E3_ards', 'C:\Hoang\HK-dEIT\run_E3_ards.m', 101)" style="font-weight:bold">run_E3_ards</a> (<a href="matlab: opentoline('C:\Hoang\HK-dEIT\run_E3_ards.m',101,0)">line 101</a>)] 
+load_real_eit: 1001_b.get | 208 meas x 780 frames | 13 fps (assumed) | bad frames 0, flagged channels 0, jumps 0
+
+1001_b (P1, baseline, PEEP 14, dP 5): frames 261-780 of 780 | bad 0, flagged ch 0, jumps 0
+ EIDORS:[MK_LIBRARY_MODEL: Using stored model]
+  model neonate_16el_lungs, mask thorax: 22281 elements, 951 clusters
+  RR 16 /min, HR NaN /min (cardiac prominence 36.8), fc 0.78 Hz | 9 breaths, insp 1.23 s | GN hp 0.252
+  maps saved C:\Hoang\HK-dEIT\maps\E3_1001_b.mat (HK quadrature 2.79 %TV)
+  real   | quadrature P>A 1.70 A>P 1.50 %TV (raw 12.71 0.00) | asym 0.88 | lag index -0.95 | thirds P>A 0.04 0.23 1.17 A>P 0.37 0.78 0.00 | a +0.1214 corr +0.97 | misfit 0.286 (GN 0.295) bound 0.006 TV 1.04 | 4300 it 1246 s
+
+============ E3 summary (mask thorax; P>A = posterior(dependent) -> anterior; %TV per inspiration) ============
+file     maneuver  PEEP  dP  nb    RR |    P>A    IQR    A>P    IQR | nullPA nullAP nulLag |  asym    lag | a / corr
+1001_b   baseline    14   5   9    16 |   1.70   0.71   1.50   2.41 |   0.54   0.41  -0.42 |  0.88  -0.95 | +0.1214 / +0.97
+1001_c1  increment   15  15   9    16 |   0.87   0.77   0.27   0.38 |    NaN    NaN    NaN |  0.30  +0.01 | +0.0910 / +0.97
+1001_c2  increment   20  15   9    16 |   1.09   0.46   0.45   0.26 |   1.47   0.80  +0.83 |  0.42  +0.92 | +0.0347 / +0.77
+1001_c3  increment   25  15   8    16 |   2.73   0.99   2.44   1.68 |    NaN    NaN    NaN |  0.89  +1.00 | +0.0007 / +0.01
+1001_c4  increment   30  15  12    21 |   2.11   1.58   3.36   1.42 |   1.43   1.21  +0.70 |  1.60  +1.00 | +0.0116 / +0.15
+1001_d1  decrement   20   6  16    26 |   5.92   4.07   4.36   3.27 |   1.56   2.58  -0.63 |  0.74  +1.00 | +0.0157 / +0.15
+1001_d2  decrement   18   6  16    26 |   6.35   3.48   5.77   2.15 |    NaN    NaN    NaN |  0.91  +0.58 | +0.0356 / +0.26
+1001_d3  decrement   16   5  12    26 |  14.12   5.42  16.29   2.30 |    NaN    NaN    NaN |  1.15  +0.08 | +0.0754 / +0.27
+1001_d4  decrement   14   4   8    21 |   1.72   1.40   0.74   0.56 |   0.22   0.32  +0.09 |  0.43  -0.96 | +0.0831 / +0.91
+patient 1 (n = 9 recordings): Spearman PEEP vs total quadrature PV rho +0.29 (perm p 0.454) | PEEP vs lag index rho +0.97 (perm p 0.000)
+H1: real >> null in every file with a null; H2: |rho| large with small p; H3: lag index > 0 at low PEEP.
+load_real_eit: g08-c003.get | 208 meas x 2340 frames | 13 fps (prl) | bad frames 0, flagged channels 0, jumps 0
+ EIDORS:[MK_LIBRARY_MODEL: Using stored model]
+ EIDORS:[Removed 67 objects with 310045942 bytes from cache]
+load_real_eit: g08-c003.get | 208 meas x 2340 frames | 13 fps (prl) | bad frames 0, flagged channels 0, jumps 0
+
+g08-c003 (normal) maps [E5 segment 11]: 3 breaths, 171 frames, GN hp 0.157
+  maps saved C:\Hoang\HK-dEIT\maps\E5b_g08-c003_S11.mat (HK quadrature 1.67 %TV)
+load_real_eit: g08-c017.get | 208 meas x 2340 frames | 13 fps (prl) | bad frames 0, flagged channels 0, jumps 0
+
+g08-c017 (lavaged) maps [E5 segment 11]: 6 breaths, 227 frames, GN hp 0.177
+  maps saved C:\Hoang\HK-dEIT\maps\E5b_g08-c017_S11.mat (HK quadrature 2.13 %TV)
+load_real_eit: g08-c035.get | 208 meas x 2340 frames | 13 fps (prl) | bad frames 0, flagged channels 0, jumps 0
+
+g08-c035 (surfactant) maps [E5 segment 11]: 11 breaths, 243 frames, GN hp 0.157
+  maps saved C:\Hoang\HK-dEIT\maps\E5b_g08-c035_S11.mat (HK quadrature 2.27 %TV)
+
+################ draeger ################
+  14-Nov-2026 12:02:15: Reading EIT frame     0/1200  100/1200  200/1200  300/1200  400/1200  500/1200  600/1200  700/1200  800/1200  900/1200 1000/1200 1100/1200 1200/1200Done (0.038 s)
+load_real_eit: ET_Test_File_Healthy_Lung_01.eit | 208 meas x 1200 frames | 20 fps (reader) | bad frames 0, flagged channels 0, jumps 0
+rates: RR 0.13 Hz (7.7 /min), HR 0.91 Hz (54 /min, prominence 14.2) -> fc 0.52 Hz | 60 s
+ EIDORS:[MK_LIBRARY_MODEL: Using stored model]
+orientation e1 at   -2 deg, e5 at  +88 deg (0 anterior, +90 left): heart at anterior -0.267, right -0.083
+chosen: e1 at   -2 deg, e5 at  +88 deg (0 anterior, +90 left)
+model adult_male_16el_lungs, whole thorax: 1050 clusters
+  end-expirations at [0 5.4 10.8 16 22 38.7 52.1 56.5 59.9] s
+  10 fps: 8 breaths (6 not touching a hold), holds [30.4 41.7;38.4 48.3] s | GN hp 0.122 | corr(GN gas, voltage sum) +1.00
+  HK: misfit 0.062, 5450 it | tidal quad P>A 0.93 A>P 5.29 %TV | holds HK md 1.06 max 2.26, GN md 1.16 (6 windows of 18 frames)
+real done (40 min)
+maps saved C:\Hoang\HK-dEIT\maps\E7_draeger.mat (HK quadrature 7.85 %TV)
+
+################ midas ################
+load_real_eit: EITData2024_10_31_08_43_09__S01.vtm | 192 meas x 1930 frames | 19.76 fps (reader) | bad frames 0, flagged channels 0, jumps 1
+rates: RR 0.18 Hz (10.6 /min), HR 0.76 Hz (46 /min, prominence 12.0) -> fc 0.53 Hz | 93 s
+ EIDORS:[MK_LIBRARY_MODEL: Using stored model]
+orientation e1 at   -2 deg, e5 at  +88 deg (0 anterior, +90 left): heart at anterior +0.185, right +0.748
+chosen: e1 at   -2 deg, e5 at  +88 deg (0 anterior, +90 left)
+model adult_male_16el_lungs, whole thorax: 1050 clusters
+  end-expirations at [5.5 10.6 15.8 22 26.9 32.4 73.3 77.4 82.6 87.6 92.5] s
+  10 fps: 10 breaths (9 not touching a hold), holds [37.2;70.8] s | GN hp 0.237 | corr(GN gas, voltage sum) +1.00
+  HK: misfit 0.170, 5200 it | tidal quad P>A 3.92 A>P 9.15 %TV | holds HK md 0.62 max 1.49, GN md 0.47 (12 windows of 26 frames)
+real done (60 min)
+maps saved C:\Hoang\HK-dEIT\maps\E7_midas.mat (HK quadrature 14.77 %TV)
+load_real_eit: P04P-1016.get | 208 meas x 220 frames | 13 fps (prl) | bad frames 0, flagged channels 0, jumps 0
+ EIDORS:[MK_LIBRARY_MODEL: Using stored model]
+model: 22281 elements, slice 2968 triangles, 951 clusters | median TV 0.03827
+flux sign check vs hk_pendelluft: corr +1.000, rel diff 1.71e-16 (using sign +1)
+figures written to C:\Hoang\HK-dEIT\figs
